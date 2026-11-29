@@ -1,42 +1,17 @@
 {
-  "date": "2026-11-28",
-  "checked": 116,
-  "removed": 7,
+  "date": "2026-11-29",
+  "checked": 95,
+  "removed": 2,
   "sentences": [
     {
-      "where": "nfl headlines 1",
-      "sentence": "Mason Rudolph started at quarterback and the defence did the heavy lifting against a Denver offence that managed little.",
-      "reason": "The data does not say Rudolph started; it only shows him playing and completing passes. Calling the defence the reason for the win is also an unstated causal claim."
-    },
-    {
       "where": "nfl headlines 4",
-      "sentence": "Its seven-game winning streak is the longest in the NFL right now.",
-      "reason": "The data lists Buffalo's 7-game streak as hot but never says it is the longest in the NFL."
+      "sentence": "No findings have been reported.",
+      "reason": "The data says nothing about whether any findings have been reported in the Fisher matter; this is an added claim."
     },
     {
-      "where": "nfl recaps 2",
-      "sentence": "Buffalo edged Kansas City 13–10 in a game decided by a late defensive stand and a steady ground game.",
-      "reason": "The data gives no detail on how the game was decided; a 'late defensive stand' is not mentioned."
-    },
-    {
-      "where": "nfl recaps 2",
-      "sentence": "Mahomes had no touchdown passes and Kansas City could not finish drives.",
-      "reason": "The data shows Mahomes threw no touchdown passes but says nothing about Kansas City failing to finish drives."
-    },
-    {
-      "where": "nfl team update",
-      "sentence": "He has not played since Week 10 except for a limited return.",
-      "reason": "The data says Bowers was kept out of the Week 11 game, but says nothing about a limited return."
-    },
-    {
-      "where": "nba recaps 2",
-      "sentence": "Indiana was missing Tyrese Haliburton, which was a big factor in the margin.",
-      "reason": "The data notes Haliburton was out but does not say his absence was a big factor in the margin."
-    },
-    {
-      "where": "nba recaps 3",
-      "sentence": "The Raptors led throughout and pulled away in the second half.",
-      "reason": "The data does not say Toronto led throughout the game."
+      "where": "nfl headlines 1",
+      "sentence": "Losing Brown for at least four games takes away their top receiver during the stretch run.",
+      "reason": "The data does not say Brown is the Patriots' top receiver; calling him that is an added claim."
     }
   ]
 }
