@@ -1,17 +1,22 @@
 {
-  "date": "2026-11-29",
-  "checked": 95,
-  "removed": 2,
+  "date": "2026-11-30",
+  "checked": 143,
+  "removed": 3,
   "sentences": [
     {
-      "where": "nfl headlines 4",
-      "sentence": "No findings have been reported.",
-      "reason": "The data says nothing about whether any findings have been reported in the Fisher matter; this is an added claim."
+      "where": "nfl recaps 1",
+      "sentence": "Washington's offence was sluggish early, but its defence forced six turnovers and kept Arizona from building any momentum.",
+      "reason": "The data gives six forced turnovers but says nothing about Washington's defence stopping Arizona's momentum."
     },
     {
-      "where": "nfl headlines 1",
-      "sentence": "Losing Brown for at least four games takes away their top receiver during the stretch run.",
-      "reason": "The data does not say Brown is the Patriots' top receiver; calling him that is an added claim."
+      "where": "nfl recaps 3",
+      "sentence": "McCarthy's 268 yards kept the Giants in control, and Malachi Fields' touchdown was a key play in the finish.",
+      "reason": "The data says Fields scored a touchdown but does not say it came in the finish or was a key play."
+    },
+    {
+      "where": "nba recaps 3",
+      "sentence": "Phoenix had Booker and Miles Bridges in the lineup, but couldn't hold the lead.",
+      "reason": "The data says Phoenix had Booker and Bridges in the lineup, but does not say they 'couldn't hold the lead'."
     }
   ]
 }
