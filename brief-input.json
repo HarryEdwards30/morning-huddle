@@ -1,8 +1,7 @@
 {
-  "today": "2026-12-01",
+  "today": "2026-12-04",
   "note": "All times are UTC ISO strings unless stated. Records are wins-losses(-ties); in results they are each team's record after the game. In standings, #N is the team's current place (seed) in its conference. GB means games behind.",
   "recentContextCards": [
-    "Why some NFL games are played overseas",
     "How NFL tiebreakers work",
     "How the NFL waiver wire works",
     "How the NBA trade deadline works",
@@ -13,265 +12,255 @@
     "How NFL overtime works",
     "How injured reserve works",
     "How the NFL practice squad works",
-    "How NFL playoff seeding works"
+    "How NFL playoff seeding works",
+    "How the NFL draft order works"
   ],
   "nfl": {
     "stories": [
       {
         "id": "nfl-h1",
-        "title": "Baker Mayfield: The field was horrible, I wasn't able to get great footing on Monday night",
-        "summary": "Mayfield was asked what is going wrong with the Bucs' passing game, and the first thing he mentioned was the Raymond James Stadium playing surface.",
-        "outlet": "ProFootballTalk",
-        "detail": "{\"unknownError\":\"There has been an error\",\"expiredError\":\"This video has been expired due to copyright restrictions.\",\"unavailableError\":\"This content is not yet available.\",\"georestrictedError\":\"This content is not available in your location.\",\"networkId\":\"169843\",\"adManagerUrl\":\"https://mssl.fwmrm.net/libs/adm/6.51.0/AdManager.js\",\"serverId\":\"https://29773.v.fwmrm.net/ad/g/1\",\"profileId\":\"169843:nbcu_web_jwp_cs_moat_https\",\"afid\":\"140315314\",\"caid\":\"nbcs_nbc_pft_rodgersupdates_261130\",\"csid\":\"nbcsports_embed_on_domain\",\"sfid\":\"\",\"adHocGroup\":\"\",\"athlete\":\"\",\"businessUnit\":\"NBC Sports\",\"category\":\"\",\"duration\":\"243910\",\"event\":\"\",\"externalAdvertiserId\":\"nbcs_nbc_pft_rodgersupdates_261130\",\"genre\":\"News, Trending\",\"guid\":\"nbc_pft_rodgersupdates_261130\",\"league\":\"NFL\",\"network\":\"\",\"platform\":\"PC\",\"playlist\":\"\",\"show\":\"ProFootballTalk\",\"sport\":\"Football\",\"subtype\":\"\",\"team\":\"Pittsburgh Steelers\",\"title\": \"Simms: Rodgers speaking out is a 'bad look'\",\"datePublished\":\"\",\"videoPageUrl\": \"https://www.nbcsports.com/watch/nfl/profootballtalk/aaron-rodgers-speaking-out-is-a-bad-look-for-him-chris-simms\",\"availableDate\":\"2026-11-30T14:10:40Z\",\"expirationDate\":\"\",\"countries\":\"\"} Buccaneers q…"
+        "title": "From beer to a Porsche, what athletes have traded to wear a teammate's number",
+        "summary": "A BMW, a steak dinner and equity in a chicken company are just some of the trades players have made for a teammate's jersey number.",
+        "outlet": "ESPN",
+        "detail": "The digits on an athlete's jersey aren't always the only numbers involved. Washington Commanders wide receiver Brandon Aiyuk reportedly paid over $1 million to secure his No. 11 jersey from fellow wideout Luke McCaffrey . The two worked out a \"great deal,\" Aiyuk said, which is the opposite of how running back Clinton Portis' jersey journey went in Washington. In 2004, Portis signed a contract stating he would pay $40,000 to teammate Ifeanyi Ohalete for No. 26, but Ohalete was cut before the full amount was paid. Ohalete took Portis to court and settled before the trial. Meanwhile, Tampa Bay Buccaneers wide receiver Chris Godwin Jr. simply gave his No. 12 to Tom Brady upon the QB's arrival to Tampa Bay. Other players have had to buy out the remaining inventory of their jerseys and T-shirts in order to make their switch, per NFL rules. Here are a few interesting number swaps in sports history."
       },
       {
         "id": "nfl-h2",
-        "title": "Chuba Hubbard continues career year as Panthers beat Bucs, extend division lead",
-        "summary": "Chuba Hubbard, who has been the face of a midseason turnaround for the Panthers, rushed for a career-high 198 yards and three touchdowns Monday night against the Bucs as Carolina upped its lead in the division race.",
+        "title": "49ers move toward clinching a playoff spot as they visit the NFC East-leading Giants",
+        "summary": "— After each staging a comeback to keep their winning ways going, the San Francisco 49ers visit the New York Giants on...",
         "teams": [
-          "CAR"
+          "NYG",
+          "SF"
         ],
         "outlet": "ESPN",
-        "detail": "TAMPA, Fla. -- Chuba Hubbard has been the face of a midseason turnaround for the Carolina Panthers (6-5), and Monday night's 38-20 win over the Tampa Bay Buccaneers (3-8) at Raymond James Stadium was just the next stop on his career-year tour. Hubbard rushed for a career-high 198 yards and three touchdowns, finishing with an eye-opening 118 rushing yards after contact, the most by a Panthers player since ESPN started tracking the stat in 2009. That total was also the most rushing yards after contact allowed by the Buccaneers in that same time frame. Hubbard, a 2021 fourth-round pick, became the first at his position to rush for 100 yards or more against the Buccaneers since New England 's TreVeyon Henderson gained 147 rushing yards in Week 10 of last season. \"The stats will say 'Chuba Hubbard,' but that's the O-line, the tight ends, the receivers -- that's everyone,\" Hubbard said. \"It wasn't me, it was them. It just shows those guys' hard work day in and day out. They heard the noise and all that stuff, and they just kept going back to work, going back to work. Obviously, shoutout to those guys and the coaches as well. It's a product of their hard work.\" That product has looked qu…"
+        "detail": "EAST RUTHERFORD, N.J. -- — After each staging a comeback to keep their winning ways going, the San Francisco 49ers visit the New York Giants on Sunday with the road team having a chance at clinching a playoff berth and the host wanting to prove it belongs as a contender. The Niners (10-1) are tied with Buffalo for the best record in the NFL, but only they can wrap up a postseason spot this weekend. That would require a victory at the Meadowlands, plus some help around the league in the form of losses by multiple NFC rivals. “The goal is always going into the season is getting to the tournament,” linebacker Fred Warner said. “But at the end of the day, there’s still a lot of ball left to be played. We have to handle business in order to get where we want to go, so you can’t take your foot off the gas.” After sacking Sam Darnold nine times and erasing a 14-point deficit to defeat defending Super Bowl champion Seattle, Kyle Shanahan's group has won four in a row since its only loss of the season. Whether it is Brock Purdy or Mac Jones starting at quarterback for San Francisco, Giants coach John Harbaugh is ready. “Talented, well-coached, look great on tape,” Harbaugh said. “We’ll hav…"
       },
       {
         "id": "nfl-h3",
-        "title": "Statement 49ers win puts Seahawks in trouble - NFL week 12",
-        "summary": "The San Francisco 49ers produce a fine comeback to beat the Seattle Seahawks in week 12 and leave the Super Bowl champions in danger of missing the play-offs.",
-        "teams": [
-          "SF",
-          "SEA"
-        ],
-        "outlet": "Yahoo Sports",
-        "detail": "The San Francisco 49ers made a huge statement on Sunday with an impressive comeback victory over Super Bowl champions Seattle to cement their place as one of the best teams in the NFL. With two thirds of the season gone the chase for play-off places is heating up, with the Niners joining the Buffalo Bills at the top of the pile on 10-1 after a dominant second-half beatdown of the Seahawks. The Jacksonville Jaguars and New England Patriots were impressive winners while the Cincinnati Bengals showed a new defensive side to them with victory against the Saints. Kirk Cousins enjoyed his first game back in Minnesota against former team Atlanta and the New York Giants remained on course for a rare divisional title. Monday Night Football ended with the Carolina Panthers thumping the Tampa Bay Buccaneers. Niners turnaround stuns Seahawks Sam Darnold was sacked nine times by the 49ers defence [Getty Images] Without star quarterback Brock Purdy, the 49ers trailed 17-3 at half-time as Seattle's defence smothered back-up Mac Jones - with the fact San Francisco played at altitude in Mexico last Sunday, while the Seahawks had the week off, seemingly making a difference. It was a strange positio…"
+        "title": "Parker Washington: Logs another 'DNP' Thursday",
+        "summary": "Washington (shoulder) remained sidelined at practice Thursday, Ryan O'Halloran of the Florida Times-Union reports. Visit RotoWire.com for more analysis on this update.",
+        "outlet": "RotoWire"
       },
       {
         "id": "nfl-h4",
-        "title": "Buccaneers lose again, but Mayfield's struggles 'not injury-related at all'",
-        "summary": "Tampa Bay quarterback Baker Mayfield had another uneven performance in the Buccaneers' 38-20 loss to the Carolina Panthers on Monday, but the veteran was adamant that missing throws had nothing to do with the right thumb dislocation he suffered in Week 3.",
-        "teams": [
-          "TB",
-          "CAR"
-        ],
-        "outlet": "ESPN",
-        "detail": "Baker Mayfield had another uneven performance in the Buccaneers ' 38-20 loss to the Carolina Panthers on Monday night in Tampa, Florida -- and admittedly so. But the quarterback said adamantly that missing on some throws had nothing to do with the right thumb dislocation he sustained in Week 3. \"Not injury-related at all,\" Mayfield said in his postgame news conference. \"You guys can cut s--- out.\" Mayfield is also dealing with a painful bout of plantar fasciitis in his foot. He sat out three games because of the thumb issue but returned in Week 7 and has not missed any more starts. On Monday, Mayfield was 31-of-46 passing for 323 yards with one touchdown and two interceptions. He said he missed some throws underneath early on, pointing out the Raymond James Stadium grass was a mess because of the rainy conditions. \"Not putting any blame on conditions or anything, but the field was horrible,\" Mayfield said. \"Wasn't able to get a whole lot of great footing to be able to accurately place the ball. Others, it's completely on me, just finishing at the right spots. We've got to be able to protect, we've got to be able to be at the right spots at the right time and I've got to be able to…"
+        "title": "Carnell Tate: Stays limited Thursday",
+        "summary": "Tate (shoulder/neck) was listed as a limited participant on Thursday's injury report. Visit RotoWire.com for more analysis on this update.",
+        "outlet": "RotoWire"
       },
       {
         "id": "nfl-h5",
-        "title": "Chuba Hubbard rushes for three scores as Panthers take down Bucs",
-        "summary": "Chuba Hubbard rushes for three scores as Panthers take down Bucs ",
-        "teams": [
-          "CAR",
-          "TB"
-        ],
-        "outlet": "ESPN"
+        "title": "Malik Nabers: Sits out another practice",
+        "summary": "Nabers (heel) didn't practice Thursday, Matt Citak of the Giants' official site reports. Visit RotoWire.com for more analysis on this update.",
+        "outlet": "RotoWire"
       },
       {
         "id": "nfl-h6",
-        "title": "Panthers, Chuba Hubbard run over Bucs in NFC South showdown",
-        "summary": "The 27-year-old running back helped guide Carolina's first win in Tampa since Oct. 29, 2017, and he did it in style.",
+        "title": "Eight years after 105-point game, Chiefs-Rams reunite in L.A.",
+        "summary": "The game was supposed to be played in Mexico City.",
         "teams": [
-          "CAR",
-          "TB"
+          "KC",
+          "LAR"
         ],
-        "outlet": "ESPN",
-        "detail": "TAMPA, Fla. -- Chuba Hubbard ran all over the Tampa Bay Buccaneers on Monday as the Carolina Panthers won a game at Raymond James Stadium for the first time in more than nine years. The veteran running back picked up 198 rushing yards and three touchdowns in Carolina's 38-20 onslaught . Hubbard helped guide the team's first win in Tampa since Oct. 29, 2017, and did it in style. The victory avenged a 43-13 home loss to the Bucs in Week 7 and strengthened Carolina's lead in the NFC South to three games with six remaining. The Panthers have an 80% chance of making the playoffs for a second consecutive season after the primetime victory, according to ESPN Analytics. Hubbard -- who has produced 410 rushing yards, seven rushing touchdowns and 102 receiving yards over the past three games -- set the tone early with a run of 48 yards to set up a short-yardage touchdown, which gave Carolina a double-digit lead that eventually swelled to a 17-0 start. Hubbard, 27, became the first running back to pick up 100 rushing yards in a game against the Buccaneers since New England Patriots running back TreVeyon Henderson notched 147 rushing yards in Week 10 of last season. Quarterback Bryce Young wa…"
+        "outlet": "ProFootballTalk",
+        "detail": "{\"unknownError\":\"There has been an error\",\"expiredError\":\"This video has been expired due to copyright restrictions.\",\"unavailableError\":\"This content is not yet available.\",\"georestrictedError\":\"This content is not available in your location.\",\"networkId\":\"169843\",\"adManagerUrl\":\"https://mssl.fwmrm.net/libs/adm/6.51.0/AdManager.js\",\"serverId\":\"https://29773.v.fwmrm.net/ad/g/1\",\"profileId\":\"169843:nbcu_web_jwp_cs_moat_https\",\"afid\":\"140315314\",\"caid\":\"nbcs_nbc_pft_chiefsrams_261203\",\"csid\":\"nbcsports_embed_on_domain\",\"sfid\":\"\",\"adHocGroup\":\"\",\"athlete\":\"\",\"businessUnit\":\"NBC Sports\",\"category\":\"\",\"duration\":\"654387\",\"event\":\"\",\"externalAdvertiserId\":\"nbcs_nbc_pft_chiefsrams_261203\",\"genre\":\"News\",\"guid\":\"nbc_pft_chiefsrams_261203\",\"league\":\"NFL\",\"network\":\"\",\"platform\":\"PC\",\"playlist\":\"\",\"show\":\"ProFootballTalk\",\"sport\":\"Football\",\"subtype\":\"\",\"team\":\"Kansas City Chiefs, Los Angeles Rams\",\"title\": \"Previewing ‘massive’ game between Chiefs and Rams\",\"datePublished\":\"\",\"videoPageUrl\": \"https://www.nbcsports.com/watch/nfl/profootballtalk/previewing-the-massive-game-between-chiefs-and-rams-in-week-13\",\"availableDate\":\"2026-12-03T13:04:57Z\",\"expirationDate\":\"\",\"countries\":\"\"} The game …"
       },
       {
         "id": "nfl-h7",
-        "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 12",
-        "summary": "The Panthers are in control in the NFC South after beating the Buccaneers on Monday night, and six of the NFL's eight divisions have clear favorites, while only the AFC West and NFC North are still close races.",
-        "outlet": "Yahoo Sports",
-        "detail": "The Panthers are in control in the NFC South after beating the Buccaneers on Monday night, and six of the NFL's eight divisions have clear favorites, while only the AFC West and NFC North are still close races. Here's the state of the playoff picture after Week 12: AFC Playoff Picture DIVISION LEADERS 1. Bills (10-1): Inside track for the No. 1 seed after beating the Chiefs on Thanksgiving night. 2. Jaguars (8-3) : Own the conference record tiebreaker over the Bengals and Broncos. 3. Bengals (8-3) : Own the conference record tiebreaker over the Broncos. 4. Broncos (8-3) : Currently ahead of the Chiefs in the AFC West based on the better record in common games WILD CARDS 5. Chiefs (8-3): Big loss to the Bills on Thanksgiving night. 6. Steelers (7-4) : Their Black Friday win over the Broncos answers any questions about the direction of this team after cutting Aaron Rodgers. 7. Patriots (6-5) : They own the conference record tiebreaker over the Browns, but it's hard to see them making the playoffs without Drake Maye. OUTSIDE LOOKING IN 8. Browns (6-5) : Cleveland's path to the playoffs suddenly looks difficult with Deshaun Watson injured. 9. Texans (5-6) : Pulled off an overtime win …"
+        "title": "Bhayshul Tuten: Sits out again Thursday",
+        "summary": "Tuten (ankle/foot) was officially a non-participant in Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update.",
+        "outlet": "RotoWire"
       },
       {
         "id": "nfl-h8",
-        "title": "Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs",
-        "summary": "— Chuba Hubbard, Bryce Young and Jalen Coker had their way against a top defense to give the Carolina Panthers a stranglehold in the NFC South.",
+        "title": "Parker Washington, Bhayshul Tuten remain out of Jaguars practice",
+        "summary": "The Jaguars remained without wide receiver Parker Washington and running back Bhayshul Tuten at practice on Thursday.",
         "teams": [
-          "TB",
-          "CAR"
+          "JAX"
         ],
-        "outlet": "ESPN",
-        "detail": "TAMPA, Fla. -- — Chuba Hubbard , Bryce Young and Jalen Coker had their way against a top defense to give the Carolina Panthers a stranglehold in the NFC South. Hubbard ran for a career-high 198 yards and three touchdowns, and the Panthers beat the Tampa Bay Buccaneers 38-20 on Monday night. Young threw for 304 yards and two TDs, Coker had a career-best 162 yards receiving and one TD on six receptions and the Panthers (6-5) moved three games ahead of their division rivals, the Buccaneers (3-8), Falcons and Saints. Carolina's chances of winning the NFL's weakest division for the second straight season increased to 79%, according to ESPN Analytics. “To me, it's not 100% so if I was on the other side of it at 20%, I'm thinking I got a shot,” Panthers coach Dave Canales said. Hubbard became the first player to surpass 100 yards rushing against the Buccaneers this season and made it three straight games with at least two rushing TDs. It was the first time he scored three in a game in his six-year career. Tampa Bay entered the game with the No. 1 run defense in the NFL, giving up an average of 82.1 yards. Hubbard had 97 in the first half. “What a special player, a special person,” Young …"
+        "outlet": "Yahoo Sports",
+        "detail": "The Jaguars remained without wide receiver Parker Washington and running back Bhayshul Tuten at practice on Thursday. Both players missed last Sunday's win over the Titans and they have been out of practice both days this week. Washington has a shoulder injury while Tuten has been dealing with ankle and foot injuries. Friday will bring word if there's any chance of either player getting on the field against the Bears. Cornerback Jarrian Jones (knee), offensive tackle Walker Little (knee), guard Wyatt Milum (concussion), and tight end Brenton Strange (concussion) were also out of practice. Jones and Little are both out for the rest of the season, but currently remain on the 53-man roster. Safety Kaevon Merriweather (foot), wide receiver Jakobi Meyers (ankle), tight end Quintin Morris (ankle), and safety Caleb Ransaw (hamstring) were limited participants. Linebacker Dennis Gardeck (neck) and offensive lineman Patrick Mekari (back) were full participants."
       },
       {
         "id": "nfl-h9",
-        "title": "NFL Playoff Picture Week 13: Pats, Rams re-enter playoff field while Browns, Packers drop out",
-        "summary": "Both the AFC and NFC playoff fields saw a significant shakeup after an eventual Thanksgiving week.",
+        "title": "Rhamondre Stevenson’s value to Patriots on full display",
+        "summary": "Stevenson earned AFC Offensive Player of the Week honors recently.",
         "teams": [
-          "CLE",
-          "GB",
-          "LAR"
+          "NE"
         ],
         "outlet": "Yahoo Sports",
-        "detail": "There has been a shakeup in this week's playoff order. Our No. 1 teams remain the same, but both of last week's No. 2s saw notable falls — the Broncos dropped two spots and the Lions fell all the way to fifth. We also have new teams in the playoff field on both sides of the ledger, with the Patriots bumping out the Browns in the AFC and the Rams pushing past the Packers. When the Patriots lost Drake Maye, their playoff hopes appeared doomed, but Tommy DeVito delivered a big performance against the Chargers. The Browns fell to the Raiders and lost Deshaun Watson to a significant knee injury for the season. Can they rally behind Shedeur Sanders ? The Rams also have had to scrap without their two starting wide receivers, but for now they remain ahead of the Packers, whom the Rams beat in Micah Parsons' return from injury. The playoffs are starting to take shape, even if there's plenty left to be decided. Here's how the postseason field would look if it began today. AFC 1. Bills (10-1) The dramatic victory over the Chiefs on Thanksgiving made the Bills the league's first 10-win team. This next stretch of games, with four of the next five on the road (with the Bears the one home game),…"
+        "detail": "With backup quarterback Tommy DeVito making his first starts in New England, the Patriots have focused on making life as easy as possible for the 28-year old. Beyond adjusting the offense to better suit DeVito’s skill set, the Patriots also needs its veteran players to provide consistency and reliability around him. Enter Rhamondre Stevenson. “It makes your life easier, for sure, when somebody that you just know you can depend on, because that’s the guy that’s going to be standing next to me, behind me, whatever it is, as most of the game or whenever he’s in,” DeVito said of Stevenson. “It’s a comforting feeling to know that he not only knows his job, but other guys, and he can help too. He can help take a little bit of the weight off my shoulders for, if somebody’s asking a question, this, that, the other thing. So, it’s awesome to have somebody who has experience in this offense, in the NFL, and just a great dude.” Stevenson delivered in DeVito’s first start of the season last week in Los Angeles. While the quarterback turned in a sharp performance of his own in the Patriots’ 35-10 win over the Chargers , Stevenson led the way with 140 total yards and four touchdowns en route to…"
       },
       {
         "id": "nfl-h10",
-        "title": "Chris Godwin: Five catches in Week 12 loss",
-        "summary": "Godwin brought in five of eight targets for 39 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
+        "title": "Stop making Caleb Williams’ contract extension a controversy",
+        "summary": "Caleb Williams is due for a new contract in 2027. Let’s not make it into something more than it is. Stop the nonsense.",
+        "outlet": "Yahoo Sports",
+        "detail": "DETROIT, MICHIGAN - NOVEMBER 26: Caleb Williams #18 of the Chicago Bears looks on during warmups before the game against the Detroit Lions at Ford Field on November 26, 2026 in Detroit, Michigan. (Photo by Nic Antaya/Getty Images) | Getty Images There’s something weird bubbling around national and Chicago media. I really don’t understand what is happening, and it needs to stop right now. We didn’t do a Hot Take Tuesday column this week because it was about 5 days after the Bears game (and what a glorious game it was); it felt like what I had to say was going to be a little dated, but all these stories are popping up about Caleb Williams’ future contract with the Bears. The takes are getting really, really strange. Let’s start with Mike Florio. And let me start by saying that I mostly like Florio. I think he is willing to report and discuss things that the national insiders won’t even touch, and I appreciate that, but in this case, it feels like he is just trying to create controversy that doesn’t exist. Caleb Williams is eligible for a second contract after Week 18 and before the playoffs. Will he be the first player to get a new deal in that window between the end of the regular …"
       },
       {
         "id": "nfl-h11",
-        "title": "Emeka Egbuka: Gets into end zone in loss",
-        "summary": "Egbuka brought in seven of nine targets for 74 yards and a touchdown in the Buccaneers' 38-20 loss to the Panthers on Monday night. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
+        "title": "Seahawks make another quarterback change following Nick Mullens signing",
+        "summary": "A move on the active roster can sometimes affect the practice squad. That’s what happened in Seattle’s quarterback room.",
+        "teams": [
+          "SEA"
+        ],
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h12",
-        "title": "Baker Mayfield: Strong numbers in losing effort",
-        "summary": "Mayfield completed 31 of 46 passes for 323 yards with one touchdown and two interceptions while adding two rushes for 20 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
-      },
-      {
-        "id": "nfl-h13",
-        "title": "Bryce Young: Eclipses 300 yards in win",
-        "summary": "Young completed 22 of 29 passes for 304 yards with two touchdowns and no interceptions in the Panthers' 38-20 win over the Buccaneers on Monday night. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
-      },
-      {
-        "id": "nfl-h14",
-        "title": "Where the Saints stand right now in the NFC South and playoff picture",
-        "summary": "The battle for the NFC South continues in Week 12.",
-        "teams": [
-          "NO"
-        ],
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nfl-h15",
-        "title": "Is inexperienced OC David Blough holding Commmanders back? – All aTwitter",
-        "summary": "Injuries at wide receiver haven't helped, though predictable sequencing and slow starts raise fair questions about David Blough’s learning curve",
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nfl-h16",
-        "title": "Panthers poke fun at Buccaneers multiple times after MNF to lead NFL trolls",
-        "summary": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
-        "teams": [
-          "CAR",
-          "NYG",
-          "IND"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nfl-h17",
-        "title": "Tetairoa McMillan: Solid performance in Week 12 win",
-        "summary": "McMillan secured all six targets for 77 yards and committed a fumble recovered by Carolina in the Panthers' 38-20 win over the Buccaneers on Monday night. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
-      },
-      {
-        "id": "nfl-h18",
-        "title": "Where the Panthers stand right now in the NFC South and overall playoff picture",
-        "summary": "The Panthers control their destiny in the NFC South with room for error.",
-        "teams": [
-          "CAR"
-        ],
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nfl-h19",
-        "title": "NFL Power Rankings entering Week 13: Seattle's Super Bowl encore hinges on them figuring out what do to at QB",
-        "summary": "The Seahawks are barely above .500 and are in danger of missing the playoffs.",
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nfl-h20",
-        "title": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12",
-        "summary": "Tennessee leads a three-way race with the Chargers and Dolphins for the No. 1 overall pick, while the Jets control three selections in the top 12",
-        "outlet": "CBS Sports"
-      },
-      {
-        "id": "nfl-h21",
-        "title": "Former Ravens Pro Bowl DT Haloti Ngata dies at 42",
-        "summary": "Haloti Ngata, one of the most dominant defensive tackles of his era, has died, according to his agent.",
-        "teams": [
-          "BAL",
-          "DET",
-          "PHI"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nfl-h22",
-        "title": "Lawyer says Jim Mora is considering legal action against Colorado State",
-        "summary": "Colorado State coach Jim Mora won't go on leave quietly.",
-        "outlet": "ProFootballTalk"
-      },
-      {
-        "id": "nfl-h23",
-        "title": "Ravens Snap Count Analysis, Week 12: Young edge rushers shine",
-        "summary": "Offense In Vega Ioane’s absence, Chuma Edoga got the start at right guard and played all 62 snaps. The rest of the offensive line, with the exception of John Simpson (61 snaps), also went the distance. A trio of backups each received some additional snaps, with Carson Vinson seeing eight snaps as a…",
-        "teams": [
-          "BAL"
-        ],
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nfl-h24",
-        "title": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
-        "summary": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
-        "teams": [
-          "CAR",
-          "TB"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nfl-h25",
-        "title": "Aaron Glenn optimistic David Bailey’s injury isn’t serious for Jets",
-        "summary": "Bailey was scheduled to undergo an MRI exam on Monday.",
-        "teams": [
-          "NYJ"
-        ],
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nfl-h26",
-        "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
-        "summary": "John Harbaugh orchestrated a comeback win, but it wasn't pretty for the Giants",
-        "teams": [
-          "SF",
-          "TB"
-        ],
-        "outlet": "CBS Sports"
-      },
-      {
-        "id": "nfl-h27",
-        "title": "Where the Buccaneers stand right now in the NFC South and overall playoff picture",
-        "summary": "Here’s where the Bucs stand after the Week 12 Monday Night Football loss to the Panthers.",
-        "teams": [
-          "TB"
-        ],
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nfl-h28",
-        "title": "Cardinals to start Kedon Slovis at QB if Carson Beck is out",
-        "summary": "Cardinals quarterback Carson Beck is expected to start Sunday after missing the past two games with back spasms. If Beck can't go, Kedon Slovis would start.",
+        "title": "Cardinals RB Jeremiyah Love (ankle) practices, won't play until after bye",
+        "summary": "The Cardinals opened the 21-day practice window for rookie running back Jeremiyah Love on Thursday, but he will not play at least until after the Cardinals' bye, which is next week.",
         "teams": [
           "ARI"
         ],
         "outlet": "ESPN"
       },
       {
-        "id": "nfl-h29",
-        "title": "Monday Night Football: Panthers crush Bucs 38-20",
-        "summary": "Bryce Young, Jalen Coker and Chuba Hubbard had huge nights as the Panthers gained 494 yards.",
+        "id": "nfl-h13",
+        "title": "Seahawks place LS Chris Stoll on IR to make room for QB Nick Mullens",
+        "summary": "The Seahawks officially signed quarterback Nick Mullens off the Jaguars' practice squad on Thursday.",
         "teams": [
-          "CAR"
+          "SEA"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nfl-h14",
+        "title": "Broncos sign CB McMillian to new 4-year, $52M deal",
+        "summary": "The Broncos have agreed to terms with CB Ja'Quan McMillian on a four-year extension through 2030 that's worth $52 million.",
+        "teams": [
+          "DEN"
+        ],
+        "outlet": "ESPN"
+      },
+      {
+        "id": "nfl-h15",
+        "title": "Broncos mourn Jamar Cain: Chevelle tribute, patches planned as injury-ravaged Dolphins visit",
+        "summary": "— The Miami Dolphins hobble into Denver with several key starters sidelined, including quarterback Malik Willis, running back De'Von Achane, defensive tackle Zach Sieler and wide receiver Malik...",
+        "teams": [
+          "DEN",
+          "MIA"
+        ],
+        "outlet": "ESPN"
+      },
+      {
+        "id": "nfl-h16",
+        "title": "Michael Pittman: Pops up on injury report",
+        "summary": "Pittman (foot) was listed as a limited participant in Thursday's practice, Brooke Pryor of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+        "outlet": "RotoWire"
+      },
+      {
+        "id": "nfl-h17",
+        "title": "Drew Lock is unlikely to return this season",
+        "summary": "The Seahawks went into the week considering a quarterback change, but that option went off the table when they placed Drew Lock on injured reserve on Tuesday.",
+        "outlet": "ProFootballTalk"
+      },
+      {
+        "id": "nfl-h18",
+        "title": "Why Matt Bowen has T.J. Hockenson as a top-5 TE in Week 13",
+        "summary": "Why Matt Bowen has T.J. Hockenson as a top-5 TE in Week 13",
+        "outlet": "ESPN"
+      },
+      {
+        "id": "nfl-h19",
+        "title": "Gayle Benson: Not the right time to make changes, when the season ends, you'll know something",
+        "summary": "The Saints' owner reiterated on Thursday that she's not going to be making changes at GM or HC during the season.",
+        "outlet": "ProFootballTalk"
+      },
+      {
+        "id": "nfl-h20",
+        "title": "Cardinals designate Jeremiyah Love to return from injured reserve",
+        "summary": "Cardinals rookie running back Jeremiyah Love was expected to practice Wednesday.",
+        "teams": [
+          "ARI"
         ],
         "outlet": "ProFootballTalk"
       },
       {
-        "id": "nfl-h30",
-        "title": "Where the Falcons stand right now in the NFC South and playoff hunt",
-        "summary": "Here’s where the Falcons stand after Week 12.",
+        "id": "nfl-h21",
+        "title": "Gayle Benson gives nod to miffed Saints fans, says no big changes during season",
+        "summary": "Saints owner Gayle Benson said she won't make any decisions about the futures of her coaches or staff during the season.",
         "teams": [
-          "ATL"
+          "NO"
+        ],
+        "outlet": "ESPN"
+      },
+      {
+        "id": "nfl-h22",
+        "title": "Caleb Williams practices fully on Thursday",
+        "summary": "The Bears seem poised to have their star quarterback in Week 13.",
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nfl-h23",
+        "title": "No practice for Pat Freiermuth Thursday",
+        "summary": "Steelers TE Pat Freiermuth is dealing with an illness and was not able to practice Thursday but still has chance to play",
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nfl-h24",
+        "title": "Steelers WR DK Metcalf limited in Thursday’s practice with new injury",
+        "summary": "DK Metcalf limited in practice with new injury.",
+        "teams": [
+          "PIT"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nfl-h25",
+        "title": "Lions look to get back on track after disappointing loss to Chicago, facing the struggling Falcons",
+        "summary": "— The Detroit Lions are eager to get cooking again after a fourth-quarter meltdown on Thanksgiving Day.",
+        "teams": [
+          "ATL",
+          "DET"
+        ],
+        "outlet": "ESPN"
+      },
+      {
+        "id": "nfl-h26",
+        "title": "Steelers are still adjusting to a new normal after Aaron Rodgers' exit as surging Houston visits",
+        "summary": "— All is not fixed with the Pittsburgh Steelers.",
+        "teams": [
+          "PIT",
+          "HOU"
+        ],
+        "outlet": "ESPN"
+      },
+      {
+        "id": "nfl-h27",
+        "title": "Chargers face Buccaneers in matchup of struggling teams",
+        "summary": "— Two struggling teams that entered the season with high expectations meet on the NFL schedule in Week 13.",
+        "teams": [
+          "TB",
+          "LAC"
+        ],
+        "outlet": "ESPN"
+      },
+      {
+        "id": "nfl-h28",
+        "title": "The Rams defense is doing WHAT?",
+        "summary": "Teams are finding it historically hard to score against Chris Shula",
+        "teams": [
+          "LAR"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nfl-h29",
+        "title": "Dolphins fan confidence survey: Week 13 at Denver Broncos",
+        "summary": "Welcome to SB Nation Reacts, a survey of fans across the NFL. Throughout the year we ask questions of the most plugged-in Dolphins fans and fans across the country. The Miami Dolphins fell to 1-10 with a loss in Week 12, their fifth-straight defeat. This time, they lost to the New York Jets, who av…",
+        "teams": [
+          "DEN",
+          "MIA"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nfl-h30",
+        "title": "Seahawks expect Quenton Nelson to practice this week",
+        "summary": "The Seahawks have only had Quenton Nelson at left guard in one game since they acquired him in a trade with the Colts, but it looks like Nelson is starting to move back toward the lineup.",
+        "teams": [
+          "SEA"
         ],
         "outlet": "Yahoo Sports"
       }
@@ -279,243 +268,188 @@
     "teamStories": [
       {
         "id": "nfl-tm1",
-        "title": "WARNING: Can Las Vegas Raiders STILL Compete With Brock Bowers and Jermod McCoy Injuries?",
-        "teams": [
-          "LV"
-        ],
-        "outlet": "kens5.com"
+        "title": "Ashton Jeanty has become one of the best receiving backs in the NFL",
+        "summary": "The Las Vegas Raiders’ Ashton Jeanty was seen as a can’t-miss prospect coming out of Boise State. He was known for his running ability and ability to break tackles, with expectations that he would bring those talents to the NFL. However, Jeanty has struggled as a runner his first two seasons. This …",
+        "outlet": "Silver And Black Pride",
+        "detail": "CLEVELAND, OHIO - NOVEMBER 29: Ashton Jeanty #2 of the Las Vegas Raiders runs with the ball during an NFL football game against the Cleveland Browns at Huntington Bank Field on November 29, 2026 in Cleveland, Ohio. (Photo by Kevin Sabitus/Getty Images) | Getty Images The Las Vegas Raiders’ Ashton Jeanty was seen as a can’t-miss prospect coming out of Boise State. He was known for his running ability and ability to break tackles, with expectations that he would bring those talents to the NFL. However, Jeanty has struggled as a runner his first two seasons. This season he is averaging only 3.4 yards per carry and has one touchdown. It has not been an ideal start to his career as a running back. On the flip side, Jeanty has surprised in the receiving department. As a rookie, he caught 55 passes and scored 5 touchdowns. This season is on an even better pace. He has 54 catches for 573 yards and 4 touchdowns. He has become a weapon in the passing game, and Kubiak is finding ways to get him the football. Against the Broncos, fans saw Mendoza hit him on a wheel route that went for 68 yards. This was such a great play by Kubiak because throughout the game the Broncos were using a DL to cov…"
       },
       {
         "id": "nfl-tm2",
-        "title": "Raiders opponents have knack for the sack",
+        "title": "Why Raiders Are the True Definition of a Wild Card",
         "teams": [
           "LV"
         ],
-        "outlet": "KLAS 8 News Now"
+        "outlet": "Sports Illustrated"
       },
       {
         "id": "nfl-tm3",
-        "title": "‘The Most Likable Pro Athlete,’ ‘Impossible Not To Like’ — Dave Portnoy Reacts to Raiders QB Fernando Mendoza Becoming a Fan Favorite",
+        "title": "Raiders’ Maxx Crosby delivers strong warning about QB Fernando Mendoza",
         "teams": [
           "LV"
         ],
-        "outlet": "Yahoo Sports"
+        "outlet": "AOL.com"
       },
       {
         "id": "nfl-tm4",
-        "title": "Browns Receive High PFF Marks in the Trenches After Loss to Raiders",
+        "title": "Klint Kubiak's first Raiders season shows how far the offense has come",
         "teams": [
-          "CLE",
           "LV"
         ],
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-tm5",
-        "title": "GAMECHANGER: Las Vegas Raiders GM Eyes Zereoue Williams, LEONARD MOORE Draft HYPE",
+        "title": "Ranking top 2026 NFL rookies: Arvell Reese, Fernando Mendoza, others in top 10",
+        "summary": "How does Fernando Mendoza stack up among rookies after his third start? Does Arvell Reese have the edge over David Bailey on defense? Here's our top-10 rookie list.",
         "teams": [
-          "LV"
+          "NYG",
+          "WSH",
+          "CLE"
         ],
-        "outlet": "WUSA9"
+        "outlet": "ESPN",
+        "detail": "A lot has changed since our last round of rookie rankings after Week 7. Quarterback Fernando Mendoza , the No. 1 pick, became the Raiders' starter in Week 10 -- and he just won his first game as the starter Sunday. Running backs Jonah Coleman (Broncos) and Emmett Johnson (Chiefs) both topped 100 rushing yards in Week 11. And Jets edge rusher David Bailey has had back-to-back games with two sacks. Heading into Week 13, we're taking another look at the rookie class. To form our rankings, we used top-15 lists from four NFL analysts and reporters -- Matt Bowen, Jeff Legwold, Jordan Reid and Ben Solak -- and made a consensus top 10. Our experts then identified which rookie could make an impact in the playoffs, the team with the best overall rookie class, one underperforming first-rounder and one overperforming late-rounder. Let's get into the list, starting with two of New York's finest. Jump to a section: Top 10 | Just missed Big questions 1. Arvell Reese , Edge, New York Giants Stats: 95 tackles, 4.5 sacks, 1 forced fumble, 1 interception Drafted: No. 5 Ranking after Week 7: Tied for No. 1 There's a rookie getting acclimated over the course of his first season, and then there's Reese…"
       },
       {
         "id": "nfl-tm6",
-        "title": "AFC PLAYOFF HUNT: Las Vegas Raiders, Josh Allen, Deshaun Watson and AFC Race SHAKEUP Breakdown",
+        "title": "Fernando Mendoza could finally get Brock Bowers back after Raiders bye",
         "teams": [
           "LV"
         ],
-        "outlet": "fox61.com"
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-tm7",
-        "title": "IMPACT: Las Vegas Raiders Target Nakobe Dean and Quay Walker to STRENGTHEN Defensive Core",
+        "title": "2027 NFL free agency: Early top 25 list, plus predicting who might re-sign",
+        "summary": "We listed the NFL's top 25 pending free agents, including Puka Nacua, Joey Porter Jr. and Sam LaPorta. Plus, we have intel on who might return to their current team.",
         "teams": [
-          "LV"
+          "LAC",
+          "LAR",
+          "DET"
         ],
-        "outlet": "localmemphis.com"
+        "outlet": "ESPN",
+        "detail": "With six weeks left in the 2026 NFL season , all 32 front offices are starting to think about offseason plans. And that includes what they're going to do in 2027 free agency , which begins with the negotiation period on March 9. (Free agents can officially sign two days later on March 11.) Let's get an early start on who might be in the mix. NFL analyst Matt Bowen and national NFL reporter Jeremy Fowler looked at the current group of players primed to hit unrestricted free agency (expiring contracts or deals in line to void) and ranked the top 25 who could be available. Bowen broke down what these playmakers -- including just one quarterback -- bring on the field. And Fowler weighed in with the latest buzz on whether each might be re-signed or franchise-tagged by their 2026 team. It's important to remember that players don't always reach free agency just because their contracts are expiring, so this list won't look the same in March. We'll see more extensions and a few franchise tags before free agency, just as players will join the free agent pool via cuts. But without further ado, let's get into the top 25 -- plus 12 honorable mentions. (Note: All ages are as of Sept. 2, 2027, a…"
       },
       {
         "id": "nfl-tm8",
-        "title": "Raiders Castoff Headed to a Contender, \"Surprise\" at Spytek's Move",
+        "title": "Ranking the best NFL free agent signings from the 2026 offseason through Week 12",
+        "summary": "Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals.",
         "teams": [
+          "KC",
+          "CIN",
           "LV"
         ],
-        "outlet": "Sports Illustrated"
+        "outlet": "ESPN",
+        "detail": "People like me often say that it takes several years to really evaluate a draft class. Evaluating free agent signings shouldn't take anywhere near as long, though. NFL teams are signing players who have already established themselves in the pros. In most cases, they're being signed to make an immediate impact, with most or all of the guaranteed money in their contracts coming in Year 1. And so, with 12 weeks of the NFL season in the books, it feels like the right time to evaluate who nailed free agency and who missed the mark. Today, I've decided to take a comprehensive look at veteran free agency and rank the 165 players who signed this offseason from best to worst. Yes, that's 165 players . A few caveats here. I haven't included players who weren't able to hit unrestricted free agency because they were restricted or tagged, such as quarterback Daniel Jones , who received the transition tag from the Colts before signing a new deal. I also won't include players who re-signed with their existing teams before free agency opened, such as running back Javonte Williams or center Connor McGovern , but I will include players who were available to the rest of the league as free agents bef…"
       },
       {
         "id": "nfl-tm9",
-        "title": "Maxx Crosby makes feelings clear on Raiders future after failed Ravens trade",
+        "title": "Seven things Solak thinks for NFL Week 13: Takes on Mendoza, Gibbs, Steelers, more",
+        "summary": "Get ready for Week 13 with takes on Fernando Mendoza's first three starts, Jahmyr Gibbs' incredible season, the Steelers' post-Rodgers glow ending and more.",
         "teams": [
-          "BAL",
-          "LV"
+          "LV",
+          "SEA",
+          "DET"
         ],
-        "outlet": "HITC"
+        "outlet": "ESPN",
+        "detail": "Are you excited for NFL Week 13 ? Quarterbacks Mason Rudolph , Tommy DeVito , DJ Uiagalelei and Mac Jones all got their first starts of the season last week. That's now 56 different starting quarterbacks through 12 weeks, the most for a season without replacement players. And guess what? Kedon Slovis might make it 57 for the Cardinals (3-9) against the Eagles (4-7) in Week 13. That will be the matchup we break down this week in the column -- nah, just kidding. Every Tuesday of the NFL season, I'll turn the page from the previous week to the upcoming one with seven things I think. These aren't full-scale predictions. They aren't concrete takeaways from the past week of NFL action, either; those are fired off Sunday or Monday. Instead, these are the uncertain topics. They are things that might be true, but it'll probably take the next few games to find out. And at the bottom, you'll find a few extra half-thoughts ... just those little inklings I'm unable to shake. Subscribe: 'ESPN's Leaguewide' This week, I'll start by declaring that Fernando Mendoza is destined for greatness, try to give Jahmyr Gibbs the MVP award and explain why the Bears might struggle without their tight ends. J…"
       },
       {
         "id": "nfl-tm10",
-        "title": "Vikings waive Jauan Jennings, claim Cody White from Raiders",
-        "teams": [
-          "LV",
-          "MIN"
-        ],
-        "outlet": "KNBR"
+        "title": "Jackson Powers-Johnson’s tenure takes another frustrating turn",
+        "summary": "Former starting guard now dealing with serious injury",
+        "outlet": "Yahoo Sports",
+        "detail": "(Photo by Brooke Sutton/Getty Images) | Getty Images The 2026 season was always going to be a pivotal season for Las Vegas Raiders’ young offensive lineman Jackson Powers-Johnson. In the end, the season will end being another disappointing chapter in his NFL career. The Raiders put Powers-Johnson — a second-round draft pick in 2024 — on the injured reserve after he suffered a torn Achilles injury last week. The injury is season ending and it could potentially affect his preparation for next season. IHe will end up missing 18 games in his first three seasons with 25 starts. Powers-Johnson, 23, began the season the starting right guard, but lasted just four games as the starter. He was benched in his second season as well after starting 14 games as a rookie. Powers-Johnson was highly regarded when he came out in the draft and he showed promise as a rookie. But he had had injury and production issues and now, he will be entering his contract year coming off yet another injury and buried as a depth piece. That’s not what the team envisioned after his roookie season."
       },
       {
         "id": "nfl-tm11",
-        "title": "Raiders injury blow worsens Fernando Mendoza’s historic sack problem",
-        "summary": "Fernando Mendoza’s life behind the Raiders’ offensive line isn’t getting any easier. Las Vegas announced Monday that guard Jackson Powers-Johnson will undergo season-ending surgery after tearing his Achilles during Friday’s...",
+        "title": "5 players on Raiders’ 2027 free agency wish list to watch for in Week 13",
         "teams": [
           "LV"
         ],
-        "outlet": "Yahoo Sports"
+        "outlet": "Just Blog Baby"
       },
       {
         "id": "nfl-tm12",
-        "title": "What does Klint Kubiak want the Raiders to get out of their bye week?",
-        "summary": "For Kubiak’s Raiders, that means using the bye week to refresh and recharge away from the team facility, with their families, ideally.",
+        "title": "Submit your bye week Las Vegas Raiders mailbag questions!",
+        "summary": "If you felt a big draft recently, that’s me taking a big sigh of relief after a close, hard-fought and much-needed Las Vegas Raiders victory in Week 12 against the Cleveland Browns. Also, I feel like I can finally breathe now that the Raiders have their bye week. The late byes are no joke, but […]",
         "teams": [
           "LV"
         ],
-        "outlet": "Las Vegas Review-Journal"
+        "outlet": "Silver And Black Pride"
       },
       {
         "id": "nfl-tm13",
-        "title": "A rainy night, no turnovers and a rookie breakthrough for Raiders QB Fernando Mendoza",
+        "title": "Raiders: Submit your bye week mailbag questions!",
         "teams": [
           "LV"
         ],
-        "outlet": "Bozeman Daily Chronicle"
+        "outlet": "Silver And Black Pride"
       },
       {
         "id": "nfl-tm14",
-        "title": "How Fernando Mendoza Helping Both Sides of Ball for Raiders",
+        "title": "5 Fernando Mendoza stats Raiders fans will love so far (and 3 they won't)",
+        "teams": [
+          "LV"
+        ],
+        "outlet": "Just Blog Baby"
+      },
+      {
+        "id": "nfl-tm15",
+        "title": "4 Raiders Unsung Heroes After First 12 Weeks of Season",
         "teams": [
           "LV"
         ],
         "outlet": "Sports Illustrated"
       },
       {
-        "id": "nfl-tm15",
-        "title": "Raiders rookie report: Tracking Las Vegas' 2026 class through Week 12",
-        "teams": [
-          "LV"
-        ],
-        "outlet": "Raleigh News & Observer"
-      },
-      {
         "id": "nfl-tm16",
-        "title": "Las Vegas Raiders' locker room full of energy heading into the bye week",
+        "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS BYE WEEK check-in, & WILD CARD push",
         "teams": [
           "LV"
         ],
-        "outlet": "KTNV Las Vegas"
+        "outlet": "11Alive.com"
       },
       {
         "id": "nfl-tm17",
-        "title": "Crazy and memorable stats from the Raiders' Week 12 game vs. Browns",
+        "title": "How active NFL players continue to redefine all-time sack list",
+        "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "teams": [
-          "CLE",
-          "LV"
+          "LAR",
+          "PIT",
+          "DAL"
         ],
-        "outlet": "Centre Daily Times"
+        "outlet": "ESPN"
       },
       {
         "id": "nfl-tm18",
-        "title": "Raiders OL Jackson Powers-Johnson will undergo season-ending Achilles surgery",
-        "summary": "Raiders offensive lineman Jackson Powers-Johnson tore his Achilles during Friday's practice, coach Klint Kubiak confirmed Monday.",
+        "title": "Fernando Mendoza embarks on a new Las Vegas adventure without the Raiders, making his best taco yet",
         "teams": [
           "LV"
         ],
-        "outlet": "ProFootballTalk"
+        "outlet": "MARCA"
       },
       {
         "id": "nfl-tm19",
-        "title": "Raiders star roasts Fernando Mendoza’s style on national TV",
-        "summary": "Maxx Crosby criticizes Fernando Mendoza's fashion style.Fernando Mendoza picked up his first win as an NFL starter Sunday night. He also gave Maxx Crosby an idea for Christmas. NBC’s Devin...",
+        "title": "NFL players honor foundations and causes close to home with My Cause My Cleats",
+        "summary": "NFL Weeks 12 and 13 mean special cleats around the league as part of the \"My Cause My Cleats\" campaign.",
+        "teams": [
+          "ARI",
+          "ATL",
+          "BAL"
+        ],
+        "outlet": "ESPN"
+      },
+      {
+        "id": "nfl-tm20",
+        "title": "Raiders sneaking into playoffs could totally happen",
         "teams": [
           "LV"
         ],
         "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nfl-tm20",
-        "title": "Raiders lineman officially done for season with Achilles tear",
-        "summary": "The Las Vegas Raiders announced Jackson Powers-Johnson will miss the remainder of the season after suffering a torn Achilles in practice.",
-        "teams": [
-          "LV"
-        ],
-        "outlet": "Las Vegas Review-Journal"
       }
     ],
-    "results": [
-      {
-        "id": "nfl-r1",
-        "game": "Panthers (6-5) 38 at Buccaneers (3-8) 20",
-        "status": "Final",
-        "note": "Week 12",
-        "date": "2026-12-01T01:15Z",
-        "notable": true,
-        "flags": [
-          "NFC South game",
-          "big game: Bucky Irving 15 car, 144 yds, 2 TD",
-          "big game: Chuba Hubbard 25 car, 198 yds, 3 TD"
-        ],
-        "keyPlayers": [
-          "Bryce Young (CAR): 22/29, 304 yds, 2 TD",
-          "Chuba Hubbard (CAR): 25 car, 198 yds, 3 TD",
-          "Jalen Coker (CAR): 6 rec, 162 yds, 1 TD",
-          "Tyrel Dodson (CAR): 1 sack, 1 INT, 9 tkl",
-          "Baker Mayfield (TB): 31/46, 323 yds, 1 TD, 2 INT",
-          "Bucky Irving (TB): 15 car, 144 yds, 2 TD",
-          "Emeka Egbuka (TB): 7 rec, 74 yds, 1 TD",
-          "Calijah Kancey (TB): 1 sack, 4 tkl"
-        ]
-      },
-      {
-        "id": "nfl-r2",
-        "game": "Raiders (5-7) 16 at Browns (6-5) 13",
-        "status": "Final",
-        "note": "Week 12",
-        "date": "2026-11-30T01:20Z",
-        "notable": true,
-        "flags": [
-          "Jack’s team",
-          "close finish (3-point margin)"
-        ],
-        "keyPlayers": [
-          "Fernando Mendoza (LV): 11/15, 174 yds, 1 TD",
-          "Ashton Jeanty (LV): 15 car, 42 yds",
-          "Michael Mayer (LV): 5 rec, 73 yds, 1 TD",
-          "Kwity Paye (LV): 1 sack, 3 tkl",
-          "Deshaun Watson (CLE): 24/37, 270 yds, 1 TD",
-          "Quinshon Judkins (CLE): 12 car, 42 yds",
-          "Jerry Jeudy (CLE): 5 rec, 70 yds, 1 TD",
-          "Carson Schwesinger (CLE): 2 sacks, 14 tkl"
-        ]
-      }
-    ],
-    "standoutCandidates": [
-      {
-        "id": "nfl-sp1",
-        "line": "Chuba Hubbard (CAR): 25 car, 198 yds, 3 TD, W 38–20 at Buccaneers"
-      },
-      {
-        "id": "nfl-sp2",
-        "line": "Bucky Irving (TB): 15 car, 144 yds, 2 TD, L 38–20 vs Panthers"
-      },
-      {
-        "id": "nfl-sp3",
-        "line": "Jalen Coker (CAR): 6 rec, 162 yds, 1 TD, W 38–20 at Buccaneers"
-      },
-      {
-        "id": "nfl-sp4",
-        "line": "Bryce Young (CAR): 22/29, 304 yds, 2 TD, W 38–20 at Buccaneers"
-      },
-      {
-        "id": "nfl-sp5",
-        "line": "Emeka Egbuka (TB): 7 rec, 74 yds, 1 TD, L 38–20 vs Panthers"
-      }
-    ],
+    "results": [],
+    "standoutCandidates": [],
     "recapGuide": "Recap every game.",
     "standings": [
       {
@@ -568,10 +502,7 @@
         "BUF W7: 7 straight wins, now 10–1.",
         "CHI W6: 6 straight wins, now 9–2.",
         "LAR W5: 5 straight wins, now 7–4.",
-        "SF W4: 4 straight wins, now 10–1.",
-        "Chuba Hubbard (CAR): 25 CAR, 198 YDS, 3 TD against the Buccaneers.",
-        "Jalen Coker (CAR): 6 REC, 162 YDS, 1 TD against the Buccaneers.",
-        "Baker Mayfield (TB): 31/46, 323 YDS, 1 TD, 2 INT against the Panthers."
+        "SF W4: 4 straight wins, now 10–1."
       ],
       "cold": [
         "BAL L7: 7 straight losses, now 4–8.",
@@ -583,10 +514,10 @@
     "majorInjuries": [
       {
         "id": "nfl-i1",
-        "player": "Carson Beck",
+        "player": "Jeremiyah Love",
         "team": "ARI",
         "status": "Out",
-        "injury": "Back (spasms)"
+        "injury": "Right ankle (sprain)"
       },
       {
         "id": "nfl-i2",
@@ -597,87 +528,87 @@
       },
       {
         "id": "nfl-i3",
-        "player": "Jack Campbell",
-        "team": "DET",
-        "status": "Out",
-        "injury": "Neck"
-      },
-      {
-        "id": "nfl-i4",
-        "player": "Jarrian Jones",
-        "team": "JAX",
-        "status": "Out",
-        "injury": "Left knee"
-      },
-      {
-        "id": "nfl-i5",
-        "player": "Bhayshul Tuten",
-        "team": "JAX",
-        "status": "Out",
-        "injury": "Right ankle"
-      },
-      {
-        "id": "nfl-i6",
-        "player": "Parker Washington",
-        "team": "JAX",
-        "status": "Out",
-        "injury": "Shoulder"
-      },
-      {
-        "id": "nfl-i7",
-        "player": "Walker Little",
-        "team": "JAX",
-        "status": "Out",
-        "injury": "Knee"
-      },
-      {
-        "id": "nfl-i8",
         "player": "Jackson Powers-Johnson",
         "team": "LV",
         "status": "Out",
-        "injury": "Achilles"
+        "injury": "Achilles (surgery)"
+      },
+      {
+        "id": "nfl-i4",
+        "player": "Malik Willis",
+        "team": "MIA",
+        "status": "Out",
+        "injury": "Abdomen"
+      },
+      {
+        "id": "nfl-i5",
+        "player": "Tyler Shough",
+        "team": "NO",
+        "status": "Out",
+        "injury": "Right shoulder - ac joint (sprain)"
+      },
+      {
+        "id": "nfl-i6",
+        "player": "De'Zhaun Stribling",
+        "team": "SF",
+        "status": "Out",
+        "injury": "Left ankle (surgery)"
+      },
+      {
+        "id": "nfl-i7",
+        "player": "Drew Lock",
+        "team": "SEA",
+        "status": "Out",
+        "injury": "Right elbow (tendinitis)"
+      },
+      {
+        "id": "nfl-i8",
+        "player": "Chris Stoll",
+        "team": "SEA",
+        "status": "Out",
+        "injury": "Neck (stinger)"
       }
     ],
     "transactions": [
       {
         "id": "nfl-t1",
-        "type": "Injured reserve",
-        "text": "Atlanta Falcons: Placed DB Delarrin Turner-Yell on injured reserve."
+        "type": "Signing",
+        "text": "Chicago Bears: Signed DB Isaac Yiadom to the practice squad. Placed OL Caden Barnett on the practice squad injured list."
       },
       {
         "id": "nfl-t2",
         "type": "Signing",
-        "text": "Buffalo Bills: Signed QB Clayton Tune to the practice squad."
+        "text": "Dallas Cowboys: Signed DB Juanyeh Thomas to the practice squad."
       },
       {
         "id": "nfl-t3",
-        "type": "Release",
-        "text": "Chicago Bears: Released DB Keidron Smith from the practice squad. Signed RB Dameon Pierce to the practice squad."
+        "type": "Signing",
+        "text": "Denver Broncos: Signed CB Ja'Quan McMillian to a four-year contract extension."
       },
       {
         "id": "nfl-t4",
-        "type": "Move",
-        "text": "Dallas Cowboys: Designated LB Malachi Lawrence to return from injured reserve."
+        "type": "Signing",
+        "text": "Miami Dolphins: Signed WR Jalen Reagor to the active roster. Signed EDGE BJ Ojulari to the practice squad."
       },
       {
         "id": "nfl-t5",
-        "type": "Injured reserve",
-        "text": "Detroit Lions: Placed DE Anthony Lucas on the practice squad injured list. Reinstated LB Devin White from injured reserve."
+        "type": "Signing",
+        "text": "New York Jets: Signed DE Nate Lynn to the practice squad."
       },
       {
         "id": "nfl-t6",
-        "type": "Release",
-        "text": "Tennessee Titans: Claimed LB Tatum Bethune off waivers from San Francisco. Released K Matthew Wright from the practice squad. Signed DB Nazeeh Johnson to the practice squad. Waived LB Mohamoud Diabate."
+        "type": "Signing",
+        "text": "Philadelphia Eagles: Signed RB Jaydon Blue to the practice squad."
       },
       {
         "id": "nfl-t7",
-        "type": "Signing",
-        "text": "Las Vegas Raiders: Signed OT Amari Kight to the practice squad."
+        "type": "Move",
+        "text": "Arizona Cardinals: Designated RB Jeremiyah Love to return from injured reserve."
       },
       {
         "id": "nfl-t8",
-        "type": "Roster",
-        "text": "Minnesota Vikings: Claimed WR Cody White off waivers from Las Vegas. Waived WR Jauan Jennings."
+        "type": "Signing",
+        "text": "Seattle Seahawks: Signed QB Nick Mullens to the active roster. Placed LS Chris Stoll on injured reserve."
       }
     ],
     "statLeaders": [
@@ -722,226 +653,212 @@
         "leaders": "Joe Burrow (CIN) 30; Dak Prescott (DAL) 27; C.J. Stroud (HOU) 24; Kirk Cousins (MIN) 23; Brock Purdy (SF) 23"
       }
     ],
-    "targetWords": 880
+    "targetWords": 580
   },
   "nba": {
     "stories": [
       {
         "id": "nba-h1",
-        "title": "Jersey Bulls boss Powell undergoes emergency surgery",
-        "summary": "Jersey Bulls manager Elliot Powell will miss the next two games after undergoing emergency surgery.",
-        "teams": [
-          "CHI"
-        ],
-        "outlet": "Yahoo Sports",
-        "detail": "Elliot Powell took over as Jersey Bulls manager in the summer of 2024 [Lauren Queree/Jersey Bulls] Jersey Bulls manager Elliot Powell will miss the next two games after undergoing emergency surgery. Powell, who has led the islanders since the summer of 2024, had his appendix removed on Monday night. Bulls will host Hartley Wintney at Springfield on Tuesday evening before Binfield visit the island on Saturday. Jersey Bulls are currently fourth in Isthmian League South Central after their 1-0 loss at home to fellow title challengers Bognor Regis Town last Saturday. Powell is hoping to be released from hospital in time to watch Tuesday night’s game from home. “Everyone at Jersey Bulls wishes Elliot a speedy recovery and we look forward to seeing him back in the dugout soon,” the club said in a statement. Related internet links Jersey Bulls"
+        "title": "Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft",
+        "summary": "Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft",
+        "outlet": "ESPN"
       },
       {
         "id": "nba-h2",
+        "title": "LSU to remain in SEC as 'a member in good standing' after meeting with conference",
+        "summary": "The agreement comes after LSU men's basketball coach played RJ Luis Jr., a player who had signed a professional contract.",
+        "outlet": "Yahoo Sports",
+        "detail": "After Will Wade played a player who had signed an NBA contract, LSU will not be kicked out of the SEC. The SEC announced Thursday that it and LSU had come \"to an agreement to allow LSU to remain a member in good standing of the Southeastern Conference.\" The league said that the agreement included \"meaningful measures to address the seriousness of the issues\" but those measures and other details would remain confidential. The conference's statement came after LSU president Wade Rousse met with SEC board chair and Tennessee chancellor Donde Plowman, along with SEC commissioner Greg Sankey. Their meeting was held Thursday as the SEC moved a potential expulsion vote from Thursday to Monday. \"LSU is committed to following the rules of the Southeastern Conference and we take responsibility for our actions,\" Rousse said in a statement. \"We affirm that our actions have caused turmoil for the conference, and we are working in good faith to make things right.\" Kicking LSU out of the conference always felt like a drastic step, but it was one that was first brought up months ago. As LSU football coach Lane Kiffin moved to potentially add players who had been in NFL training camps to his roste…"
+      },
+      {
+        "id": "nba-h3",
+        "title": "Doug Christie shares heartfelt message after Kings firing, 'Truly been an honor'",
+        "summary": "Sacramento Kings have agreed to part ways with head coach Doug Christie on Dec. 3. Christie took to social media to share an emotional message.",
+        "teams": [
+          "SAC"
+        ],
+        "outlet": "Yahoo Sports",
+        "detail": "The Sacramento Kings have parted ways with their head coach Doug Christie after getting off to their worst start in franchise history at 2-19. Christie took over the reins on the sideline in December 2024 after the Kings fired Mike Brown. Christie finished the season with a 27-24 record, but it was the most success he'd see as head coach. The next two years were tumultuous, filled with loss after loss until management reached a breaking point. Christie went 51-103 overall during his tenure as Kings head coach despite putting his heart and soul into building a winning product for Sacramento fans. Christie lamented his passion for the Kings in a heartfelt social media message, thanking the team, the city of Sacramento, and its fans, whom he's repeatedly called the \"best fans in the world.\" .oembed-frame {width:100%;height:100%;margin:0;border:0;} 👑💜 https://t.co/V16Qg4K80F — Douglas Christie (@TheDougChristie) December 3, 2026 \"Sacramento has been part of my life for more than 25 years, and it has truly been an honor to wear the Kings jersey as a player and to have had the incredible opportunity to lead this team as head coach,\" Christie wrote. \"Both experiences mean more to me an…"
+      },
+      {
+        "id": "nba-h4",
+        "title": "Kings fire Doug Christie after NBA-worst 2-19 start to season",
+        "summary": "The Kings, who have the NBA's worst record at 2-19, have fired head coach Doug Christie, with Mike Woodson assuming the role of interim head coach.",
+        "teams": [
+          "SAC"
+        ],
+        "outlet": "ESPN",
+        "detail": "The Sacramento Kings have fired head coach Doug Christie after a disappointing 2-19 start to the season, with associate coach Mike Woodson assuming duties as interim head coach. General manager Scott Perry informed Christie of the coaching change Thursday morning, a source told ESPN's Shams Charania. The move comes after Wednesday's 116-101 loss in Phoenix extended the Kings' losing streak to five games. \"I want to thank Doug for his contributions as head coach and for the commitment he's shown to the Kings over the years, both as a player and as a coach,\" Perry said in a statement. \"I have a great deal of respect for Doug and what he means to Sacramento. We wish him nothing but the best.\" The Kings had other losing streaks of six and eight games in the first two months of the season and have the NBA's worst record. Perry is expected to undergo an extensive search for a full-time replacement after the season, and veteran Tom Thibodeau, the two-time Coach of the Year who was fired by the Knicks after the 2025 season, is expected to be a strong candidate, sources told ESPN. The franchise will also talk to other former head coaches and assistants across the league. Perry was part of …"
+      },
+      {
+        "id": "nba-h5",
+        "title": "Shams Charania details what's next for Kings after Doug Christie's firing",
+        "summary": "Shams Charania details what's next for Kings after Doug Christie's firing",
+        "teams": [
+          "SAC"
+        ],
+        "outlet": "ESPN"
+      },
+      {
+        "id": "nba-h6",
         "title": "Get Your Latest NBA News From RealGM's Basketball Wiretap",
         "summary": "Get all the latest news and happenings from around the NBA with RealGM's Basketball Wiretap.",
         "outlet": "RealGM"
       },
       {
-        "id": "nba-h3",
-        "title": "Knicks fail to confirm Trump visit at White House",
-        "summary": "The New York Knicks fail to confirm whether they will become the first NBA champions to visit the White House during Donald Trump's presidential terms.",
-        "teams": [
-          "NY"
-        ],
-        "outlet": "Yahoo Sports",
-        "detail": "The New York Knicks defeated the San Antonio Spurs over five games to win the NBA title in June [Getty Images] The New York Knicks have failed to confirm whether they will become the first NBA champions to visit the White House during either of US President Donald Trump's two terms in office. The Athletic reported that the Knicks were not planning a White House visit to coincide with their game against the Washington Wizards on 18 December. The Knicks issued a statement saying, \"The NY Times, which owns the Athletic, is a biased left-wing publication that cannot be trusted to tell the truth\", although they failed to clarify when asked by BBC Sport whether they will make the visit or not. Knicks owner James Dolan is a friend of Trump's and has donated to his presidential campaigns. Trump was invited to game three of the NBA finals against the San Antonio Spurs in what was the only game the Knicks lost on the way to winning the best-of-seven series 4-1 - as they claimed their first title in 53 years in June. Following their title win Dolan said his team would be going to the White House, before coach Mike Brown said the matter was still being discussed internally. While no NBA champ…"
-      },
-      {
-        "id": "nba-h4",
-        "title": "Lakers' Redick to reach out to league about Luka Doncic officiating",
-        "summary": "Lakers coach JJ Redick said he intends to reach out to the league office to discuss how MVP candidate Luka Doncic is being officiated.",
-        "teams": [
-          "LAL"
-        ],
-        "outlet": "ESPN",
-        "detail": "HOUSTON -- After Luka Doncic 's free throw attempts decreased significantly over the past seven games, Los Angeles Lakers coach JJ Redick intends to reach out to the league office to discuss what he mockingly referred to as \"football rules\" being used to officiate the MVP candidate. \"I told the refs this tonight: For some reason, ever since the Charlotte game, it's been like football rules, particularly off ball,\" Redick said after the Lakers' 110-105 loss to the Houston Rockets on Monday night, when Doncic scored 26 points while shooting 9 of 26 from the floor and 6 of 6 from the free throw line. \"He has zero freedom of movement right now. \"I'll talk to [Monty McCutchen, NBA senior vice president and head of development and training for referee operations] and just figure out where we can help [Doncic], just figure out what we need to do to allow him to move off of the ball.\" Doncic, who led the league in free throws attempted with 10.1 per game last season, dipped into second behind Miami's Giannis Antetokounmpo in that category after Monday's loss. Doncic is averaging 9.4 free throws this season but only 6.4 during the seven-game stretch that started with a Nov. 17 overtime win…"
-      },
-      {
-        "id": "nba-h5",
-        "title": "Houston hosts Toronto following Barnes' 41-point performance",
-        "summary": "Toronto Raptors (8-11, ninth in the Eastern Conference) vs. Houston Rockets (16-5, second in the Western Conference)",
-        "teams": [
-          "HOU",
-          "TOR"
-        ],
-        "outlet": "ESPN",
-        "detail": "Toronto Raptors (8-11, ninth in the Eastern Conference) vs. Houston Rockets (16-5, second in the Western Conference) Houston; Tuesday, 8:30 p.m. EST LINE: Rockets -7.5; over/under is 217.5 BOTTOM LINE: Toronto visits the Houston Rockets after Scottie Barnes scored 41 points in the Raptors' 118-105 win against the Denver Nuggets . The Rockets have gone 11-1 in home games. Houston leads the Western Conference with 28.8 assists per game led by Alperen Sengun averaging 7.1. The Raptors are 4-4 on the road. Toronto scores 112.5 points while outscoring opponents by 1.8 points per game. The Rockets make 49.4% of their shots from the field this season, which is 2.0 percentage points higher than the Raptors have allowed to their opponents (47.4%). The Raptors average 11.8 made 3-pointers per game this season, 0.4 fewer makes per game than the Rockets give up. TOP PERFORMERS: Sengun is averaging 22.2 points, 8.8 rebounds and 7.1 assists for the Rockets. Fred VanVleet is averaging 2.5 made 3-pointers over the last 10 games. Immanuel Quickley is averaging 17.9 points and 6.9 assists for the Raptors. Barnes is averaging 18.5 points over the last 10 games. LAST 10 GAMES: Rockets: 8-2, averaging…"
-      },
-      {
-        "id": "nba-h6",
-        "title": "New Orleans and Los Angeles face off in conference matchup",
-        "summary": "Los Angeles Lakers (16-5, third in the Western Conference) vs. New Orleans Pelicans (7-15, 12th in the Western Conference)",
+        "id": "nba-h7",
+        "title": "Jokic’s future in Denver, Pelicans-Suns trade & NBA Cup preview with AM Hoops aka Casey Keirnan",
+        "summary": "KOC and Casey Kiernan preview the NBA Cup Quarterfinals.",
         "teams": [
           "NO",
-          "LAL"
+          "PHX"
         ],
-        "outlet": "ESPN",
-        "detail": "Los Angeles Lakers (16-5, third in the Western Conference) vs. New Orleans Pelicans (7-15, 12th in the Western Conference) New Orleans; Wednesday, 8 p.m. EST BOTTOM LINE: Western Conference foes New Orleans and Los Angeles face off on Wednesday. The Pelicans have gone 6-12 against Western Conference opponents. New Orleans is ninth in the Western Conference with 31.2 defensive rebounds per game led by Derik Queen averaging 5.5. The Lakers are 10-5 in Western Conference play. Los Angeles ranks sixth in the Western Conference shooting 36.2% from 3-point range. The Pelicans are shooting 45.0% from the field this season, 0.5 percentage points lower than the 45.5% the Lakers allow to opponents. The Lakers are shooting 47.7% from the field, 0.1% lower than the 47.8% the Pelicans' opponents have shot this season. TOP PERFORMERS: Zion Williamson is averaging 22.7 points, 5.8 rebounds and 1.7 steals for the Pelicans. Jordan Poole is averaging 16.8 points over the last 10 games. Austin Reaves is shooting 49.2% and averaging 24.1 points for the Lakers. Luka Doncic is averaging 3.4 made 3-pointers over the last 10 games. LAST 10 GAMES: Pelicans: 3-7, averaging 110.0 points, 46.2 rebounds, 22.3…"
-      },
-      {
-        "id": "nba-h7",
-        "title": "Thunder host the Nets in non-conference action",
-        "summary": "Brooklyn Nets (5-15, 14th in the Eastern Conference) vs. Oklahoma City Thunder (11-10, 10th in the Western Conference)",
-        "teams": [
-          "OKC",
-          "BKN"
-        ],
-        "outlet": "ESPN",
-        "detail": "Brooklyn Nets (5-15, 14th in the Eastern Conference) vs. Oklahoma City Thunder (11-10, 10th in the Western Conference) Oklahoma City; Wednesday, 8 p.m. EST BOTTOM LINE: Brooklyn visits Oklahoma City for a non-conference matchup. The Thunder have gone 6-2 in home games. Oklahoma City is fifth in the league with 50.8 points in the paint led by Shai Gilgeous-Alexander averaging 10.8. The Nets are 4-8 on the road. Brooklyn is 3-3 when it wins the turnover battle and averages 16.6 turnovers per game. The Thunder are shooting 46.4% from the field this season, 1.7 percentage points lower than the 48.1% the Nets allow to opponents. The Nets average 14.5 made 3-pointers per game this season, 1.0 fewer made shot on average than the 15.5 per game the Thunder allow. The teams play for the second time this season. The Thunder won the last matchup 109-101 on Dec. 1, with Gilgeous-Alexander scoring 31 points in the victory. TOP PERFORMERS: Ajay Mitchell is scoring 17.5 points per game and averaging 3.7 rebounds for the Thunder. Gilgeous-Alexander is averaging 31.4 points and 3.2 rebounds over the last 10 games. Julius Randle is averaging 22.1 points, six rebounds and 4.5 assists for the Nets. Mi…"
+        "outlet": "Yahoo Sports",
+        "detail": "Subscribe to The Kevin O'Connor Show Apple Podcasts | Spotify | YouTube Casey Kiernan joins KOC to react to the Suns-Pelicans trade. Is Phoenix quietly setting up a playoff run or just trading problems? Plus, should the Nuggets consider a Nikola Jokic trade if contract talks stall and is it time to re-evaluate SGA’s role with the Thunder? The duo also previews every match of the NBA Cup quarterfinals and breaks down Doug Christie’s firing in Sacramento. (0:40) Suns and Pelicans trade (6:37) Nuggets struggle vs. 76ers (17:30) Thunder reevaluating SGA (25:33) Cup Preview: Hawks vs. 76ers (29:59) Cup Preview: Mavericks vs. Spurs (39:29) Cup Preview: Celtics vs. Pistons (49:59) Cup Preview: Grizzlies vs. Trail Blazers (54:54) Sacramento Kings fire Doug Christie Denver Nuggets' Nikola Jokic looks on during the first half of an NBA basketball game against the Philadelphia 76ers, Wednesday, Dec. 2, 2026, in Philadelphia. (AP Photo/Chris Szagola) Chris Szagola 🖥️ Watch this full episode on the Yahoo Sports NBA YouTube channel Check out all episodes of The Kevin O'Connor Show and the rest of the Yahoo Sports podcast family at https://apple.co/3zEuTQj or at yahoosports.tv"
       },
       {
         "id": "nba-h8",
-        "title": "Mavericks take on the Magic in non-conference action",
-        "summary": "Orlando Magic (9-10, seventh in the Eastern Conference) vs. Dallas Mavericks (12-8, seventh in the Western Conference)",
-        "teams": [
-          "DAL",
-          "ORL"
-        ],
+        "title": "'Can You Hide... Shaq?': Where to watch, time, date",
+        "summary": "Contestants face off with the tall task of hiding the 7-footer.",
         "outlet": "ESPN",
-        "detail": "Orlando Magic (9-10, seventh in the Eastern Conference) vs. Dallas Mavericks (12-8, seventh in the Western Conference) Dallas; Wednesday, 8 p.m. EST BOTTOM LINE: The Orlando Magic visit the Dallas Mavericks in out-of-conference action. The Mavericks are 7-3 in home games. Dallas has a 2-1 record in one-possession games. The Magic are 8-4 on the road. Orlando is fourth in the Eastern Conference allowing just 110.6 points while holding opponents to 46.3% shooting. The Mavericks score 112.3 points per game, 1.7 more points than the 110.6 the Magic give up. The Magic average 107.9 points per game, 4.5 fewer than the 112.4 the Mavericks give up. TOP PERFORMERS: Cooper Flagg is scoring 24.4 points per game with 6.4 rebounds and 6.7 assists for the Mavericks. Kyrie Irving is averaging 16.3 points and 2.9 rebounds while shooting 40.4% over the last 10 games. Desmond Bane is scoring 18.5 points per game and averaging 3.8 rebounds for the Magic. Franz Wagner is averaging 27.9 points and 7.2 rebounds over the last 10 games. LAST 10 GAMES: Mavericks: 6-4, averaging 110.6 points, 41.1 rebounds, 27.4 assists, 10.8 steals and 5.1 blocks per game while shooting 45.2% from the field. Their opponen…"
+        "detail": "It's hard to miss a 7-footer like Shaquille O'Neal, but contestants will give their best effort in disguising him in \"Can You Hide... Shaq?\" Hosted by Nicole Byer, the competition's fast and unpredictable challenges have one goal: Keep the NBA legend from being spotted. Contestants vie for a \"Shaq-pot\" as the grand prize. Here's more information about the show. When does 'Can You Hide... Shaq?' air? The show premieres with two episodes Thursday and an additional two episodes on Dec. 10 starting at 9 p.m. ET. Where can you watch? All episodes will air on ABC and the ESPN App . They can be watched in the show's streaming hub ."
       },
       {
         "id": "nba-h9",
-        "title": "Charlotte faces Boston on 7-game road slide",
-        "summary": "Charlotte Hornets (5-14, 13th in the Eastern Conference) vs. Boston Celtics (13-8, fifth in the Eastern Conference)",
+        "title": "Struggling Lakers guard’s 3:30 a.m. post raises eyebrows after road win",
+        "summary": "The Lakers defeated the Pelicans 129-123 Wednesday night and flew straight home to Los Angeles after a much-needed win. Collin Sexton, who has a combined 17 points in the last...",
         "teams": [
-          "BOS",
-          "CHA"
+          "LAL"
         ],
-        "outlet": "ESPN",
-        "detail": "Charlotte Hornets (5-14, 13th in the Eastern Conference) vs. Boston Celtics (13-8, fifth in the Eastern Conference) Boston; Wednesday, 7:30 p.m. EST BOTTOM LINE: Charlotte will try to end its seven-game road skid when the Hornets face Boston. The Celtics have gone 11-3 against Eastern Conference opponents. Boston is 1/3 in games decided by 3 points or fewer. The Hornets are 5-10 against Eastern Conference opponents. Charlotte ranks last in the Eastern Conference scoring averaging just 102.4 points per game while shooting 41.2%. The Celtics are shooting 44.6% from the field this season, 3.3 percentage points lower than the 47.9% the Hornets allow to opponents. The Hornets average 14.2 made 3-pointers per game this season, 0.8 more makes per game than the Celtics give up. The teams meet for the second time this season. The Celtics won 119-80 in the last matchup on Nov. 7. TOP PERFORMERS: Jayson Tatum is averaging 26.4 points, 6.9 rebounds and 6.9 assists for the Celtics. Payton Pritchard is averaging 12.4 points over the last 10 games. Naz Reid is scoring 18.1 points per game with 8.2 rebounds and 2.5 assists for the Hornets. Coby White is averaging 19.0 points and 2.6 rebounds whil…"
+        "outlet": "Yahoo Sports",
+        "detail": "The Lakers defeated the Pelicans 129-123 Wednesday night and flew straight home to Los Angeles after a much-needed win. Collin Sexton, who has a combined 17 points in the last three games, went to the gym at 3:30 a.m. after the team had landed. The 27-year-old signed a two-year, $19 million deal with the Lakers in the offseason and was expected to be a backup ball handler for the team. Collin Sexton #10 of the Los Angeles Lakers handles the ball during the game against the San Antonio Spurs during the Emirates NBA Cup on Nov. 27, 2026 at the Frost Bank Center in San Antonio, Texas. NBAE via Getty Images pic.twitter.com/ychXhBfSlK — Khobi Price (@khobi_price) December 3, 2026 Thus far, it’s been a mixed bag for Sexton in Los Angeles. He played only 10 minutes against the Rockets on Monday, going 1-for-4 from the field and 0-for-3 from beyond the arc. In New Orleans, he shot an efficient 4-for-5 for nine points over 12 minutes of play. Utah Jazz forward Kyle Filipowski (2) and Los Angeles Lakers guard Collin Sexton (10) fight for the ball on Wednesday, Nov. 18, 2026, in Los Angeles. AP Photo/Caroline Brehman Sexton, who stands at 6-foot-3 with a small frame, is sometimes bullied on …"
       },
       {
         "id": "nba-h10",
-        "title": "Game Preview: Knicks at Bulls, December 1, 2026",
-        "summary": "Knicks try to get back on winning ways in Chicago against the Bulls.",
+        "title": "What's gotten into the Bucks? How Milwaukee knocked off three NBA title favorites after miserable 2-18 start",
+        "summary": "The Bucks endured a 13-game losing streak earlier this year, but all of a sudden, they look downright dangerous",
         "teams": [
-          "CHI",
-          "NY"
+          "MIL"
         ],
-        "outlet": "Yahoo Sports",
-        "detail": "CHICAGO, ILLINOIS - OCTOBER 28: Karl-Anthony Towns #32 of the New York Knicks drives to the basket during the first half against the Chicago Bulls at the United Center on October 28, 2026 in Chicago, Illinois. NOTE TO USER: User expressly acknowledges and agrees that, by downloading and or using this photograph, User is consenting to the terms and conditions of the Getty Images License Agreement. (Photo by Jessie Alcheh/Getty Images) | Getty Images If you had told Bulls season ticket holders before the 26/27 NBA campaign that by the end of November they could watch Buddy Hield start at shooting guard, suffer with Josh Giddey’s chronically bumpy ankle, or only see Caleb Wilson show off his newest street clothes on game day, those Chicago faithful might have immediately locked onto some secondary ticket site to get rid of their precious season passes for pennies on the dollar. If they kept them or not, they now surely would be surprised about the current prices. Because, believe it or not, the Bulls are winning basketball games these days, even if it doesn’t really make sense. Shorthanded Bulls have found their footing To not let the cattle run totally wild, it is a small sample siz…"
+        "outlet": "CBS Sports"
       },
       {
         "id": "nba-h11",
-        "title": "Wizards interim Adam Caporn encouraged by team's effort despite losing debut",
-        "summary": "One game into his tenure as interim Wizards coach, Adam Caporn remained encouraged by his team's effort despite the loss to Charlotte on Monday night.",
+        "title": "Kings fire Doug Christie amid NBA-worst 2-19 start: Sacramento still searching for head coach stability",
+        "summary": "The Kings reportedly didn't want to change coaches during Darius Acuff Jr.'s rookie season, but Christie clearly forced their hand",
         "teams": [
-          "WSH"
+          "SAC"
         ],
-        "outlet": "ESPN"
+        "outlet": "CBS Sports"
       },
       {
         "id": "nba-h12",
-        "title": "JJ Redick Says Luka Doncic Getting Officiated With 'Football Rules,' Will Reach Out To League",
-        "summary": "Los Angeles Lakers head coach JJ Redick said that he will reach out to the league over how Luka Doncic is getting officiated following his team's 110-105 loss to the Houston Rockets on Monday night. \"I told the refs this tonight: For some reason, ever since the Charlotte game, it's been like footba…",
-        "outlet": "RealGM"
+        "title": "When will the Sixers fill their last roster spot?",
+        "summary": "The Sixers will soon have enough room under the first apron to fill their last roster spot. When will they do so?",
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-h13",
-        "title": "Bassey went from backup plan to putting up numbers with Warriors",
-        "summary": "Through seven starts, Bassey is averaging 12 points and nine rebounds on 65.5 percent shooting.",
+        "title": "The Lakers had lots of praise for Ziaire Williams after pivotal role in win vs. Pelicans",
+        "summary": "Williams scored 18 of his season-high 20 points after halftime on Wednesday",
         "teams": [
-          "GS"
+          "LAL",
+          "NO"
         ],
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-h14",
-        "title": "LaMelo Ball Out Tuesday Versus Blazers With Sprained Ankle",
-        "summary": "LaMelo Ball is set to miss the Minnesota Timberwolves game on Tuesday against the Portland Trail Blazers with a sprained ankle. Ball, who suffered the injury last Wednesday, is set to miss his third straight game. Head coach Chris Finch said at the time that Ball was day-to-day. Ball is averaging 1…",
-        "outlet": "RealGM"
-      },
-      {
-        "id": "nba-h15",
-        "title": "Tyrese Haliburton To Return Tuesday Versus Cavs",
-        "summary": "Tyrese Haliburton will return to the Indiana Pacers lineup on Tuesday versus the Cleveland Cavaliers, confirmed head coach Rick Carlisle. Haliburton has been out since October 26 with a hamstring injury. The Pacers went 4-12 in the 16 games without Haliburton. Haliburton is averaging 21.8 points an…",
-        "outlet": "RealGM"
-      },
-      {
-        "id": "nba-h16",
-        "title": "Rockets Rumble Past Lakers 110-105",
-        "summary": "Best Game Against Lakers in 2026",
+        "title": "Jalen Green trade has many implications for Rockets",
+        "summary": "Green is a Pelican, and that should matter to Rockets fans.",
         "teams": [
-          "HOU",
-          "LAL"
+          "HOU"
         ],
         "outlet": "Yahoo Sports"
       },
       {
-        "id": "nba-h17",
-        "title": "Stats Rundown: 4 numbers that defined the Mavericks’ 125-101 loss to Boston",
-        "summary": "The Celtics get right in Dallas against the red hot Mavs.",
+        "id": "nba-h15",
+        "title": "How did the Kings get here? Inside the NBA's most dysfunctional franchise after firing of coach Doug Christie",
+        "summary": "Christie finished his tenure as Kings head coach with a 51-103 record",
         "teams": [
-          "DAL"
+          "SAC"
         ],
+        "outlet": "CBS Sports"
+      },
+      {
+        "id": "nba-h16",
+        "title": "Blazers Accuse Portland Of Changing Terms In Moda Center Arena Deal",
+        "summary": "The Portland Trail Blazers' ownership group accused the city of Portland on Thursday of changing terms in a Moda Center renovation deal the team considered settled. The dispute comes two weeks before a Dec. 17 city council vote on the arena's future. In a letter to fans posted on social media, the …",
+        "outlet": "RealGM"
+      },
+      {
+        "id": "nba-h17",
+        "title": "Noah Clowney finally getting consistent?",
+        "summary": "Another positive from last night.",
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-h18",
-        "title": "Is Cam Thomas playing right away for the Jazz?",
-        "summary": "Does the Utah Jazz injury report reveal the plan with Cam Thomas?",
+        "title": "Will Suns' swap of Jalen Green for Dejounte Murray change anything in the West?",
+        "summary": "Phoenix and New Orleans exchanged guards on Wednesday night in a trade that gives both players a fresh start.",
         "teams": [
-          "UTAH"
+          "PHX"
         ],
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-h19",
-        "title": "The Luka Dončić conundrum: For all his brilliance, the baggage is becoming harder for the Lakers to ignore",
-        "summary": "The NBA's leading scorer makes the Lakers' offense go, but questionable shot selection, mounting turnovers and an endless battle with officials are complicating things.",
+        "title": "2026-27 NBA Minutes Report: How Myles Turner's injury, Ja Morant's return, more impact rotations",
+        "summary": "Digging into shifting rotations, uncovering which players deserve more attention or are falling out of favor.",
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-h20",
+        "title": "JJ Redick turns to unlikely Lakers hero after two weeks on the bench",
+        "summary": "JJ Redick made made multiple changes to the playing rotation that had a positive impact.",
         "teams": [
           "LAL"
         ],
         "outlet": "Yahoo Sports"
       },
       {
-        "id": "nba-h20",
-        "title": "Jeremiah Fears: Scores 21 points in win",
-        "summary": "Fears notched 21 points (6-17 FG, 0-4 3Pt, 9-12 FT), three rebounds and six assists across 37 minutes during Monday's 113-105 victory over the Kings. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
+        "id": "nba-h21",
+        "title": "Sacramento Kings reportedly fire head coach Doug Christie after 2-19 start",
+        "summary": "Assistant coach Mike Woodson will step in as interim coach, but Tom Thibodeau is considered a long-term target.",
+        "teams": [
+          "SAC"
+        ],
+        "outlet": "Yahoo Sports"
       },
       {
-        "id": "nba-h21",
-        "title": "Williamson scores 34 as the Pelicans down the Kings 113-105",
-        "summary": "— Zion Williamson scored 34 points and the New Orleans Pelicans defeated the Sacramento Kings 113-105 on Monday night.",
+        "id": "nba-h22",
+        "title": "Banned NBA player Jontay Porter opens up about gambling addiction in '60 Minutes'",
+        "summary": "Ex-NBA player Jontay Porter opens up about his gambling addiction after NBA lifetime ban in new '60 Minutes' interview: 'I was risking everything.'",
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-h23",
+        "title": "Why Dejounte Murray benefits more than Jalen Green in the Pelicans-Suns trade",
+        "summary": "Eric Moody thinks Dejounte Murray will benefit from having been traded, but the jury is out on Jalen Green.",
         "teams": [
-          "SAC",
-          "NO"
+          "NO",
+          "PHX"
         ],
         "outlet": "ESPN"
       },
       {
-        "id": "nba-h22",
-        "title": "Darius Acuff: Scores team-high 32 points Monday",
-        "summary": "Acuff notched 32 points (14-25 FG, 2-7 3Pt, 2-2 FT), two rebounds, seven assists and two steals in 40 minutes during Monday's 113-105 loss to the Pelicans. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
-      },
-      {
-        "id": "nba-h23",
-        "title": "Zion Williamson: Powers Pelicans to victory",
-        "summary": "Williamson totaled 34 points (14-19 FG, 2-2 3Pt, 4-8 FT), 12 rebounds, five assists and one steal in 38 minutes during Monday's 113-105 win over Sacramento. Visit RotoWire.com for more analysis on this update.",
-        "teams": [
-          "NO"
-        ],
-        "outlet": "RotoWire"
-      },
-      {
         "id": "nba-h24",
-        "title": "Luka Doncic says fan who shoved him shouldn't be banned for 'one moment'",
-        "summary": "Lakers star Luka Doncic says he sent an email to the fan that pushed him following the Lakers' loss to the San Antonio Spurs.",
+        "title": "Woeful Kings fire Doug Christie in NBA’s second ouster of the season",
+        "summary": "About six weeks in, the NBA already has its second head coach firing.",
+        "teams": [
+          "SAC"
+        ],
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-h25",
-        "title": "Lakers coach critical of refs officiating of Luka Doncic: ‘Like football rules’",
-        "summary": "JJ Redick isn't pleased with how Luka Doncic is being officiated.",
+        "title": "Luka Doncic has priceless reaction to learning what’s ahead for Lakers",
+        "summary": "Luka Doncic received good news Wednesday night.",
         "teams": [
           "LAL"
         ],
@@ -949,232 +866,212 @@
       },
       {
         "id": "nba-h26",
-        "title": "Luka Doncic reveals he sent ‘private email’ to fan who shoved Lakers star",
-        "summary": "Luka Doncic explained why he reached out to the fan who shoved him at Frost Bank Center on Friday — and made it clear to the league and the Spurs...",
-        "teams": [
-          "LAL"
-        ],
+        "title": "Sixers’ present and future are in great hands with VJ-Maxx",
+        "summary": "Being able to boast arguably the most electric backcourt in the league while being shorthanded is quite the luxury.",
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-h27",
-        "title": "Nets have no answer for Shai-Gilgeous Alexander during Thunder’s comeback",
-        "summary": "The MVP could only be contained for so long.",
-        "teams": [
-          "BKN",
-          "OKC"
-        ],
-        "outlet": "Yahoo Sports"
+        "title": "Lester Quinones Named G League Player Of The Month For November",
+        "summary": "Sioux Falls Skyforce guard Lester Quinones has earned NBA G League Player of the Month honors for November. Quinones led the G League in scoring at 28.8 points per game, and Sioux Falls won all six games he played. Quinones also averaged 4.5 rebounds, 3.8 assists and 2.0 steals in 37.3 minutes per …",
+        "outlet": "RealGM"
       },
       {
         "id": "nba-h28",
-        "title": "Karl-Anthony Towns takes no joy in personal streak after Knicks’ rebounding disaster",
-        "summary": "The Knicks rank fourth in the NBA in rebounding this season, which made them getting destroyed on the boards in Sunday’s loss to the Hawks so eye-opening.",
+        "title": "Kings fire Doug Christie after 2-19 start: Who could replace him?",
+        "summary": "The Sacramento Kings have fired Doug Christie after a 2-19 start. Here's who could replace him as the team's next head coach.",
         "teams": [
-          "NY"
+          "SAC"
         ],
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-h29",
-        "title": "Theo Pinson takes shot at Kobe Bryant in Luka Doncic Lakers debate",
-        "summary": "The Los Angeles Lakers have emerged as one of the best teams in basketball this season, and a reason for it is because of Luka Doncic.",
-        "teams": [
-          "LAL"
-        ],
-        "outlet": "Yahoo Sports"
+        "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+        "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
+        "outlet": "ESPN"
       },
       {
         "id": "nba-h30",
-        "title": "Brandon Miller: Scores 24 points in win",
-        "summary": "Miller closed with 24 points (8-20 FG, 2-10 3Pt, 6-8 FT), three rebounds, six assists, one block and one steal over 32 minutes during Monday's 115-103 win over the Wizards. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
+        "title": "Kings fire head coach Doug Christie amid rough start to third season in Sacramento",
+        "summary": "The Kings have continued to struggle under Doug Christie's watch, and seem well out of contention for a playoff spot this season.",
+        "teams": [
+          "SAC"
+        ],
+        "outlet": "Yahoo Sports"
       }
     ],
     "teamStories": [
       {
         "id": "nba-tm1",
-        "title": "Game Recap: Bucks 132, Spurs 125 (Nov. 30)",
+        "title": "NBA Cup Knockout Round preview, analysis: Breaking down Wembanyama's Spurs vs. Flagg's Mavericks, more",
         "teams": [
-          "MIL",
+          "DAL",
           "SAS"
         ],
-        "outlet": "NBA.com"
+        "outlet": "NBC Sports"
       },
       {
         "id": "nba-tm2",
-        "title": "Milwaukee Bucks upset NBA-leading San Antonio Spurs, Houston Rockets edge LA Lakers",
+        "title": "2027 NBA mock draft: Projecting all 30 first-round picks",
+        "summary": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
         "teams": [
-          "HOU",
-          "LAL",
-          "MIL"
+          "ATL",
+          "BOS",
+          "BKN"
         ],
-        "outlet": "The Straits Times"
+        "outlet": "ESPN",
+        "detail": "It has been a busy first month of college basketball games , with NBA executives canvassing the country as they evaluate the puzzle that is the 2027 draft class . Kansas star freshman Tyran Stokes remains atop my draft projections , but things are more fluid than usual after No. 1, with minimal consensus among evaluators at this stage. While there have been some pleasant surprises and breakout college returners, NBA front offices are still making sense of the most challenging group since the underwhelming 2024 draft class . The struggles of this freshman class, implementation of a more random draft lottery , NIL money bringing talent back to college and NCAA seniors being granted a fifth season have created a difficult draft landscape, as NBA teams work to determine which prospects will actually wind up staying in the 2027 class. Conversely, there is opportunity for prospects to play their way into first-round money, with the expected wave of players going back to college likely to considerably thin out the talent. This early in the season, the mock draft exercise is less about team fit and more about understanding the shape of the class, weighing intel and my own evaluation proce…"
       },
       {
         "id": "nba-tm3",
-        "title": "3 takeaways as Spurs lose to woeful Bucks without Wembanyama, Harper",
+        "title": "Jalen Brunson wasn’t having any of the Wemby, Spurs playoff criticism",
         "teams": [
-          "MIL",
+          "SAS"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-tm4",
+        "title": "Mavericks look for different result as they host Spurs in NBA Cup quarterfinals",
+        "teams": [
+          "DAL",
+          "SAS"
+        ],
+        "outlet": "Rock Hill Herald"
+      },
+      {
+        "id": "nba-tm5",
+        "title": "Mavericks’ Dusty May Reveals Key To Attacking Spurs’ Defense",
+        "teams": [
+          "DAL",
+          "SAS"
+        ],
+        "outlet": "Dallas Hoops Journal"
+      },
+      {
+        "id": "nba-tm6",
+        "title": "The Spurs' NBA Cup run, explained",
+        "teams": [
+          "SAS"
+        ],
+        "outlet": "Axios"
+      },
+      {
+        "id": "nba-tm7",
+        "title": "Get your tickets to watch San Antonio Spurs vs New York Knicks",
+        "teams": [
+          "NY",
+          "SAS"
+        ],
+        "outlet": "MARCA"
+      },
+      {
+        "id": "nba-tm8",
+        "title": "Could a Spurs’ NBA Cup win be the beginning of something bigger?",
+        "teams": [
+          "SAS"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-tm9",
+        "title": "Dylan Harper gives Spurs momentum heading into NBA Cup quarterfinals",
+        "teams": [
           "SAS"
         ],
         "outlet": "San Antonio Express-News"
       },
       {
-        "id": "nba-tm4",
-        "title": "De'Aaron Fox makes blunt admission amid horrible struggles for Spurs",
-        "teams": [
-          "SAS"
-        ],
-        "outlet": "BasketNews.com"
-      },
-      {
-        "id": "nba-tm5",
-        "title": "The Spurs have some CLEAR Holes and they were Apparent against the BUCKS!",
-        "teams": [
-          "MIL",
-          "SAS"
-        ],
-        "outlet": "WBIR"
-      },
-      {
-        "id": "nba-tm6",
-        "title": "Bucks stun NBA-leading Spurs 132-125 as rested Wembanyama sits out",
-        "teams": [
-          "MIL",
-          "SAS"
-        ],
-        "outlet": "懂球帝"
-      },
-      {
-        "id": "nba-tm7",
-        "title": "Wemby-Less Spurs Comeback Falls Short, Fall To Bucks 132-125",
-        "teams": [
-          "MIL",
-          "SAS"
-        ],
-        "outlet": "News Radio 1200 WOAI"
-      },
-      {
-        "id": "nba-tm8",
-        "title": "Bucks win second straight, beat Wemby-less Spurs 132-125",
-        "teams": [
-          "MIL",
-          "SAS"
-        ],
-        "outlet": "Milwaukee Journal Sentinel"
-      },
-      {
-        "id": "nba-tm9",
-        "title": "NBA Roundup: Bucks Top Wembanyama-Less Spurs 132-125",
-        "teams": [
-          "MIL",
-          "SAS"
-        ],
-        "outlet": "BVM Sports"
-      },
-      {
         "id": "nba-tm10",
-        "title": "San Antonio’s fourth-quarter run isn’t enough in loss to the Bucks",
-        "summary": "A lack of “physicality, competitiveness, and edge” dooms the Spurs.",
+        "title": "Do the Spurs need a LEGIT lead guard for this team?",
         "teams": [
-          "MIL"
+          "SAS"
         ],
-        "outlet": "Yahoo Sports",
-        "detail": "MILWAUKEE, WISCONSIN - NOVEMBER 30: De'Aaron Fox #4 of the San Antonio Spurs passes the ball past Ousmane Dieng #21 of the Milwaukee Bucks during the third quarter at Fiserv Forum on November 30, 2026 in Milwaukee, Wisconsin. NOTE TO USER: User expressly acknowledges and agrees that, by downloading and or using this photograph, User is consenting to terms and conditions of the Getty Images License Agreement. (Photo by Patrick McDermott/Getty Images) | Getty Images As 2000s pop singer JoJo once sang : You know, it’s just a little too late. Those lyrics ring true for the San Antonio Spurs after a 132-125 loss to the 4-18 Milwaukee Bucks. San Antonio allowed Milwaukee to thrash them for three quarters, only turning things around in the fourth quarter, but the lead proved insurmountable. “We ended up trying to flip the switch and turn it on, but that’s tough in this league,” said Spurs head coach Mitch Johnson. “This league is way too talented. If you don’t bring whatever your calling card is or what your strength is every single night, you leave a lot of room for uncontrollable, or a high volatility, in outcomes, and tonight we did not (bring our calling card).” That calling card, ac…"
+        "outlet": "ABC10"
       },
       {
         "id": "nba-tm11",
-        "title": "Sources: Doncic contacted Spurs fan, urged NBA not to ban him for shove",
-        "summary": "Luka Doncic urged the NBA league office not to discipline the Spurs fan who shoved him following a confrontation and personally contracted the fan Monday.",
+        "title": "Fans Invited to Cheer on Spurs NBA Cup Run at Official Watch Parties at The Rock at La Cantera",
         "teams": [
-          "LAL",
-          "SAS"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nba-tm12",
-        "title": "Checking in on the Spurs as Wemby’s bargain deal pays off",
-        "summary": "Wemby is averaging 30 ppg, Castle is rolling and the Spurs sit first in the West. Here's what awaits Golden State",
-        "teams": [
-          "SAS"
-        ],
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nba-tm13",
-        "title": "San Antonio Spurs vs Milwaukee Bucks Nov 30, 2026 NBA Blueprint",
-        "teams": [
-          "MIL",
           "SAS"
         ],
         "outlet": "NBA.com"
       },
       {
-        "id": "nba-tm14",
-        "title": "Bucks drain season-high 20 threes, edge Spurs 132-125 despite late rally",
+        "id": "nba-tm12",
+        "title": "What We Learned from the Spurs win over the Raptors",
+        "summary": "The Carter three",
         "teams": [
-          "MIL",
-          "SAS"
+          "SAS",
+          "TOR"
         ],
-        "outlet": "WOAI"
+        "outlet": "Yahoo Sports"
       },
       {
-        "id": "nba-tm15",
-        "title": "Rapid Recap: Bucks 132, Spurs 125",
-        "summary": "For the first time this season, Milwaukee is on a winning streak!",
+        "id": "nba-tm13",
+        "title": "Mavs' Rebounding Struggles Before Facing Victor Wembanyama's Spurs",
         "teams": [
-          "MIL",
           "SAS"
         ],
         "outlet": "Yahoo Sports"
       },
       {
-        "id": "nba-tm16",
-        "title": "Rollins, Ware pace Bucks to 132-125 win over Spurs with Wembanyama sidelined",
-        "summary": "— Ryan Rollins scored 21 points and Kel’el Ware added 20 as the Milwaukee Bucks held on for a 132-125 victory Monday night over the San Antonio Spurs, who were missing Victor Wembanyama and Dylan Harper.",
+        "id": "nba-tm14",
+        "title": "Dylan Harper's rim pressure is turning him into a lethal clutch weapon for the Spurs",
         "teams": [
-          "MIL",
           "SAS"
         ],
-        "outlet": "ESPN"
+        "outlet": "Air Alamo"
+      },
+      {
+        "id": "nba-tm15",
+        "title": "NBA Cup Watch Party: Spurs vs Mavs at The Rock at La Cantera",
+        "teams": [
+          "SAS"
+        ],
+        "outlet": "WOAI"
+      },
+      {
+        "id": "nba-tm16",
+        "title": "Spurs Fan Gets Tossed After Shoving Luka Dončić Over Flicking His Wristband",
+        "teams": [
+          "SAS"
+        ],
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-tm17",
-        "title": "Ryan Rollins leads Bucks past Victor Wembanyama-less Spurs",
+        "title": "Spurs guard De'Aaron Fox breaks out of shooting slump. Here's how he did it",
         "teams": [
-          "MIL",
           "SAS"
         ],
-        "outlet": "The Lufkin Daily News"
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-tm18",
-        "title": "Bucks upset NBA-leading Spurs, Rockets edge Lakers",
+        "title": "Fans invited to free Spurs watch party at The Rock for NBA Cup quarterfinals",
         "teams": [
-          "HOU",
-          "LAL",
-          "MIL"
+          "SAS"
         ],
-        "outlet": "France 24"
+        "outlet": "kens5.com"
       },
       {
         "id": "nba-tm19",
-        "title": "Bucks beat Spurs 132-125 after 43-point first quarter",
+        "title": "Alejandro Zendejas takes in Spurs game after América’s Apertura exit: what’s next for the USMNT star?",
         "teams": [
-          "MIL",
           "SAS"
         ],
-        "outlet": "Sofascore"
+        "outlet": "Diario AS"
       },
       {
         "id": "nba-tm20",
-        "title": "San Antonio vs. Milwaukee, Final Score: Shorthanded Spurs can’t rally past hot Bucks, 125-132",
-        "summary": "No Wemby or Harper, no big rally for the Spurs this time.",
+        "title": "NBA Cup 2026: What to know for 76ers-Hawks, Spurs-Mavericks and every quarterfinal matchup",
+        "summary": "Who will advance to the NBA Cup semifinals? Let's break down the eight teams remaining.",
         "teams": [
-          "MIL",
-          "SAS"
+          "ATL",
+          "DAL",
+          "PHI"
         ],
         "outlet": "Yahoo Sports"
       }
@@ -1182,223 +1079,341 @@
     "results": [
       {
         "id": "nba-r1",
-        "game": "Celtics (13-8) 125 at Mavericks (12-8) 101",
+        "game": "Timberwolves (17-6) 124 at Clippers (5-16) 122",
         "status": "Final",
-        "date": "2026-12-01T01:00Z",
+        "date": "2026-12-03T03:30Z",
         "notable": true,
         "flags": [
-          "two winning teams"
+          "close finish (2-point margin)"
         ],
         "keyPlayers": [
-          "Jayson Tatum (BOS): 22 pts, 7 reb, 10 ast, 3 stl",
-          "Baylor Scheierman (BOS): 19 pts, 6 reb, 3 ast",
-          "Jordan Walsh (BOS): 17 pts, 3 reb, 0 ast",
-          "Cooper Flagg (DAL): 17 pts, 7 reb, 5 ast, 4 stl",
-          "Santi Aldama (DAL): 17 pts, 4 reb, 0 ast",
-          "Max Christie (DAL): 17 pts, 4 reb, 1 ast, 5 3PM"
+          "Bones Hyland (MIN): 32 pts, 2 reb, 3 ast, 8 3PM",
+          "Joan Beringer (MIN): 21 pts, 12 reb, 4 ast",
+          "Terrence Shannon Jr. (MIN): 21 pts, 2 reb, 1 ast",
+          "Keaton Wagler (LAC): 29 pts, 3 reb, 4 ast",
+          "Derrick Jones Jr. (LAC): 27 pts, 7 reb, 0 ast",
+          "Brook Lopez (LAC): 26 pts, 11 reb, 2 ast"
         ]
       },
       {
         "id": "nba-r2",
-        "game": "Spurs (17-5) 125 at Bucks (4-18) 132",
+        "game": "Knicks (12-10) 103 at Bucks (5-18) 114",
         "status": "Final",
-        "date": "2026-12-01T01:00Z",
+        "date": "2026-12-03T01:00Z",
         "notable": true,
         "flags": [
-          "Jack’s team",
-          "upset: MIL (3-18) beat SAS (17-4)"
+          "upset: MIL (4-18) beat NY (12-9)"
         ],
         "keyPlayers": [
-          "Stephon Castle (SAS): 27 pts, 11 reb, 8 ast, 5 3PM",
-          "Julian Champagnie (SAS): 27 pts, 5 reb, 4 ast, 7 3PM",
-          "Devin Vassell (SAS): 17 pts, 4 reb, 9 ast, 6 stl, 5 3PM",
-          "Ryan Rollins (MIL): 21 pts, 7 reb, 8 ast, 5 3PM",
-          "Kel'el Ware (MIL): 20 pts, 11 reb, 5 ast",
-          "Tyler Herro (MIL): 19 pts, 3 reb, 6 ast"
+          "OG Anunoby (NY): 20 pts, 12 reb, 7 ast, 3 blk",
+          "Josh Hart (NY): 17 pts, 5 reb, 3 ast, 5 3PM",
+          "Mikal Bridges (NY): 16 pts, 3 reb, 2 ast",
+          "Kyle Kuzma (MIL): 23 pts, 8 reb, 4 ast",
+          "Tyler Herro (MIL): 19 pts, 5 reb, 7 ast",
+          "Kel'el Ware (MIL): 18 pts, 13 reb, 2 ast, 3 stl"
         ]
       },
       {
         "id": "nba-r3",
-        "game": "Lakers (16-5) 105 at Rockets (16-5) 110",
+        "game": "Nets (6-15) 119 at Thunder (11-11) 111",
         "status": "Final",
-        "date": "2026-12-01T00:30Z",
+        "date": "2026-12-03T01:00Z",
+        "notable": true,
+        "flags": [
+          "upset: BKN (5-15) beat OKC (11-10)",
+          "big game: Michael Porter Jr. 35 pts, 6 reb, 2 ast, 6 3PM"
+        ],
+        "keyPlayers": [
+          "Michael Porter Jr. (BKN): 35 pts, 6 reb, 2 ast, 6 3PM",
+          "Mikel Brown Jr. (BKN): 24 pts, 6 reb, 3 ast, 5 3PM",
+          "Julius Randle (BKN): 18 pts, 5 reb, 7 ast",
+          "Shai Gilgeous-Alexander (OKC): 33 pts, 7 reb, 8 ast, 3 stl",
+          "Alex Caruso (OKC): 19 pts, 4 reb, 4 ast",
+          "Ajay Mitchell (OKC): 13 pts, 2 reb, 4 ast"
+        ]
+      },
+      {
+        "id": "nba-r4",
+        "game": "Pacers (8-14) 127 at Hawks (13-8) 119",
+        "status": "Final",
+        "date": "2026-12-03T01:00Z",
+        "notable": true,
+        "flags": [
+          "upset: IND (7-14) beat ATL (13-7)"
+        ],
+        "keyPlayers": [
+          "Pascal Siakam (IND): 24 pts, 8 reb, 2 ast",
+          "Aaron Nesmith (IND): 16 pts, 4 reb, 3 ast",
+          "Kelly Oubre Jr. (IND): 14 pts, 3 reb, 2 ast, 3 stl",
+          "Jalen Johnson (ATL): 26 pts, 8 reb, 4 ast",
+          "Dyson Daniels (ATL): 16 pts, 7 reb, 6 ast, 3 stl",
+          "Aaron Wiggins (ATL): 16 pts, 4 reb, 1 ast"
+        ]
+      },
+      {
+        "id": "nba-r5",
+        "game": "Raptors (8-13) 109 at Spurs (18-5) 120",
+        "status": "Final",
+        "date": "2026-12-03T01:00Z",
+        "notable": true,
+        "flags": [
+          "Jack’s team"
+        ],
+        "keyPlayers": [
+          "Allen Graves (TOR): 25 pts, 8 reb, 3 ast, 3 stl",
+          "Jamal Shead (TOR): 23 pts, 1 reb, 9 ast",
+          "Jakob Poeltl (TOR): 16 pts, 10 reb, 5 ast",
+          "Victor Wembanyama (SAS): 34 pts, 11 reb, 5 ast",
+          "Dylan Harper (SAS): 31 pts, 4 reb, 4 ast",
+          "De'Aaron Fox (SAS): 19 pts, 3 reb, 5 ast"
+        ]
+      },
+      {
+        "id": "nba-r6",
+        "game": "Nuggets (11-9) 103 at 76ers (18-5) 119",
+        "status": "Final",
+        "date": "2026-12-03T00:00Z",
+        "notable": true,
+        "flags": [
+          "big game: Jamal Murray 39 pts, 3 reb, 3 ast, 7 3PM",
+          "big game: Nikola Jokic 18 pts, 13 reb, 11 ast"
+        ],
+        "keyPlayers": [
+          "Jamal Murray (DEN): 39 pts, 3 reb, 3 ast, 7 3PM",
+          "Nikola Jokic (DEN): 18 pts, 13 reb, 11 ast",
+          "Cameron Johnson (DEN): 11 pts, 3 reb, 3 ast",
+          "Tyrese Maxey (PHI): 26 pts, 11 reb, 7 ast, 4 stl",
+          "VJ Edgecombe (PHI): 26 pts, 3 reb, 4 ast, 5 3PM",
+          "Adem Bona (PHI): 14 pts, 15 reb, 3 ast"
+        ]
+      },
+      {
+        "id": "nba-r7",
+        "game": "Jazz (5-17) 114 at Warriors (11-10) 110",
+        "status": "Final",
+        "date": "2026-12-02T03:00Z",
+        "notable": true,
+        "flags": [
+          "close finish (4-point margin)",
+          "upset: UTAH (4-17) beat GS (11-9)"
+        ],
+        "keyPlayers": [
+          "Ace Bailey (UTAH): 26 pts, 6 reb, 0 ast, 3 stl",
+          "Darryn Peterson (UTAH): 19 pts, 5 reb, 4 ast",
+          "Keyonte George (UTAH): 18 pts, 4 reb, 5 ast, 4 stl",
+          "Yaxel Lendeborg (GS): 22 pts, 8 reb, 3 ast",
+          "Brandin Podziemski (GS): 21 pts, 3 reb, 5 ast",
+          "Brandon Williams (GS): 15 pts, 4 reb, 2 ast"
+        ]
+      },
+      {
+        "id": "nba-r8",
+        "game": "Clippers (5-15) 104 at Suns (9-11) 94",
+        "status": "Final",
+        "date": "2026-12-02T02:00Z",
+        "notable": true,
+        "flags": [
+          "upset: LAC (4-15) beat PHX (9-10)"
+        ],
+        "keyPlayers": [
+          "Darius Garland (LAC): 28 pts, 2 reb, 7 ast, 5 3PM",
+          "Brandon Ingram (LAC): 18 pts, 6 reb, 9 ast, 4 stl",
+          "Rui Hachimura (LAC): 17 pts, 2 reb, 1 ast",
+          "Dillon Brooks (PHX): 25 pts, 4 reb, 0 ast",
+          "Miles Bridges (PHX): 18 pts, 6 reb, 4 ast",
+          "Jalen Green (PHX): 13 pts, 5 reb, 5 ast"
+        ]
+      },
+      {
+        "id": "nba-r9",
+        "game": "Raptors (8-12) 114 at Rockets (17-5) 119",
+        "status": "Final",
+        "date": "2026-12-02T01:30Z",
+        "notable": true,
+        "flags": [
+          "close finish (5-point margin)",
+          "big game: Scottie Barnes 39 pts, 4 reb, 9 ast, 3 stl"
+        ],
+        "keyPlayers": [
+          "Scottie Barnes (TOR): 39 pts, 4 reb, 9 ast, 3 stl",
+          "Immanuel Quickley (TOR): 15 pts, 3 reb, 9 ast",
+          "Allen Graves (TOR): 12 pts, 7 reb, 0 ast",
+          "Kevin Durant (HOU): 23 pts, 6 reb, 9 ast",
+          "Alperen Sengun (HOU): 19 pts, 10 reb, 8 ast",
+          "Amen Thompson (HOU): 18 pts, 2 reb, 1 ast"
+        ]
+      },
+      {
+        "id": "nba-r10",
+        "game": "Hawks (13-7) 100 at Heat (13-7) 105",
+        "status": "Final",
+        "date": "2026-12-02T00:30Z",
         "notable": true,
         "flags": [
           "close finish (5-point margin)",
           "two winning teams"
         ],
         "keyPlayers": [
-          "Luka Doncic (LAL): 26 pts, 1 reb, 9 ast",
-          "Austin Reaves (LAL): 18 pts, 0 reb, 4 ast",
-          "Sandro Mamukelashvili (LAL): 17 pts, 6 reb, 2 ast, 5 3PM",
-          "Alperen Sengun (HOU): 27 pts, 3 reb, 8 ast",
-          "Amen Thompson (HOU): 22 pts, 6 reb, 2 ast",
-          "Jabari Smith Jr. (HOU): 18 pts, 11 reb, 2 ast"
+          "Jalen Johnson (ATL): 29 pts, 9 reb, 7 ast",
+          "Luguentz Dort (ATL): 17 pts, 4 reb, 1 ast, 3 stl",
+          "Nickeil Alexander-Walker (ATL): 17 pts, 2 reb, 3 ast",
+          "Giannis Antetokounmpo (MIA): 27 pts, 9 reb, 5 ast",
+          "Klay Thompson (MIA): 27 pts, 3 reb, 1 ast, 7 3PM",
+          "Davion Mitchell (MIA): 16 pts, 2 reb, 9 ast"
         ]
       },
       {
-        "id": "nba-r4",
-        "game": "Nuggets (11-8) 99 at Pistons (13-7) 112",
+        "id": "nba-r11",
+        "game": "Kings (2-19) 101 at Suns (10-11) 116",
         "status": "Final",
-        "date": "2026-12-01T00:00Z",
-        "notable": true,
+        "date": "2026-12-03T02:00Z",
+        "keyPlayers": [
+          "Darius Acuff Jr. (SAC): 23 pts, 3 reb, 4 ast",
+          "Domantas Sabonis (SAC): 21 pts, 11 reb, 6 ast"
+        ]
+      },
+      {
+        "id": "nba-r12",
+        "game": "Magic (10-10) 104 at Mavericks (12-9) 96",
+        "status": "Final",
+        "date": "2026-12-03T01:00Z",
+        "keyPlayers": [
+          "Franz Wagner (ORL): 26 pts, 12 reb, 6 ast",
+          "Tristan da Silva (ORL): 23 pts, 8 reb, 1 ast, 7 3PM"
+        ]
+      },
+      {
+        "id": "nba-r13",
+        "game": "Lakers (17-5) 129 at Pelicans (7-16) 123",
+        "status": "Final",
+        "date": "2026-12-03T01:00Z",
         "flags": [
-          "two winning teams",
-          "big game: Nikola Jokic 28 pts, 18 reb, 5 ast"
+          "big game: Luka Doncic 45 pts, 12 reb, 11 ast, 5 stl, 7 3PM"
         ],
         "keyPlayers": [
-          "Nikola Jokic (DEN): 28 pts, 18 reb, 5 ast",
-          "Cameron Johnson (DEN): 18 pts, 3 reb, 1 ast, 4 stl",
-          "Julian Strawther (DEN): 16 pts, 1 reb, 4 ast",
-          "John Collins (DET): 33 pts, 4 reb, 1 ast, 6 3PM",
-          "Isaiah Joe (DET): 18 pts, 8 reb, 10 ast, 3 stl",
-          "Javonte Green (DET): 14 pts, 3 reb, 1 ast"
+          "Luka Doncic (LAL): 45 pts, 12 reb, 11 ast, 5 stl, 7 3PM",
+          "Ziaire Williams (LAL): 20 pts, 4 reb, 1 ast, 5 3PM"
         ]
       },
       {
-        "id": "nba-r5",
-        "game": "Clippers (4-15) 103 at Warriors (11-9) 105",
+        "id": "nba-r14",
+        "game": "Hornets (5-15) 99 at Celtics (14-8) 105",
         "status": "Final",
-        "date": "2026-11-30T01:30Z",
-        "notable": true,
+        "date": "2026-12-03T00:30Z",
+        "keyPlayers": [
+          "Coby White (CHA): 25 pts, 3 reb, 4 ast",
+          "Grant Williams (CHA): 13 pts, 4 reb, 1 ast"
+        ]
+      },
+      {
+        "id": "nba-r15",
+        "game": "Grizzlies (15-8) 89 at Pistons (14-7) 97",
+        "status": "Final",
+        "date": "2026-12-03T00:00Z",
         "flags": [
-          "close finish (2-point margin)"
+          "two winning teams"
         ],
         "keyPlayers": [
-          "Rui Hachimura (LAC): 19 pts, 7 reb, 2 ast",
-          "Derrick Jones Jr. (LAC): 16 pts, 7 reb, 2 ast, 3 stl",
-          "Brook Lopez (LAC): 14 pts, 6 reb, 3 ast",
-          "Yaxel Lendeborg (GS): 26 pts, 8 reb, 6 ast",
-          "Brandin Podziemski (GS): 24 pts, 2 reb, 2 ast, 5 3PM",
-          "Charles Bassey (GS): 17 pts, 12 reb, 0 ast"
+          "Ty Jerome (MEM): 17 pts, 4 reb, 4 ast",
+          "Cedric Coward (MEM): 12 pts, 10 reb, 3 ast"
         ]
       },
       {
-        "id": "nba-r6",
-        "game": "Pelicans (7-15) 113 at Kings (2-18) 105",
+        "id": "nba-r16",
+        "game": "Timberwolves (16-6) 113 at Trail Blazers (14-7) 104",
         "status": "Final",
-        "date": "2026-12-01T03:00Z",
-        "keyPlayers": [
-          "Zion Williamson (NO): 34 pts, 12 reb, 5 ast",
-          "Jeremiah Fears (NO): 21 pts, 3 reb, 6 ast"
-        ]
-      },
-      {
-        "id": "nba-r7",
-        "game": "Thunder (11-10) 109 at Nets (5-15) 101",
-        "status": "Final",
-        "date": "2026-12-01T00:30Z",
-        "keyPlayers": [
-          "Shai Gilgeous-Alexander (OKC): 31 pts, 6 reb, 6 ast",
-          "Jared McCain (OKC): 20 pts, 3 reb, 1 ast"
-        ]
-      },
-      {
-        "id": "nba-r8",
-        "game": "Wizards (7-14) 103 at Hornets (5-14) 115",
-        "status": "Final",
-        "date": "2026-12-01T00:00Z",
-        "keyPlayers": [
-          "Trae Young (WSH): 26 pts, 2 reb, 7 ast, 3 stl, 5 3PM",
-          "Anthony Davis (WSH): 20 pts, 10 reb, 7 ast, 3 blk"
-        ]
-      },
-      {
-        "id": "nba-r9",
-        "game": "Timberwolves (15-6) 116 at Kings (2-17) 98",
-        "status": "Final",
-        "date": "2026-11-30T02:00Z",
+        "date": "2026-12-02T04:00Z",
         "flags": [
-          "big game: Domantas Sabonis 14 pts, 19 reb, 3 ast"
+          "two winning teams"
         ],
         "keyPlayers": [
-          "Ayo Dosunmu (MIN): 34 pts, 6 reb, 6 ast",
-          "Rudy Gobert (MIN): 15 pts, 11 reb, 2 ast"
+          "Jonathan Kuminga (MIN): 20 pts, 7 reb, 4 ast, 3 stl",
+          "Jaden McDaniels (MIN): 17 pts, 7 reb, 2 ast"
         ]
       }
     ],
     "standoutCandidates": [
       {
         "id": "nba-sp1",
-        "line": "Nikola Jokic (DEN): 28 pts, 18 reb, 5 ast, L 112–99 at Pistons"
+        "line": "Luka Doncic (LAL): 45 pts, 12 reb, 11 ast, 5 stl, 7 3PM, W 129–123 at Pelicans"
       },
       {
         "id": "nba-sp2",
-        "line": "Stephon Castle (SAS): 27 pts, 11 reb, 8 ast, 5 3PM, L 132–125 at Bucks"
+        "line": "Nikola Jokic (DEN): 18 pts, 13 reb, 11 ast, L 119–103 at 76ers"
       },
       {
         "id": "nba-sp3",
-        "line": "Zion Williamson (NO): 34 pts, 12 reb, 5 ast, W 113–105 at Kings"
+        "line": "Cooper Flagg (DAL): 28 pts, 8 reb, 10 ast, 5 stl, L 104–96 vs Magic"
       },
       {
         "id": "nba-sp4",
-        "line": "Ayo Dosunmu (MIN): 34 pts, 6 reb, 6 ast, W 116–98 at Kings"
+        "line": "Scottie Barnes (TOR): 39 pts, 4 reb, 9 ast, 3 stl, L 119–114 at Rockets"
       },
       {
         "id": "nba-sp5",
-        "line": "Isaiah Joe (DET): 18 pts, 8 reb, 10 ast, 3 stl, W 112–99 vs Nuggets"
+        "line": "Victor Wembanyama (SAS): 34 pts, 11 reb, 5 ast, W 120–109 vs Raptors"
       },
       {
         "id": "nba-sp6",
-        "line": "Jayson Tatum (BOS): 22 pts, 7 reb, 10 ast, 3 stl, W 125–101 at Mavericks"
+        "line": "Shai Gilgeous-Alexander (OKC): 33 pts, 7 reb, 8 ast, 3 stl, L 119–111 vs Nets"
       },
       {
         "id": "nba-sp7",
-        "line": "Devin Vassell (SAS): 17 pts, 4 reb, 9 ast, 6 stl, 5 3PM, L 132–125 at Bucks"
+        "line": "Tyrese Maxey (PHI): 26 pts, 11 reb, 7 ast, 4 stl, W 119–103 vs Nuggets"
       },
       {
         "id": "nba-sp8",
-        "line": "Shai Gilgeous-Alexander (OKC): 31 pts, 6 reb, 6 ast, W 109–101 at Nets"
+        "line": "Deni Avdija (POR): 20 pts, 15 reb, 7 ast, L 113–104 vs Timberwolves"
       },
       {
         "id": "nba-sp9",
-        "line": "Darius Acuff Jr. (SAC): 32 pts, 2 reb, 7 ast, L 113–105 vs Pelicans"
+        "line": "OG Anunoby (NY): 20 pts, 12 reb, 7 ast, 3 blk, L 114–103 at Bucks"
       },
       {
         "id": "nba-sp10",
-        "line": "Kel'el Ware (MIL): 20 pts, 11 reb, 5 ast, W 132–125 vs Spurs"
+        "line": "Franz Wagner (ORL): 26 pts, 12 reb, 6 ast, W 104–96 at Mavericks"
       }
     ],
-    "recapGuide": "Recap about 5 games: the notable ones (notable: true) first. Always recap Jack's team.",
+    "recapGuide": "Recap about 7 games: the notable ones (notable: true) first. Always recap Jack's team.",
     "standings": [
       {
         "group": "Western Conference",
-        "teams": "#1 SAS 17-5 L1, #2 HOU 16-5 W4, #3 LAL 16-5 L1, #4 MIN 15-6 W1, #5 MEM 15-6 L1, #6 POR 14-6 W4, #7 DAL 12-8 L1, #8 DEN 11-8 L2, #9 GS 11-9 W1, #10 OKC 11-10 W1, #11 PHX 9-10 L3, #12 NO 7-15 W1, #13 LAC 4-15 L7, #14 UTAH 4-17 W1, #15 SAC 2-18 L4"
+        "teams": "#1 SAS 18-5 W1, #2 HOU 17-5 W5, #3 LAL 17-5 W1, #4 MIN 17-6 W3, #5 POR 14-7 L1, #6 MEM 15-8 L3, #7 DAL 12-9 L2, #8 DEN 11-9 L3, #9 GS 11-10 L1, #10 OKC 11-11 L1, #11 PHX 10-11 W1, #12 NO 7-16 L1, #13 LAC 5-16 L1, #14 UTAH 5-17 W2, #15 SAC 2-19 L5"
       },
       {
         "group": "Eastern Conference",
-        "teams": "#1 PHI 16-5 L1, #2 ATL 13-6 W6, #3 DET 13-7 W1, #4 MIA 12-7 W2, #5 BOS 13-8 W1, #6 NY 12-8 L2, #7 ORL 9-10 W2, #8 CLE 9-11 L3, #9 TOR 8-11 W2, #10 CHI 7-12 W3, #11 WSH 7-14 L3, #12 IND 6-14 L2, #13 CHA 5-14 W1, #14 BKN 5-15 L1, #15 MIL 4-18 W2"
+        "teams": "#1 PHI 18-5 W2, #2 DET 14-7 W2, #3 MIA 13-7 W3, #4 BOS 14-8 W2, #5 ATL 13-8 L2, #6 NY 12-10 L4, #7 ORL 10-10 W3, #8 CLE 9-12 L4, #9 CHI 8-12 W4, #10 TOR 8-13 L2, #11 IND 8-14 W2, #12 WSH 7-14 L3, #13 BKN 6-15 W1, #14 CHA 5-15 L1, #15 MIL 5-18 W3"
       }
     ],
     "hotAndCold": {
       "hot": [
-        "ATL W6 · 8-2 L10: 6 straight wins, now 13–6.",
-        "HOU W4 · 8-2 L10: 4 straight wins, now 16–5.",
-        "POR W4 · 7-3 L10: 4 straight wins, now 14–6.",
-        "Domantas Sabonis (SAC): 19 rebounds against the Timberwolves.",
-        "Nikola Jokic (DEN): 18 rebounds against the Pistons.",
-        "Zion Williamson (NO): 34 points against the Kings.",
-        "Ayo Dosunmu (MIN): 34 points against the Kings."
+        "HOU W5 · 8-2 L10: 5 straight wins, now 17–5.",
+        "CHI W4 · 7-3 L10: 4 straight wins, now 8–12.",
+        "Luka Doncic (LAL): 45 points against the Pelicans.",
+        "Jamal Murray (DEN): 39 points against the 76ers.",
+        "Scottie Barnes (TOR): 39 points against the Rockets.",
+        "Pascal Siakam (IND): 38 points against the Cavaliers."
       ],
       "cold": [
-        "LAC L7 · 2-8 L10: 7 straight losses, now 4–15.",
-        "SAC L4 · 1-9 L10: 4 straight losses, now 2–18."
+        "SAC L5 · 1-9 L10: 5 straight losses, now 2–19.",
+        "NY L4 · 6-4 L10: 4 straight losses, now 12–10.",
+        "CLE L4 · 4-6 L10: 4 straight losses, now 9–12."
       ]
     },
     "majorInjuries": [
       {
         "id": "nba-i1",
-        "player": "Evan Mobley",
-        "team": "CLE",
+        "player": "CJ McCollum",
+        "team": "ATL",
         "status": "Out",
-        "injury": "Left toe (sprain)"
+        "injury": "Left calf (strain)"
       },
       {
         "id": "nba-i2",
-        "player": "Cade Cunningham",
+        "player": "Jalen Duren",
         "team": "DET",
         "status": "Out",
-        "injury": "Knee"
+        "injury": "Left ankle (sprain)"
       },
       {
         "id": "nba-i3",
@@ -1409,95 +1424,105 @@
       },
       {
         "id": "nba-i4",
-        "player": "Moses Moody",
-        "team": "GS",
-        "status": "Out",
-        "injury": "Left knee (surgery)"
-      },
-      {
-        "id": "nba-i5",
         "player": "Tyrese Haliburton",
         "team": "IND",
         "status": "Out",
-        "injury": "Left hamstring (strain)"
+        "injury": "Left hamstring"
       },
       {
-        "id": "nba-i6",
+        "id": "nba-i5",
         "player": "Myles Turner",
         "team": "MIL",
         "status": "Out",
         "injury": "Right knee (sprain)"
       },
       {
-        "id": "nba-i7",
+        "id": "nba-i6",
         "player": "LaMelo Ball",
         "team": "MIN",
         "status": "Out",
-        "injury": "Left ankle"
+        "injury": "Left ankle (sprain)"
       },
       {
-        "id": "nba-i8",
+        "id": "nba-i7",
         "player": "Anthony Edwards",
         "team": "MIN",
         "status": "Out",
         "injury": "Right knee (surgery)"
+      },
+      {
+        "id": "nba-i8",
+        "player": "Jonathan Isaac",
+        "team": "ORL",
+        "status": "Out",
+        "injury": "Left knee"
       }
     ],
     "transactions": [
       {
         "id": "nba-t1",
-        "type": "Signing",
-        "text": "Utah Jazz: Signed G Cam Thomas to a rest-of-season contract. Waived C Tony Bradley."
+        "type": "Coaching",
+        "text": "Sacramento Kings: Fired head coach Doug Christie."
       },
       {
         "id": "nba-t2",
-        "type": "Roster",
-        "text": "Dallas Mavericks: Assigned C Moussa Cisse to the G-League."
+        "type": "Trade",
+        "text": "Phoenix Suns: Acquired G Dejounte Murray, a future second-round pick and a second-round pick swap from New Orleans in exchange for G Jalen Green."
+      },
+      {
+        "id": "nba-t3",
+        "type": "Trade",
+        "text": "New Orleans Pelicans: Acquired G Jalen Green from Phoenix Suns for G Dejounte Murray, a future second-round pick and a second-round pick swap."
+      },
+      {
+        "id": "nba-t4",
+        "type": "Signing",
+        "text": "Utah Jazz: Signed G Cam Thomas to a rest-of-season contract. Waived C Tony Bradley."
       }
     ],
     "statLeaders": [
       {
         "id": "nba-l1",
         "category": "Points Per Game",
-        "leaders": "Luka Doncic (LAL) 36.4; Shai Gilgeous-Alexander (OKC) 32.0; Victor Wembanyama (SAS) 30.9; Giannis Antetokounmpo (MIA) 28.5; Jayson Tatum (BOS) 26.7"
+        "leaders": "Luka Doncic (LAL) 36.3; Shai Gilgeous-Alexander (OKC) 32.0; Victor Wembanyama (SAS) 31.0; Giannis Antetokounmpo (MIA) 28.4; Scottie Barnes (TOR) 27.5"
       },
       {
         "id": "nba-l2",
         "category": "Assists Per Game",
-        "leaders": "Josh Giddey (CHI) 9.2; Nikola Jokic (DEN) 9.0; Trae Young (WSH) 8.9; Davion Mitchell (MIA) 8.7; Cade Cunningham (DET) 8.3"
+        "leaders": "Josh Giddey (CHI) 9.4; Nikola Jokic (DEN) 8.9; Trae Young (WSH) 8.8; Davion Mitchell (MIA) 8.8; Cade Cunningham (DET) 8.3"
       },
       {
         "id": "nba-l3",
         "category": "Field Goal Percentage",
-        "leaders": "Walker Kessler (LAL) 66.0; Jarrett Allen (CLE) 64.2; Domantas Sabonis (SAC) 61.9; Neemias Queta (BOS) 60.9; Giannis Antetokounmpo (MIA) 59.6"
+        "leaders": "Walker Kessler (LAL) 65.4; Jarrett Allen (CLE) 63.6; Domantas Sabonis (SAC) 62.2; Neemias Queta (BOS) 61.5; Zion Williamson (NO) 60.5"
       },
       {
         "id": "nba-l4",
         "category": "Rebounds Per Game",
-        "leaders": "Domantas Sabonis (SAC) 13.6; Karl-Anthony Towns (NY) 13.3; Giannis Antetokounmpo (MIA) 13.1; Victor Wembanyama (SAS) 12.6; Donovan Clingan (POR) 11.2"
+        "leaders": "Karl-Anthony Towns (NY) 13.3; Domantas Sabonis (SAC) 13.1; Giannis Antetokounmpo (MIA) 12.8; Victor Wembanyama (SAS) 12.5; Donovan Clingan (POR) 11.3"
       },
       {
         "id": "nba-l5",
         "category": "Steals Per Game",
-        "leaders": "Dyson Daniels (ATL) 3.0; Matisse Thybulle (LAL) 2.2; Paul George (BOS) 2.1; Bam Adebayo (MIA) 1.9; Christian Braun (DEN) 1.9"
+        "leaders": "Dyson Daniels (ATL) 3.0; Matisse Thybulle (LAL) 2.2; Cooper Flagg (DAL) 2.2; Paul George (BOS) 2.0; Luka Doncic (LAL) 2.0"
       },
       {
         "id": "nba-l6",
         "category": "Blocks Per Game",
-        "leaders": "Victor Wembanyama (SAS) 3.9; Myles Turner (MIL) 2.3; Donovan Clingan (POR) 2.2; Walker Kessler (LAL) 2.0; Peyton Watson (CLE) 1.8"
+        "leaders": "Victor Wembanyama (SAS) 3.8; Donovan Clingan (POR) 2.3; Myles Turner (MIL) 2.3; Walker Kessler (LAL) 2.0; Aday Mara (OKC) 1.7"
       },
       {
         "id": "nba-l7",
         "category": "Free Throws Percentage",
-        "leaders": "Stephen Curry (GS) 98.7; Cam Spencer (MEM) 94.7; Grayson Allen (CHA) 93.3; Devin Booker (PHX) 92.6; Jordan Poole (NO) 92.3"
+        "leaders": "Stephen Curry (GS) 98.7; Grayson Allen (CHA) 93.6; Cam Spencer (MEM) 93.3; Jordan Poole (NO) 92.6; Daniss Jenkins (DET) 91.8"
       },
       {
         "id": "nba-l8",
         "category": "3 points field goal percentage",
-        "leaders": "Moritz Wagner (BKN) 0.6; Cam Spencer (MEM) 0.5; Caleb Martin (DAL) 0.5; Danny Wolf (BKN) 0.5; Evan Mobley (CLE) 0.5"
+        "leaders": "Evan Mobley (CLE) 0.5; Cam Spencer (MEM) 0.5; Danny Wolf (BKN) 0.5; Alex Caruso (OKC) 0.5; Jamal Murray (DEN) 0.5"
       }
     ],
-    "targetWords": 1220
+    "targetWords": 1370
   },
   "myTeams": {
     "nfl": {
@@ -1520,87 +1545,47 @@
         {
           "id": "myteam-nfl-f3",
           "kind": "since last edition",
-          "text": "Beat the Browns 16–13 on the road (Week 12)."
+          "text": "NFL players honor foundations and causes close to home with My Cause My Cleats"
         },
         {
           "id": "myteam-nfl-f4",
           "kind": "since last edition",
-          "text": "Signed OT Amari Kight to the practice squad."
+          "text": "Ranking top 2026 NFL rookies: Arvell Reese, Fernando Mendoza, others in top 10"
         },
         {
           "id": "myteam-nfl-f5",
           "kind": "since last edition",
-          "text": "Pegues (elbow) will be re-evaluated throughout Week 13, Ryan McFadden of ESPN.com reported Monday."
+          "text": "Ranking the best NFL free agent signings from the 2026 offseason through Week 12"
         },
         {
           "id": "myteam-nfl-f6",
-          "kind": "since last edition",
-          "text": "Powers-Johnson suffered a ruptured Achilles at practice Friday and will miss the rest of the season, Sam Warren of The Athletic reports."
+          "kind": "news headline",
+          "text": "2027 NFL free agency: Early top 25 list, plus predicting who might re-sign"
         },
         {
           "id": "myteam-nfl-f7",
-          "kind": "since last edition",
-          "text": "Raiders coach Klint Kubiak said Monday that Butler (concussion) is expected to return following the Week 13 bye, Ryan McFadden of ESPN.com reports."
-        },
-        {
-          "id": "myteam-nfl-f8",
-          "kind": "since last edition",
-          "text": "Following Sunday's 16-13 win over the Browns, coach Klint Kubiak indicated that Bowers -- who was inactive for a second straight game -- is expected to return to action after the Raiders' Week 13 bye, Adam Hill of the La"
-        },
-        {
-          "id": "myteam-nfl-f9",
-          "kind": "news headline",
-          "text": "Behind Fernando Mendoza's first NFL win"
-        },
-        {
-          "id": "myteam-nfl-f10",
           "kind": "news headline",
           "text": "How active NFL players continue to redefine all-time sack list"
         },
         {
-          "id": "myteam-nfl-f11",
-          "kind": "news headline",
-          "text": "2027 NFL draft order projections for Round 1, chances for top pick, more"
-        },
-        {
-          "id": "myteam-nfl-f12",
-          "kind": "news headline",
-          "text": "Raiders QB Fernando Mendoza leads comeback vs. Browns for first win as starter"
-        },
-        {
-          "id": "myteam-nfl-f13",
-          "kind": "news headline",
-          "text": "Mendoza gets first win as the Raiders beat the Browns on the road"
-        },
-        {
-          "id": "myteam-nfl-f14",
+          "id": "myteam-nfl-f8",
           "kind": "playoff race",
           "text": "10th in the AFC at 5–7. 1.5 games behind the last playoff spot."
         }
       ],
       "injuries": [
         {
+          "player": "Darrell Luter Jr.",
+          "position": "CB",
+          "status": "Out",
+          "injury": "Knee",
+          "reportedTimeline": "Around Sun 13 Dec (estimate)"
+        },
+        {
           "player": "JJ Pegues",
           "position": "DT",
           "status": "Out",
           "injury": "Elbow",
-          "note": "Pegues (elbow) will be re-evaluated throughout Week 13, Ryan McFadden of ESPN.com reported Monday.",
-          "reportedTimeline": "Around Sun 13 Dec (estimate)"
-        },
-        {
-          "player": "Jackson Powers-Johnson",
-          "position": "G",
-          "status": "Out",
-          "injury": "Achilles",
-          "note": "Powers-Johnson suffered a ruptured Achilles at practice Friday and will miss the rest of the season, Sam Warren of The Athletic reports.",
-          "reportedTimeline": "Around Mon 15 Feb (estimate)"
-        },
-        {
-          "player": "Adam Butler",
-          "position": "DT",
-          "status": "Out",
-          "injury": "Concussion",
-          "note": "Raiders coach Klint Kubiak said Monday that Butler (concussion) is expected to return following the Week 13 bye, Ryan McFadden of ESPN.com reports.",
           "reportedTimeline": "Around Sun 13 Dec (estimate)"
         },
         {
@@ -1611,10 +1596,10 @@
           "reportedTimeline": "Around Sun 13 Dec (estimate)"
         },
         {
-          "player": "Darrell Luter Jr.",
-          "position": "CB",
+          "player": "Adam Butler",
+          "position": "DT",
           "status": "Out",
-          "injury": "Knee",
+          "injury": "Concussion",
           "reportedTimeline": "Around Sun 13 Dec (estimate)"
         },
         {
@@ -1622,8 +1607,15 @@
           "position": "TE",
           "status": "Out",
           "injury": "Ankle",
-          "note": "Following Sunday's 16-13 win over the Browns, coach Klint Kubiak indicated that Bowers -- who was inactive for a second straight game -- is expected to return to action after the Raiders' Week 13 bye, Adam Hill of the La",
           "reportedTimeline": "Around Sun 13 Dec (estimate)"
+        },
+        {
+          "player": "Jackson Powers-Johnson",
+          "position": "G",
+          "status": "Out",
+          "injury": "Achilles (surgery)",
+          "note": "Powers-Johnson suffered a ruptured Achilles at practice Friday and will miss the rest of the season, Sam Warren of The Athletic reports.",
+          "reportedTimeline": "Around Mon 15 Feb (estimate)"
         },
         {
           "player": "Tim Keenan III",
@@ -1684,64 +1676,59 @@
     "nba": {
       "name": "San Antonio Spurs",
       "record": {
-        "summary": "17-5",
+        "summary": "18-5",
         "standing": "1st in Western Conference Division"
       },
       "facts": [
         {
           "id": "myteam-nba-f1",
           "kind": "last result",
-          "text": "L 125-132 at Bucks, 2026-12-01T01:00Z"
+          "text": "W 120-109 vs Raptors, 2026-12-03T01:00Z"
         },
         {
           "id": "myteam-nba-f2",
           "kind": "next game",
-          "text": "vs Raptors, 2026-12-03T01:00Z"
+          "text": "at Mavericks, 2026-12-05T02:30Z"
         },
         {
           "id": "myteam-nba-f3",
           "kind": "since last edition",
-          "text": "Lost to the Bucks 132–125 on the road."
+          "text": "Beat the Raptors 120–109 at home."
         },
         {
           "id": "myteam-nba-f4",
           "kind": "since last edition",
-          "text": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee."
+          "text": "Castle (hip) is listed as out for Wednesday's game against the Raptors."
         },
         {
           "id": "myteam-nba-f5",
           "kind": "since last edition",
-          "text": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management."
+          "text": "2027 NBA mock draft: Projecting all 30 first-round picks"
         },
         {
           "id": "myteam-nba-f6",
           "kind": "since last edition",
-          "text": "Rollins, Ware pace Bucks to 132-125 win over Spurs with Wembanyama sidelined"
+          "text": "Mavericks and Spurs meet Friday in NBA Cup group stage"
         },
         {
           "id": "myteam-nba-f7",
           "kind": "since last edition",
-          "text": "Sources: Doncic contacted Spurs fan, urged NBA not to ban him for shove"
+          "text": "Spurs move to 18-5 with win over the Raptors"
         },
         {
           "id": "myteam-nba-f8",
-          "kind": "since last edition",
-          "text": "The seven biggest surprises, trends of the 2026-27 NBA season"
+          "kind": "news headline",
+          "text": "Victor Wembanyama, Dylan Harper lead second-half rally as Spurs beat Raptors 120-109"
         },
         {
           "id": "myteam-nba-f9",
           "kind": "news headline",
-          "text": "San Antonio faces Milwaukee following Wembanyama's 40-point game"
+          "text": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness"
         },
         {
           "id": "myteam-nba-f10",
-          "kind": "news headline",
-          "text": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game"
-        },
-        {
-          "id": "myteam-nba-f11",
           "kind": "playoff race",
-          "text": "1st in the West at 17–5."
+          "text": "1st in the West at 18–5."
         }
       ],
       "injuries": [
@@ -1762,20 +1749,12 @@
           "reportedTimeline": "Around Fri 4 Dec (estimate)"
         },
         {
-          "player": "Victor Wembanyama",
-          "position": "F",
-          "status": "Day-to-day",
-          "injury": "Back",
-          "note": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
-          "reportedTimeline": "Around Wed 2 Dec (estimate)"
-        },
-        {
-          "player": "Dylan Harper",
+          "player": "Stephon Castle",
           "position": "G",
           "status": "Day-to-day",
-          "injury": "Left hip",
-          "note": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
-          "reportedTimeline": "Around Wed 2 Dec (estimate)"
+          "injury": "Right hip",
+          "note": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
+          "reportedTimeline": "Around Fri 4 Dec (estimate)"
         }
       ],
       "form": []
