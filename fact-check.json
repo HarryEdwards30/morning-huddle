@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-04",
-  "checked": 93,
+  "date": "2026-12-05",
+  "checked": 101,
   "removed": 1,
   "sentences": [
     {
-      "where": "nba headlines 4",
-      "sentence": "Phoenix are trying to move toward a playoff run, and the trade is about the future for both teams.",
-      "reason": "The data only poses a question about whether Phoenix is setting up a playoff run; it does not say the Suns are pursuing one or that the trade is about the future for both teams."
+      "where": "nba standouts 4",
+      "sentence": "Six blocks in a loss, the kind of defensive effort that kept Utah in the game.",
+      "reason": "Claims the Utah defensive effort 'kept Utah in the game', a causal judgment the data does not state. Utah lost 118-109."
     }
   ]
 }
