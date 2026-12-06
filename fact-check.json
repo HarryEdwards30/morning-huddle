@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-05",
-  "checked": 101,
+  "date": "2026-12-06",
+  "checked": 77,
   "removed": 1,
   "sentences": [
     {
-      "where": "nba standouts 4",
-      "sentence": "Six blocks in a loss, the kind of defensive effort that kept Utah in the game.",
-      "reason": "Claims the Utah defensive effort 'kept Utah in the game', a causal judgment the data does not state. Utah lost 118-109."
+      "where": "nba standouts 2",
+      "sentence": "He scored less than his teammates but ran the offence and controlled the glass.",
+      "reason": "Fox scored 19, but Wembanyama (40) and Harper (31) both scored more; 'less than his teammates' overgeneralizes the box score (Castle scored 14)"
     }
   ]
 }
