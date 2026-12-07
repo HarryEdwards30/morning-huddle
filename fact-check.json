@@ -1,12 +1,22 @@
 {
-  "date": "2026-12-06",
-  "checked": 77,
-  "removed": 1,
+  "date": "2026-12-07",
+  "checked": 154,
+  "removed": 3,
   "sentences": [
     {
-      "where": "nba standouts 2",
-      "sentence": "He scored less than his teammates but ran the offence and controlled the glass.",
-      "reason": "Fox scored 19, but Wembanyama (40) and Harper (31) both scored more; 'less than his teammates' overgeneralizes the box score (Castle scored 14)"
+      "where": "nfl headlines 2",
+      "sentence": "Both teams made big trade-deadline moves to build for a title push, and this game was the first big test of those moves.",
+      "reason": "Calling this game the 'first big test' of the trade-deadline moves is not in the data."
+    },
+    {
+      "where": "nfl recaps 2",
+      "sentence": "The Patriots stopped Josh Allen's sneak to keep their two-point lead, and that's the difference between a 7–5 team and a 10–2 team in the AFC.",
+      "reason": "Asserts that the single fourth-down stop is 'the difference' between the 7-5 and 10-2 teams. The data gives no such causal judgment."
+    },
+    {
+      "where": "nfl standouts 4",
+      "sentence": "His 172 yards came in a loss, the Bengals' 27–10 defeat at Cleveland that left them behind the Browns in the AFC North.",
+      "reason": "Says the loss left Cincinnati behind Cleveland in the AFC North, but the standings show the Bengals at 8-4 and the Browns at 7-5, so the Bengals are ahead."
     }
   ]
 }
