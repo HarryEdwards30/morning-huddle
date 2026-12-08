@@ -1,22 +1,27 @@
 {
-  "date": "2026-12-07",
-  "checked": 154,
-  "removed": 3,
+  "date": "2026-12-08",
+  "checked": 101,
+  "removed": 4,
   "sentences": [
     {
-      "where": "nfl headlines 2",
-      "sentence": "Both teams made big trade-deadline moves to build for a title push, and this game was the first big test of those moves.",
-      "reason": "Calling this game the 'first big test' of the trade-deadline moves is not in the data."
+      "where": "nfl headlines 3",
+      "sentence": "The Seahawks' receiver was not needed in Monday's win, but his season total is the biggest story in the passing game.",
+      "reason": "Calling Smith-Njigba's season total 'the biggest story in the passing game' is an unsupported editorial claim; the data only says he was not needed in the win."
+    },
+    {
+      "where": "nfl recaps 1",
+      "sentence": "Dallas's offence never got going after Prescott's opening 67-yard touchdown pass to Lamb, and the Cowboys' defence gave up the big plays it had been struggling with all season.",
+      "reason": "The data does not say Dallas's defence gave up big plays 'all season'; the source only says Dallas was 'struggling' and gives no season-long trend."
     },
     {
       "where": "nfl recaps 2",
-      "sentence": "The Patriots stopped Josh Allen's sneak to keep their two-point lead, and that's the difference between a 7–5 team and a 10–2 team in the AFC.",
-      "reason": "Asserts that the single fourth-down stop is 'the difference' between the 7-5 and 10-2 teams. The data gives no such causal judgment."
+      "sentence": "Mason Rudolph threw for 286 yards and a touchdown for the Steelers, but Jamel Dean's interception was the play that kept Houston from taking the lead late.",
+      "reason": "The data lists Jamel Dean's interception but does not say it kept Houston from taking the lead late; that causal claim is not in the data."
     },
     {
-      "where": "nfl standouts 4",
-      "sentence": "His 172 yards came in a loss, the Bengals' 27–10 defeat at Cleveland that left them behind the Browns in the AFC North.",
-      "reason": "Says the loss left Cincinnati behind Cleveland in the AFC North, but the standings show the Bengals at 8-4 and the Browns at 7-5, so the Bengals are ahead."
+      "where": "nfl recaps 2",
+      "sentence": "Stroud had 238 yards and a touchdown, but Houston's inability to finish drives left the Texans on the wrong side of a close one.",
+      "reason": "The data gives Stroud's stats but does not state that Houston's inability to finish drives was the reason for the loss."
     }
   ]
 }
