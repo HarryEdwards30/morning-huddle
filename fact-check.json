@@ -1,27 +1,12 @@
 {
-  "date": "2026-12-08",
-  "checked": 101,
-  "removed": 4,
+  "date": "2026-12-09",
+  "checked": 96,
+  "removed": 1,
   "sentences": [
     {
-      "where": "nfl headlines 3",
-      "sentence": "The Seahawks' receiver was not needed in Monday's win, but his season total is the biggest story in the passing game.",
-      "reason": "Calling Smith-Njigba's season total 'the biggest story in the passing game' is an unsupported editorial claim; the data only says he was not needed in the win."
-    },
-    {
-      "where": "nfl recaps 1",
-      "sentence": "Dallas's offence never got going after Prescott's opening 67-yard touchdown pass to Lamb, and the Cowboys' defence gave up the big plays it had been struggling with all season.",
-      "reason": "The data does not say Dallas's defence gave up big plays 'all season'; the source only says Dallas was 'struggling' and gives no season-long trend."
-    },
-    {
-      "where": "nfl recaps 2",
-      "sentence": "Mason Rudolph threw for 286 yards and a touchdown for the Steelers, but Jamel Dean's interception was the play that kept Houston from taking the lead late.",
-      "reason": "The data lists Jamel Dean's interception but does not say it kept Houston from taking the lead late; that causal claim is not in the data."
-    },
-    {
-      "where": "nfl recaps 2",
-      "sentence": "Stroud had 238 yards and a touchdown, but Houston's inability to finish drives left the Texans on the wrong side of a close one.",
-      "reason": "The data gives Stroud's stats but does not state that Houston's inability to finish drives was the reason for the loss."
+      "where": "nba standouts 4",
+      "sentence": "His three blocks and three steals added to a strong all-around game in a road win.",
+      "reason": "The data gives Wembanyama 3 blocks but no steals; the 3 steals belong to Devin Vassell."
     }
   ]
 }
