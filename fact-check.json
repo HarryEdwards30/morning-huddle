@@ -1,12 +1,17 @@
 {
-  "date": "2026-12-09",
-  "checked": 96,
-  "removed": 1,
+  "date": "2026-12-10",
+  "checked": 76,
+  "removed": 2,
   "sentences": [
     {
-      "where": "nba standouts 4",
-      "sentence": "His three blocks and three steals added to a strong all-around game in a road win.",
-      "reason": "The data gives Wembanyama 3 blocks but no steals; the 3 steals belong to Devin Vassell."
+      "where": "nfl headlines 1",
+      "sentence": "Henry is still in the middle of a strong season for Baltimore, who are 4-8 and have lost seven straight.",
+      "reason": "Calling Baltimore's season 'strong' goes beyond the data, which shows a 4-8 record and a seven-game losing streak."
+    },
+    {
+      "where": "nba headlines 4",
+      "sentence": "Devin Booker said the team is ready to use him.",
+      "reason": "Reports what Devin Booker said about using Dejounte Murray; the data's quote is cut off and does not show this statement."
     }
   ]
 }
