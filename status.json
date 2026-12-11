@@ -1,21 +1,21 @@
 {
   "ok": true,
-  "lastAttempt": "2026-12-10T20:19:00+11:00",
-  "lastSuccess": "2026-12-10T20:19:00+11:00",
+  "lastAttempt": "2026-12-11T21:50:00+11:00",
+  "lastSuccess": "2026-12-11T21:50:00+11:00",
   "error": null,
   "sources": {
-    "total": 45,
-    "ok": 45,
+    "total": 47,
+    "ok": 47,
     "failed": []
   },
   "brief": {
     "ok": true,
     "error": null,
-    "at": "2026-12-10T20:20:00+11:00",
+    "at": "2026-12-11T21:52:00+11:00",
     "droppedItems": 0,
     "rejectedRequests": [],
     "factCheck": {
-      "checked": 76,
+      "checked": 94,
       "removed": 2
     }
   }

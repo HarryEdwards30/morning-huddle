@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-10",
-  "checked": 76,
+  "date": "2026-12-11",
+  "checked": 94,
   "removed": 2,
   "sentences": [
     {
-      "where": "nfl headlines 1",
-      "sentence": "Henry is still in the middle of a strong season for Baltimore, who are 4-8 and have lost seven straight.",
-      "reason": "Calling Baltimore's season 'strong' goes beyond the data, which shows a 4-8 record and a seven-game losing streak."
+      "where": "nfl recaps 1",
+      "sentence": "For New England, the loss deepens a frustrating run in which it has scored only one touchdown over the last two games.",
+      "reason": "The data does not say how many touchdowns New England scored over the last two games; it only says the team went six quarters without reaching the end zone."
     },
     {
-      "where": "nba headlines 4",
-      "sentence": "Devin Booker said the team is ready to use him.",
-      "reason": "Reports what Devin Booker said about using Dejounte Murray; the data's quote is cut off and does not show this statement."
+      "where": "nba recaps 2",
+      "sentence": "Minnesota had the lead through most of the game, but it could not hold on against a team that had been struggling all season.",
+      "reason": "The data does not say Minnesota led through most of the game or that Sacramento had been struggling all season; it gives only the final score and the Kings' 3-20 record."
     }
   ]
 }
