@@ -1,8 +1,7 @@
 {
-  "today": "2026-12-11",
+  "today": "2026-12-12",
   "note": "All times are UTC ISO strings unless stated. Records are wins-losses(-ties); in results they are each team's record after the game. In standings, #N is the team's current place (seed) in its conference. GB means games behind.",
   "recentContextCards": [
-    "How NFL overtime works",
     "How injured reserve works",
     "How the NFL practice squad works",
     "How NFL playoff seeding works",
@@ -13,281 +12,284 @@
     "How the NFL trade deadline works",
     "How NFL tiebreakers work",
     "How Hall of Fame voting works",
-    "How NFL injury designations work"
+    "How NFL injury designations work",
+    "How the NBA Cup works"
   ],
   "nfl": {
     "stories": [
       {
         "id": "nfl-h1",
-        "title": "Vikings improve to 2-2 when scoring less than 12 points, all other teams combined are 0-48",
-        "summary": "The Vikings are winning with defense like no other team in the NFL.",
+        "title": "Dolphins practicing with crowd noise and silent counts with Bears fans invading Miami",
+        "summary": "Sunday's Bears-Dolphins game may have more Bears fans in the stands than Dolphins fans.",
         "teams": [
-          "MIN"
+          "CHI",
+          "MIA"
         ],
-        "outlet": "ProFootballTalk",
-        "detail": "{\"unknownError\":\"There has been an error\",\"expiredError\":\"This video has been expired due to copyright restrictions.\",\"unavailableError\":\"This content is not yet available.\",\"georestrictedError\":\"This content is not available in your location.\",\"networkId\":\"169843\",\"adManagerUrl\":\"https://mssl.fwmrm.net/libs/adm/6.51.0/AdManager.js\",\"serverId\":\"https://29773.v.fwmrm.net/ad/g/1\",\"profileId\":\"169843:nbcu_web_jwp_cs_moat_https\",\"afid\":\"140315314\",\"caid\":\"nbcs_nbc_pft_pftpm_vikingsvspatriots_2612010\",\"csid\":\"nbcsports_embed_on_domain\",\"sfid\":\"\",\"adHocGroup\":\"\",\"athlete\":\"\",\"businessUnit\":\"NBC Sports\",\"category\":\"\",\"duration\":\"129463\",\"event\":\"\",\"externalAdvertiserId\":\"nbcs_nbc_pft_pftpm_vikingsvspatriots_2612010\",\"genre\":\"Previews\",\"guid\":\"nbc_pft_pftpm_vikingsvspatriots_2612010\",\"league\":\"NFL\",\"network\":\"\",\"platform\":\"PC\",\"playlist\":\"\",\"show\":\"PFT PM\",\"sport\":\"Football\",\"subtype\":\"\",\"team\":\"Minnesota Vikings, New England Patriots\",\"title\": \"Vikings offense clicking entering clash with Pats\",\"datePublished\":\"\",\"videoPageUrl\": \"https://www.nbcsports.com/watch/nfl/profootballtalk/pft-pm/pft-week-14-preview-2026-minnesota-vikings-vs-new-england-patriots\",\"availableDate\":\"2026-12-10T20:46…"
+        "outlet": "Yahoo Sports",
+        "detail": "The Dolphins will be at home on Sunday against the Bears, but they're practicing as if it will be a road game. Tickpick, which tracks online ticket resales, says that its data shows that more tickets have been purchased in the Chicago market than the Miami market, suggesting a massive presence of Bears fans in Miami on Sunday. Dolphins head coach Jeff Hafley acknowledged that's something his team needs to prepare for. \"You've got to control what you can, right? It is what it is for this year,\" Hafley said. \"So what do we do? We have to practice with music. We have to practice on the silent count. I mean, we don't have to like it, but there's nothing that we can do about it. And like I've said before, eventually that will change. It is what it is for this year, and under the circumstances, we'll go play football.\" The 10-2 Bears have energized the Chicago fan base as they compete for their second consecutive NFC North title, while the 1-11 Dolphins haven't given their fans much to cheer for this season. Hafley knows that means a lot of Dolphins season ticket holders are selling their tickets to what promises to be a loud and boisterous Bears crowd in town on Sunday."
       },
       {
         "id": "nfl-h2",
-        "title": "NFL playoff race: Packers, Seahawks and Rams battle for NFC wildcard spot",
-        "summary": "Two NFC West rivals clash in the Bay Area, while the Bengals look to beat the formidable Chiefs to regain much needed momentum",
-        "teams": [
-          "GB",
-          "LAR",
-          "SEA"
-        ],
+        "title": "Golden Nuggets: Memo to the team’s social managers… more Unc videos please",
+        "summary": "Your daily San Francisco 49ers news for Saturday, December 12th, 2026",
         "outlet": "Yahoo Sports",
-        "detail": "Matthew Stafford and the Rams face a tough game against the 49ers. Photograph: Gregory Bull/AP Game of the week: Los Angeles Rams v San Francisco 49ers (Sunday 4.25pm ET/9.25pm GMT) In the NFC, the Packers, Seahawks and Rams share the same record (7-5) and are fighting for the conference’s final wildcard spot ( NFL Next Gen Stats gives them a 32%, 47% and 36% chance of making the postseson respectively). Each game becomes its own playoff game in miniature with the spotlight in Week 14 shining brightest on the hardest task of all: Sean McVay’s Rams attempting to pull of a win on the road against the best team in the league, the 11-1 San Francisco 49ers. LA have won on their past three trips to the Bay Area, but McVay’s under-powered offense arrive after an almighty struggle in their defeat to the Chiefs last week. The 49ers have extra incentive, as they can punch their ticket for the playoffs with a win that would also deliver a first NFC West title since their run to the Super Bowl in the 2023 season. What the Rams need to do to win: Disrupt Kyle Shanahan’s offense by creating multiple turnovers. The 49ers have lost the turnover battle three times in 12 games this season, but won …"
+        "detail": "Remarkable content. 10/10 no notes. How familiarity favors the 49ers’ defense against the Rams’ offense “Three months later, the Rams have been relegated to a run-first team that uses 13 personnel over half the time because they don’t have NFL-quality receivers. The recent spike in using running backs Kyren Williams and Blake Corum is out of necessity, since tight-end production has been underwhelming. Kudos to McVay for pressing different buttons and continuing to innovate, but last week looked like a coach out of bullets. The inability to generate big plays has been an issue for a month-plus now. But 4.3 yards per dropback, paired with a 23rd percentile success rate, tells us Los Angeles had nowhere to turn when their running game wasn’t working. Morris is used to McVay’s heavy personnel groupings, and he’s been going against Kyle Shanahan in practice all season. These multiple tight end sets play into the hands of the 49ers, specifically when their two best run defenders are on the field. The Rams run “duo” more than any team in the NFL. They’ve used man concepts on the ground 54.2% of the time since Nacua’s injury. It’s primarily run out of 12, 13, and 22 personnel. That’s 64 …"
       },
       {
         "id": "nfl-h3",
-        "title": "4 winners and losers from the Patriots’ loss to the Vikings",
-        "summary": "Kevin Byard, Andy Borregales, and other noteworthy players from Week 14.",
+        "title": "Rams downgrade starting cornerback Josh Wallace to doubtful vs. 49ers",
+        "summary": "The Rams are preparing to be without a big part of their secondary on Sunday against the 49ers.",
         "teams": [
-          "MIN",
-          "NE"
+          "LAR",
+          "SF"
         ],
         "outlet": "Yahoo Sports",
-        "detail": "The New England Patriots dropped their Thursday night matchup to the Minnesota Vikings 10-9 at Gillette Stadium . They now fall to 7-6 on the year which currently removes them from the AFC playoff picture. Here is who caught our eye for better or worse upon live-viewing the Week 14 contest. Winners S Kevin Byard III: New England’s defense delivered a strong performance Thursday night, with veteran Kevin Byard playing a central role in what was arguably his best game of the season. Byard made some of his biggest impact as a blitzer, finishing with three pressures that helped force Vikings quarterback Kirk Cousins into a pair of interceptions. He also recovered a late fourth-quarter fumble and delivered a key hit on Justin Jefferson two drives later to force an incompletion. K Andy Borregales: The reigning AFC Special Teams Player of the Week continued his hot stretch Thursday night. Borregales knocked through all three of his field goals including a career-high from 60 yards. “I thought last week was just a huge step for him and progression and just a great game,” head coach Mike Vrabel said. Losers Run game: The Patriots’ lack of a run game forced Tommy DeVito to take 37 dropbacks…"
+        "detail": "The Rams are preparing to be without a big part of their secondary on Sunday against the 49ers. Starting cornerback Josh Wallace has been downgraded to doubtful with a hamstring injury. That's going to make the job of stopping 49ers quarterback Brock Purdy even harder. Purdy is the overwhelming favorite to win the NFL MVP award this season, and he'll be hard for the Rams to keep in check without Wallace on the field. Emmanuel Forbes will likely move into the starting lineup to take Wallace's place."
       },
       {
         "id": "nfl-h4",
-        "title": "Update on Cardinals RB Love",
-        "summary": "Miss the rookie",
+        "title": "Texans OT Blake Fisher calls assault allegation a \"learning experience\"",
+        "summary": "Texans tackle Blake Fisher faces an allegation of assault.",
         "teams": [
-          "ARI"
+          "HOU"
         ],
-        "outlet": "Yahoo Sports",
-        "detail": "ARLINGTON, TX - NOVEMBER 01: Jeremiyah Love #4 of the Arizona Cardinals carries the ball against the Dallas Cowboys during the first half of an NFL football game at AT&T Stadium on November 1, 2026 in Arlington, Texas. (Photo by Cooper Neill/Getty Images) | Getty Images To say this season didn’t go as planned is an understatement. The Arizona Cardinals are one of four NFL clubs that have been mathematically eliminated from the 2026 playoff contention. They are the only NFC team knocked out so far. Under a first-time head coach Mike LaFleur, a quick glance at their IR list displays 10 starters who aren’t coming back this year. But one, RB Jeremiyah Love, is returning. RELATED: CARDINALS EARN “B” GRADE WITH WIN OVER EAGLES Love isn’t having the greatest rookie season. Not that he isn’t talented, or hasn’t been used, it’s just that he can’t remain vertical. Here it is after 13 games completed, and Love has only played in six contests. It all began in preseason when he injured his right ankle in the preseason game against the Las Vegas Raiders in which he had 17 carries. From there, when he returned, he then injured his other ankle that cost him game time in Weeks 6 and 7. Arizona inv…"
+        "outlet": "ProFootballTalk",
+        "detail": "{\"unknownError\":\"There has been an error\",\"expiredError\":\"This video has been expired due to copyright restrictions.\",\"unavailableError\":\"This content is not yet available.\",\"georestrictedError\":\"This content is not available in your location.\",\"networkId\":\"169843\",\"adManagerUrl\":\"https://mssl.fwmrm.net/libs/adm/6.51.0/AdManager.js\",\"serverId\":\"https://29773.v.fwmrm.net/ad/g/1\",\"profileId\":\"169843:nbcu_web_jwp_cs_moat_https\",\"afid\":\"140315314\",\"caid\":\"nbcs_nbc_pft_pftpm_texansvscommanders_261210\",\"csid\":\"nbcsports_embed_on_domain\",\"sfid\":\"\",\"adHocGroup\":\"\",\"athlete\":\"\",\"businessUnit\":\"NBC Sports\",\"category\":\"\",\"duration\":\"72506\",\"event\":\"\",\"externalAdvertiserId\":\"nbcs_nbc_pft_pftpm_texansvscommanders_261210\",\"genre\":\"Previews\",\"guid\":\"nbc_pft_pftpm_texansvscommanders_261210\",\"league\":\"NFL\",\"network\":\"\",\"platform\":\"PC\",\"playlist\":\"\",\"show\":\"PFT PM\",\"sport\":\"Football\",\"subtype\":\"\",\"team\":\"Houston Texans, Washington Commanders\",\"title\": \"Texans look to establish run game vs. Commanders\",\"datePublished\":\"\",\"videoPageUrl\": \"https://www.nbcsports.com/watch/nfl/profootballtalk/pft-pm/pft-week-14-preview-2026-houston-texans-vs-washington-commanders\",\"availableDate\":\"2026-12-10T20:51:06Z\",…"
       },
       {
         "id": "nfl-h5",
-        "title": "Mike Vrabel not happy with Patriots' run game in loss to Vikings",
-        "summary": "Vrabel said the Patriots' running attack for the last two weeks has not been good enough.",
+        "title": "John Harbaugh weighs in on Kayvon Thibodeaux-Boomer Esiason Giants drama",
+        "summary": "Harbaugh added he hadn’t spoken to Thibodeaux about it.",
         "teams": [
-          "MIN",
-          "NE"
+          "NYG"
         ],
         "outlet": "Yahoo Sports",
-        "detail": "The Patriots managed just 54 rushing yards on 23 carries in Thursday night's loss to the Vikings, and head coach Mike Vrabel was not happy with that performance. \"We competed, it just certainly wasn't good enough, wasn't able to get into the running game,\" Vrabel said. \"There at the end I thought we had a chance, and got it going, and unfortunately they made a play.\" The final question Vrabel took was about the run game, and he didn’t look happy as he walked away from the podium. Vrabel noted that the Patriots also struggled to run the ball last week, until Rhamondre Stevenson sealed the win over the Bills with a 52-yard run. Other than that run, the Patriots had 28 carries for for 87 yards against the Bills, meaning that over their last two games, they have just 141 yards on 50 carries, an average of 2.8 yards per carry, aside from that one outlier run by Stevenson. \"The run game wasn't any different than last week, we just ended the game with a 50-yarder. That's why it looked like we could run the ball,\" Vrabel said. The Patriots are only half a game behind the Browns for the final AFC playoff spot, so they're certainly not out of contention. But Vrabel wants to see a much bette…"
+        "detail": "John Harbaugh pushed aside any notion the Kayvon Thibodeaux-Boomer Esiason feud has had any effect on the Giants this week as they face another key game Sunday against the Seahawks in Seattle. “The only way it could impact us is if Seattle signed Boomer between now and Sunday as the backup quarterback,” Harbaugh said Friday. “Then we’d probably have to think about it a little bit.” Access the Giants like never before Get texts from Paul Schwartz with all the latest Giants news and insights, exclusive to Sports+ subscribers. tRY IT NOW Joking aside, Thibodeaux has become a focal point of the Giants defense after Esiason, the former NFL quarterback and current WFAN host, called his play “horrendous” and Thibodeaux responded with an expletive-laced rant in return. Harbaugh brushed off the episode and insisted it wasn’t a distraction. “No, we haven’t talked about it,” Harbaugh said of the dustup, which played out over several days this week following Sunday’s loss to the 49ers at MetLife Stadium. “I didn’t really make anything of it, didn’t really think too much about it.” And Harbaugh added he hadn’t spoken to Thibodeaux about it. Asked his thoughts on how Thibodeaux has played this …"
       },
       {
         "id": "nfl-h6",
-        "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
-        "summary": "The 49ers will clinch the NFC West if they beat the Rams.",
+        "title": "Giants getting much-needed boost with Cam Skattebo’s return against Seahawks",
+        "summary": "The offense could use the help.",
+        "teams": [
+          "NYG",
+          "SEA"
+        ],
         "outlet": "Yahoo Sports",
-        "detail": "The Vikings moved to the top of the NFC wild card race by beating the Patriots on Thursday night, while New England dropped out of playoff position. Here's the state of the playoff picture heading into Sunday of Week 14: AFC Playoff Picture DIVISION LEADERS 1. Bills (10-2): The Bills will clinch a playoff berth on Sunday if they win and the Bengals and Browns both lose. 2. Broncos (9-3) : Denver owns the common games tiebreaker over Kansas City in the AFC West and will earn the AFC No. 1 seed if it wins out, thanks to a Christmas Day game against Buffalo in Denver. 3. Jaguars (8-4) : Jacksonville owns the conference record tiebreaker over Pittsburgh. 4. Steelers (8-4) : Pittsburgh owns the common games tiebreaker over Cincinnati in the AFC North. WILD CARDS 5. Chiefs (9-3): They'll have a tight race with the Broncos for the division title. 6. Bengals (8-4) : Big game on Sunday with the Chiefs coming to town. 7. Browns (7-5) : Shedeur Sanders led Cleveland to a big win as the Browns get closer to the playoffs. OUTSIDE LOOKING IN 8. Patriots (7-6) : Thursday night's loss to the Vikings dropped them a half-game behind the final wild card spot. 9. Texans (5-7) : Big loss to the Steele…"
+        "detail": "Inactive New York Giants running back Cam Skattebo (44) walks off the field during a game against the San Francisco 49ers on Sunday, Dec. 6, 2026, in East Rutherford, N.J. Coming off a game in which they finished with just 61 yards on the ground — the team’s second fewest this season — the Giants expect to get Cam Skattebo (calf) and Tyrone Tracy Jr. (hamstring) back from injuries Sunday in Seattle. The offense could use the help, entering Sunday’s game just 26th in the NFL in yards per carry at 3.9 and will face a run defense that’s tied atop the league — with the 49ers — in run defense. Access the Giants like never before Get texts from Paul Schwartz with all the latest Giants news and insights, exclusive to Sports+ subscribers. tRY IT NOW “They play hard,” Skattebo said of Seattle’s run defense. “Coach [Mike] Macdonald does a good job with that defense. The reason they won the Super Bowl [last year], the reason they’ve had success is because their defense is really good. The run defense is good because they’re good all around. They play hard up front and have skill players everywhere. It’s a good challenge, but I’m excited for it. I’m ready for it.” The Giants need him to be. H…"
       },
       {
         "id": "nfl-h7",
-        "title": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
-        "summary": "The Vikings were riding a streak of nine consecutive losses on the road on Thursday night and appeared to be in danger of another one.",
+        "title": "Jets’ Omar Cooper Jr. eager to get back on track after injury-marred rookie season",
+        "summary": "Jets rookie wide receiver Omar Cooper Jr. is set to return Sunday against the Broncos after missing two games with ankle and groin injuries.",
         "teams": [
-          "MIN"
+          "NYJ"
         ],
-        "outlet": "ESPN",
-        "detail": "FOXBOROUGH, Mass. -- Kevin O'Connell gathered his players and coaches this week to talk about an unusual slice of franchise history. The Minnesota Vikings hadn't won a Thursday night game on the road since 1978, a streak of nine consecutive losses on the kind of short, physically grueling weeks that NFL teams face every season. \"I told them they had every reason in the world, if they want to find an excuse, if they wanted to seek some comfort, to just look around and you'll find it,\" O'Connell said. \"People will offer it up with genuine sincerity. If you want to take it, take it. But I believe we have everything in this room, at the time when I was talking to them, to find a way.\" And then, the Vikings did just that, squeaking by the New England Patriots 10-9 at Gillette Stadium to end the streak. Minnesota overcame three turnovers by quarterback Kirk Cousins and, as the Vikings have for much of the season, leaned on a suffocating defense and a sharp special teams group to hold off the Patriots. The Vikings are 2-2 this season when they score 10 or fewer points, while the rest of the NFL is 0-51. \"It's not the one that's going to get hung up in the offensive Hall of Fame by any st…"
+        "outlet": "Yahoo Sports",
+        "detail": "New York Jets wide receiver Omar Cooper Jr. scores a touchdown against the Miami Dolphins in East Rutherford, N.J., Sunday, Oct. 25, 2026. A season of stops and starts is starting again for Omar Cooper Jr. Take flight with the Jets Text with Brian Costello all season as he brings Sports+ subscribers the latest Jets intel from on the field and off. tRY IT NOW The rookie Jets wide receiver is set to return Sunday against the Broncos, a full practice participant Friday without an injury designation, after missing two straight games — his fifth and sixth absences of the season — with ankle and groin injuries. “It’s definitely frustrating just having to miss games,” Cooper said after practice. “Knowing it’s the game I love, growing up, playing since I was a kid, and so just having to miss them has definitely been frustrating.” “Knowing the sport that we signed up for, this will come with it. But just trying to keep my head focused and just hoping I continue going out there and helping the team out whatever way I can.” New York Jets wide receiver Omar Cooper Jr. scores a touchdown against the Miami Dolphins in East Rutherford, N.J., Sunday, Oct. 25, 2026. AP Photo/Seth Wenig In spurts, …"
       },
       {
         "id": "nfl-h8",
-        "title": "Vikings Week 14 Stock Market Report",
-        "summary": "The Minnesota Vikings found a way to win an ugly game on the road against the New England Patriots, on a short week, 10-9. The Vikings didn’t play well and turned over the ball 3 times on the road in a game that meant much more to the Patriots in terms of making the postseason. […]",
+        "title": "Falcons vs. Browns injury report: Billy Bowman Jr., two others ruled out",
+        "summary": "The Falcons have a scary injury report for their game against the Browns.",
         "teams": [
-          "MIN"
+          "ATL",
+          "CLE"
         ],
         "outlet": "Yahoo Sports",
-        "detail": "FOXBOROUGH, MASSACHUSETTS - DECEMBER 10: Jacob Thomas #29 of the Minnesota Vikings celebrates with teammates after intercepting a pass against Tommy DeVito #16 of the New England Patriots during the fourth quarter of the game at Gillette Stadium on December 10, 2026 in Foxborough, Massachusetts. (Photo by Maddie Meyer/Getty Images) | Getty Images The Minnesota Vikings found a way to win an ugly game on the road against the New England Patriots, on a short week, 10-9. The Vikings didn’t play well and turned over the ball 3 times on the road in a game that meant much more to the Patriots in terms of making the postseason. That’s not a recipe for success under any circumstances, but particularly on the road on Thursday night, when the Vikings haven’t won since 1978. The Patriots were without their starting quarterback Drake Maye, but are a proud franchise who went to the Super Bowl last year. They won their last two games with Tommy DeVito (aka Cutlets, Cannoli) including last Sunday against the Bills. The Vikings defense limited the Patriots offense to under 200 total yards of offense, but did it a different way, blitzing at roughly half their normal rate this season. The Vikings bl…"
+        "detail": "GREEN BAY, WISCONSIN - SEPTEMBER 24: Billy Bowman Jr. #33 of the Atlanta Falcons walks to the field during warm-up prior to the game against the Green Bay Packers at Lambeau Field on September 24, 2026 in Green Bay, Wisconsin. (Photo by Kathryn Riley/Getty Images) | Getty Images Greetings, Falcoholics! Friday is here as the Atlanta Falcons and Cleveland Browns both held their final practices of the week. We have been monitoring the health for both teams all week, and learned that three Falcons will be sidelined this week due to injury, and possibly more. Let’s take a look at the injury reports! Falcons injury report Full • LB Kendal Daniels (Achilles) • WR Zachariah Branch (hamstring) • WR Jahan Dotson (hamstring) • DE Samson Ebukam (hamstring) QUESTIONABLE Limited • LG Matthew Bergeron (back) • DT Gervon Dexter Sr. (knee) QUESTIONABLE • S DeMarcco Hellams (foot) • TE Kyle Pitts (foot) QUESTIONABLE • DE Cameron Thomas (back) Did Not Practice • CB Billy Bowman Jr. (hamstring) OUT • S Sydney Brown (calf) QUESTIONABLE • WR Beaux Collins (concussion) OUT • DT LaCale London (hip) OUT • OT Cameron Williams (illness) QUESTIONABLE Browns injury report OUT • RB Quinshon Judkins (concussion…"
       },
       {
         "id": "nfl-h9",
-        "title": "5 moments that defined the Patriots’ loss to the Vikings",
-        "summary": "Relive the crucial moments from the Patriots’ loss in Week 14.",
+        "title": "Will Myles Garrett play vs. 49ers? Sean McVay shares injury update",
+        "summary": "Myles Garrett was a limited participant in practice on Friday, but Rams head coach Sean McVay expressed hope that Garrett could suit up in Week 14.",
         "teams": [
-          "MIN",
-          "NE"
+          "SF"
         ],
         "outlet": "Yahoo Sports",
-        "detail": "Their third primetime game this season ended like the first two for the New England Patriots. And while they came within one point of the Minnesota Vikings on Thursday night, they still ended up short and losing with a final score of 10-9 to drop to 7-6 on the year . Here is a Patriots-centric look at some of the key moments of the Week 14 game. Moment No. 1: Setting the tone The Patriots won their game against Buffalo on Sunday in large part because they stopped the Bills twice on fourth down. They picked up right where they left off on Thursday, ending the first series with a successful stand on a 4th-and-1. Pats on 4th down 😏 📺 Prime pic.twitter.com/U7HWy2E8eq — New England Patriots (@Patriots) December 11, 2026 Rushing five and not allowing passing outlet Aaron Jones free passage through the line, the Patriots were able to get to quarterback Kirk Cousins. With Leonard Taylor in his face, Cousins threw a floater off his back foot that ended up falling incomplete. Moment(s) No. 2: Picked off The Patriots turned the ball over on their first defensive series, and they did so again on their second and third. Defensive backs Craig Woodson and Christian Gonzalez both were able to i…"
+        "detail": "The Los Angeles Rams head to Santa Clara, California, for a Week 14 rivalry game against the San Francisco 49ers on Sunday that carries significant playoff implications. To make matters a little more pressing, the injury status of Myles Garrett remains up in the air. Garrett, the NFL's reigning Defensive Player of the Year, tweaked his hamstring in the Week 13 loss to the Kansas City Chiefs on \"Thursday Night Football.\" He downplayed the injury to reporters at the time, but did not practice until Friday, when he was a limited participant. He's officially listed as questionable for Sunday, but head coach Sean McVay expressed optimism to reporters on Friday. \"Everything's trending in a good direction,\" McVay said. \"Today will be a good indicator for us of how he's feeling. Talking with him this morning, he was really positive and it'll be good to be able to get him some work with the goal and anticipation and expectation, unless there's a setback or something doesn't go according to plan today, I'm excited to have him ready to go.\" Garrett went through individual work, and the naturally slower pace of Friday practices let the Rams training staff get a gauge of how well the All-Pro p…"
       },
       {
         "id": "nfl-h10",
-        "title": "Patriots' offense sputters in 10-9 loss to Vikings",
-        "summary": "— Having connected from 60 yards early in the fourth, Patriots kicker Andy Borregales was ready to be called upon had New England’s offense managed to cross midfield on the final drive of Thursday’s ",
+        "title": "Vikings TE Gavin Bartholomew has an MCL injury",
+        "summary": "The Vikings have lost another backup tight end, for an undetermined period of time.",
         "teams": [
-          "NE",
           "MIN"
         ],
-        "outlet": "ESPN",
-        "detail": "FOXBOROUGH, Mass. -- — Having connected from 60 yards early in the fourth, Patriots kicker Andy Borregales was ready to be called upon had New England’s offense managed to cross midfield on the final drive of Thursday’s 10-9 loss to the Minnesota Vikings . “Adrenaline is a heck of a drug,” said Borregales, who went 3 for 3 to account for all of the team’s points. A fourth field-goal try never materialized after Tommy DeVito was intercepted with 47 seconds remaining, a sequence that closed the books on a night when the quarterback was held in check and the Patriots’ run game struggled to get on track with just 54 yards on 23 attempts. “It’s tough. We knew it was going to be a gritty game. We knew it was going to be ugly,” DeVito said. New England has now gone six quarters without reaching the end zone, a stretch that dates to the second half of Sunday’s 26-24 win over Buffalo. Facing a Minnesota defense that came in second in fewest total yards allowed per game (286.7) and first in sacks (44.0), the Patriots managed 11 first downs by rushing or passing and were 5 of 15 on third-down attempts. “Everybody has to be connected when you’re playing a defense like (the Vikings) and there …"
+        "outlet": "Yahoo Sports",
+        "detail": "The Vikings have lost another backup tight end, for an undetermined period of time. With Josh Oliver already out, possibly until the postseason, with a torn biceps, Gavin Bartholomew will be out for an indefinite period of time with a knee injury. Via Ian Rapoport, Bartholomew suffered an MCL sprain and “will miss time over the next few weeks .\" Which, frankly, isn't very specific as to the extent of the absence. It looked worse when it happened. Yurosek immediately grabbed his knee after a play in the third quarter of Thursday night's game. The only other tight ends currently on Minnesota's roster are T.J. Hockenson and Ben Yurosek. Devin Culp is on the practice squad. A sixth-round pick in 2025, Bartholomew missed all of his rookie year with a back injury. He has appeared in all 13 games this season, catching 12 passes for 95 yards and a touchdown."
       },
       {
         "id": "nfl-h11",
-        "title": "Kevin O'Connell to Vikings' locker room: \"Start dreaming of what it could be\"",
-        "summary": "After Thursday night's 10-9 win over the Patriots, which moved the Vikings to 10-3 on the season, coach Kevin O'Connell had a message for his team in the locker room.",
+        "title": "Rams suffer another injury scare to depleted secondary ahead of crucial 49ers game",
+        "summary": "For the many problems the Rams have run into this season, hamstring injuries have remained a constant. Cornerback Josh Wallace entered Friday’s practice as a full go, but as the...",
         "teams": [
-          "MIN"
+          "LAR",
+          "SF"
         ],
-        "outlet": "ProFootballTalk"
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h12",
-        "title": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
-        "summary": "— Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup might come down to the defenses and the run games.",
+        "title": "NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable",
+        "summary": "The Lions will be without Penei Sewell and could also be missing Jahmyr Gibbs, while Myles Garrett, Josh Jacobs and other NFL stars enter Week 14 with uncertain availability",
         "teams": [
-          "CIN",
-          "KC"
+          "DET",
+          "LAR"
         ],
-        "outlet": "ESPN"
+        "outlet": "CBS Sports"
       },
       {
         "id": "nfl-h13",
-        "title": "Tommy DeVito: Ragged night in Week 14 loss",
-        "summary": "DeVito completed 16 of 33 passes for 163 yards with no touchdowns and two interceptions and rushed three times for three yards in the Patriots' 10-9 loss to the Vikings on Thursday. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
+        "title": "Bryce Baringer texted his injured friend to check on him. Four days later, he was his replacement",
+        "summary": "When Bryce Baringer woke up last Friday morning and learned that Rams punter Ethan Evans had injured his knee the night before against the Chiefs, his first instinct was to...",
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h14",
-        "title": "The good, the bad, the s—t that gets you beat from Patriots vs. Vikings",
-        "summary": "Let’s use Mike Vrabel’s categorizations to break down the Patriots’ loss in Week 14.",
-        "teams": [
-          "MIN",
-          "NE"
-        ],
+        "title": "Jahmyr Gibbs hoping to play in Week 14",
+        "summary": "Detroit Lions RB Jahmyr Gibbs could play in Week 14 despite ankle injury",
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h15",
-        "title": "T.J. Hockenson: Contributes five catches in win",
-        "summary": "Hockenson brought in five of eight targets for 48 yards in the Vikings' 10-9 win over the Patriots on Thursday. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
+        "title": "George Kittle makes impassioned case for little-known 49ers teammate to make Pro Bowl",
+        "summary": "49ers star tight end George Kittle on Friday made an impassioned case for a little-known teammate to make his first Pro Bowl.",
+        "teams": [
+          "SF"
+        ],
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h16",
-        "title": "Vikings break a couple of long streaks with win at New England",
-        "summary": "It was ugly.",
-        "teams": [
-          "MIN"
-        ],
+        "title": "Jaxon Smith-Njigba ready to play in Week 14",
+        "summary": "Seahawks WR Jaxon Smith-Njigba log back-to-back full practices after day off and should see plenty of targets",
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h17",
-        "title": "Instant analysis from Patriots’ loss to Vikings",
-        "summary": "Observations from Week 14 at Gillette Stadium.",
+        "title": "Sean Payton doesn't have much to say about J.K. Dobbins's recent comments",
+        "summary": "On Thursday, new Jaguars running back J.K.",
+        "outlet": "ProFootballTalk"
+      },
+      {
+        "id": "nfl-h18",
+        "title": "Jaguars-Steelers Friday Injury Updates For MNF",
+        "summary": "Jaguars and Steelers enter Sunday relatively healthy, with WR Parker Washington and RB Bhayshul Tuten in focus.",
         "teams": [
-          "MIN",
-          "NE"
+          "JAX",
+          "PIT"
         ],
         "outlet": "Yahoo Sports"
       },
       {
-        "id": "nfl-h18",
-        "title": "Romeo Doubs: Leads pass catchers in loss",
-        "summary": "Doubs brought in four of seven targets for 54 yards in the Patriots' 10-9 loss to the Vikings on Thursday. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
-      },
-      {
         "id": "nfl-h19",
-        "title": "Tommy DeVito can’t keep magic going in ghastly Patriots ‘TNF’ loss to Vikings",
-        "summary": "The Vikings feasted on Cutlets Thursday night.",
+        "title": "What can Rams’ fans be confident about for 49ers game?",
+        "summary": "Fan confidence low as Rams prepare to take on the best team in the NFL",
         "teams": [
-          "MIN",
-          "NE"
+          "LAR",
+          "SF"
         ],
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h20",
-        "title": "Vikings prevail over Patriots in tight defensive battle",
-        "summary": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
+        "title": "Broncos have a chance to get to the 10 win mark vs. Jets",
+        "summary": "The Denver Broncos need to keep stacking wins in a competitive AFC this season and they do control their own destiny. There is no way they can lose the #1 seed if they win out. That has to start this week as they begin a two-game road trip starting with the New York Jets. When […]",
         "teams": [
-          "NE",
-          "MIN"
+          "DEN",
+          "NYJ"
         ],
-        "outlet": "ESPN"
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h21",
-        "title": "Jordan Addison: Production boost in win",
-        "summary": "Addison brought in four of five targets for 60 yards and rushed once for no gain in the Vikings' 10-9 win over the Patriots on Thursday. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
+        "title": "Cowboys fans do not want to recycle ‘big-name’ coaches",
+        "summary": "Cowboys fans pass on 2 big-name coaches",
+        "teams": [
+          "DAL"
+        ],
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h22",
-        "title": "Defense rules the day as Vikings outlast Patriots: TNF winners, losers",
-        "summary": "The Vikings won a defensive struggle against the Patriots on \"Thursday Night Football.\" Here's the winners and losers of the contest.",
+        "title": "Chiefs haven't beaten the Bengals in Cincinnati since 1984",
+        "summary": "When the Chiefs visit the Bengals on Sunday, Kansas City will try to do something it hasn't done since September 9, 1984.",
         "teams": [
-          "MIN",
-          "NE"
+          "CIN",
+          "KC"
         ],
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h23",
-        "title": "Malik Nabers denies mocking J.J. McCarthy",
-        "summary": "On Sunday, the Giants collectively downplayed a sideline interaction between receiver Malik Nabers and quarterback J.J.",
-        "outlet": "ProFootballTalk"
-      },
-      {
-        "id": "nfl-h24",
-        "title": "Kirk Cousins: Navigates three turnovers in win",
-        "summary": "Cousins completed 24 of 38 passes for 266 yards with no touchdowns and two interceptions and rushed twice for minus-1 yard in the Vikings' 10-9 win over the Patriots on Thursday. He also lost a fumble. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
-      },
-      {
-        "id": "nfl-h25",
-        "title": "Here is how the NFC playoff picture changed around the Bears Thursday night",
-        "summary": "What does the NFC North race look like after the the Vikings game Thursday?",
-        "teams": [
-          "CHI"
-        ],
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nfl-h26",
-        "title": "The Browns are back in a playoff spot!",
-        "summary": "The Browns didn’t play Thursday night, but the team they were tied with did. How did it change the AFC playoff picture?",
+        "title": "Browns starting running back Quinshon Judkins out for huge Week 14 game",
+        "summary": "The Browns will be without another key offensive piece as they continue their push for a playoff spot.",
         "teams": [
           "CLE"
         ],
         "outlet": "Yahoo Sports"
       },
       {
-        "id": "nfl-h27",
-        "title": "Thursday Night Football: Vikings hold on for 10-9 win over Patriots",
-        "summary": "The Vikings held the Patriots to 193 yards and totaled three sacks and two takeaways.",
+        "id": "nfl-h24",
+        "title": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
+        "summary": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
         "teams": [
-          "MIN",
-          "NE"
+          "DET"
+        ],
+        "outlet": "ESPN"
+      },
+      {
+        "id": "nfl-h25",
+        "title": "Rams injury update will catch Brock Purdy’s eye",
+        "summary": "The San Francisco 49ers offensive line will likely face one of its biggest tests of the season on Sunday.",
+        "teams": [
+          "LAR"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nfl-h26",
+        "title": "Indianapolis Colts Injury Report: Week 14 Who’s In and Who’s Out",
+        "summary": "Indianapolis Colts injury report",
+        "teams": [
+          "IND"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nfl-h27",
+        "title": "Cowboys LB coach Scott Symons will be Virginia Tech's defensive coordinator",
+        "summary": "The Cowboys haven't fired any coaches this season, but they are saying farewell to a couple of members of their coaching staff.",
+        "teams": [
+          "DAL"
         ],
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h28",
-        "title": "Bills playoff scenarios with the Patriots Thursday night loss",
-        "summary": "The Bills are atop the AFC, annd the Patriots helped them on Thursday night by losing.",
+        "title": "Ex-Vikings QBs alienated J.J. McCarthy — including from karaoke",
+        "summary": "A report reveals J.J. McCarthy was isolated by Vikings QBs during his rookie year, missing meetings and karaoke before his trade to the Giants.",
         "teams": [
-          "BUF",
-          "NE"
+          "MIN"
         ],
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h29",
-        "title": "How the AFC playoff picture looks around the Steelers after Thursday night",
-        "summary": "How did the Patriots game on Thursday night impact the AFC playoff picture?",
+        "title": "Bengals host CFL’s Most Outstanding Canadian Tyson Philpot, three CFL defensive backs for workouts",
+        "summary": "The Bengals are going back to the CFL to try and find another hidden gem.",
         "teams": [
-          "PIT"
+          "CIN"
         ],
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nfl-h30",
-        "title": "Vikings Overcome Multiple Mistakes, Hang On to Take Down Patriots",
-        "summary": "Ugly, but a win is a win, folks",
+        "title": "Bills to be without star pass rusher for game vs. Packers",
+        "summary": "Buffalo’s star edge rusher won’t play vs. Packers",
         "teams": [
-          "MIN",
-          "NE"
+          "BUF",
+          "GB"
         ],
         "outlet": "Yahoo Sports"
       }
@@ -295,73 +297,15 @@
     "teamStories": [
       {
         "id": "nfl-tm1",
-        "title": "SILVER & BLACK: Las Vegas Raiders Maxx Crosby Nominated, Mark Davis Expands, Vegas GRABS Spotlight",
+        "title": "ALERT: Las Vegas Raiders Activate Jermod McCoy, Maxx Crosby—Brock Bowers QUESTIONABLE",
         "teams": [
           "LV"
         ],
-        "outlet": "12newsnow.com"
+        "outlet": "WQAD"
       },
       {
         "id": "nfl-tm2",
-        "title": "Raiders name Maxx Crosby as club winner for Walter Payton Man of the Year",
-        "teams": [
-          "LV"
-        ],
-        "outlet": "KSNV"
-      },
-      {
-        "id": "nfl-tm3",
-        "title": "Raiders expand banking partnerships in $200M stadium refinancing",
-        "teams": [
-          "LV"
-        ],
-        "outlet": "Las Vegas Review-Journal"
-      },
-      {
-        "id": "nfl-tm4",
-        "title": "Major Update on Las Vegas Raiders Star Brock Bowers leaves fans guessing what comes next",
-        "teams": [
-          "LV"
-        ],
-        "outlet": "wtsp.com"
-      },
-      {
-        "id": "nfl-tm5",
-        "title": "Raiders host Chargers seeking bye week turnaround",
-        "teams": [
-          "LV",
-          "LAC"
-        ],
-        "outlet": "KLAS 8 News Now"
-      },
-      {
-        "id": "nfl-tm6",
-        "title": "Raiders’ Youth Holiday Party celebrates good attendance with 200 local children",
-        "teams": [
-          "LV"
-        ],
-        "outlet": "KLAS 8 News Now"
-      },
-      {
-        "id": "nfl-tm7",
-        "title": "PRESSURE: Las Vegas Raiders Fernando Mendoza Faces Chargers Justin Herbert —Who will DELIVER Sunday?",
-        "teams": [
-          "LV",
-          "LAC"
-        ],
-        "outlet": "Central Oregon Daily"
-      },
-      {
-        "id": "nfl-tm8",
-        "title": "Raiders Get More Good News on Thursday Injury Report",
-        "teams": [
-          "LV"
-        ],
-        "outlet": "Sports Illustrated"
-      },
-      {
-        "id": "nfl-tm9",
-        "title": "Las Vegas Raiders' Thursday injury report for matchup vs. Los Angeles Chargers has some alarming designations",
+        "title": "Las Vegas Raiders' final injury report for Week 14 vs. Los Angeles Chargers features a few players set to play for the first time in weeks",
         "teams": [
           "LV",
           "LAC"
@@ -369,80 +313,63 @@
         "outlet": "A to Z Sports"
       },
       {
-        "id": "nfl-tm10",
-        "title": "Raiders coach, quarterback discuss Week 14 prep for Chargers",
+        "id": "nfl-tm3",
+        "title": "Shaquille O'Neal ends lifelong Dallas Cowboys fandom to support Las Vegas Raiders",
+        "teams": [
+          "DAL",
+          "LV"
+        ],
+        "outlet": "The Sporting Tribune"
+      },
+      {
+        "id": "nfl-tm4",
+        "title": "Raiders Chargers preview",
         "teams": [
           "LV",
           "LAC"
-        ],
-        "outlet": "Las Vegas Review-Journal"
-      },
-      {
-        "id": "nfl-tm11",
-        "title": "Raiders give Fernando Mendoza homework for playoff push",
-        "teams": [
-          "LV"
         ],
         "outlet": "FOX5 Vegas"
       },
       {
-        "id": "nfl-tm12",
-        "title": "Raiders Make Maxx Crosby Announcement Ahead of Chargers Game",
+        "id": "nfl-tm5",
+        "title": "Chargers Primed to Attack Raiders’ Major Weakness in Week 14",
         "teams": [
           "LV",
           "LAC"
         ],
-        "outlet": "Yahoo Sports"
+        "outlet": "Raiders Beat"
       },
       {
-        "id": "nfl-tm13",
-        "title": "Raiders’ Allegiant Stadium refinancing could benefit Kansas City community projects",
+        "id": "nfl-tm6",
+        "title": "Las Vegas Raiders-Los Angeles Chargers FEED Topic: Monitoring Fernando Mendoza to Brock Bowers connection",
+        "summary": "We should finally get to see how the rookie quarterback performs with his top target",
+        "teams": [
+          "LV",
+          "LAC"
+        ],
+        "outlet": "Yahoo Sports",
+        "detail": "(Photo by Ethan Miller/Getty Images) | Getty Images The 2026 season has been about new eras for the Las Vegas Raiders. It began with Klint Kubiak’s first game as head coach, and the second new era happened about a month ago when Fernando Mendoza took over as the Raiders’ starting quarterback. However, tight end Brock Bowers is expected to be a significant factor in the Mendoza era, and that’s been put on hold with Bowers suffering an injury shortly into the rookie’s first start. So, in a way, Las Vegas’ Week 14 game against the Los Angeles Chargers is the dawn of another new era for the Silver and Black, where we should get to see a full game of the Mendoza-Bowers connection for the first time. While the tight end wasn’t a full participant in Wednesday’s practice, he was limited and Kubiak said he expects Bowers to play against the Chargers . Obviously, getting the offense’s best weapon back in the fold is significant, especially since the Raiders’ offense is averaging 0.14 EPA per play more and has a better success rate by about seven percent with him on the field this season, according to Sumer Sports . However, those numbers have almost exclusively been with Kirk Cousins at qua…"
+      },
+      {
+        "id": "nfl-tm7",
+        "title": "Cleveland Joseph Harris III Week 14 Preview vs. the Raiders",
         "teams": [
           "LV"
         ],
-        "outlet": "FOX4KC.com"
+        "outlet": "San Diego Sports 760"
       },
       {
-        "id": "nfl-tm14",
-        "title": "Raiders Owner Mark Davis Joins Leading Las Vegas NBA Bid",
+        "id": "nfl-tm8",
+        "title": "Quentin Johnston Week 14 Preview vs. the Raiders",
         "teams": [
           "LV"
         ],
-        "outlet": "Casino.org"
+        "outlet": "Fox Sports 990"
       },
       {
-        "id": "nfl-tm15",
-        "title": "Vikings-Patriots open thread",
-        "summary": "The Las Vegas Raiders trail the New England Patriots in the AFC wild card chase. The Patriots host the Minnesota Vikings tonight at 5::15 p.m. PT. Root on the Vikings here.",
-        "teams": [
-          "MIN",
-          "NE"
-        ],
-        "outlet": "Silver And Black Pride"
-      },
-      {
-        "id": "nfl-tm16",
-        "title": "Raiders cling to playoff hopes as 1-11 Chargers head to Las Vegas",
-        "summary": "— When the 2026 season kicked off, the idea that Sunday's Chargers -- Raiders game would have potential playoff implications would not...",
-        "teams": [
-          "LV",
-          "LAC"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nfl-tm17",
-        "title": "Raiders Thursday Week 14 injury report vs Chargers: Maxx Crosby (back) back",
-        "teams": [
-          "LV",
-          "LAC"
-        ],
-        "outlet": "Central Oregon Daily"
-      },
-      {
-        "id": "nfl-tm18",
-        "title": "Raiders-Chargers Week 14 Injury Report",
-        "summary": "Take a look at the Raiders' injury report as the team prepares to face the Los Angeles Chargers.",
+        "id": "nfl-tm9",
+        "title": "Keys to the Game: Quick, clean start vital for Raiders to crush Chargers' hopes",
+        "summary": "NFL Media’s Bucky Brooks breaks down the Raiders’ Week 14 matchup against the Los Angeles Chargers.",
         "teams": [
           "LV",
           "LAC"
@@ -450,8 +377,30 @@
         "outlet": "Raiders.com"
       },
       {
-        "id": "nfl-tm19",
-        "title": "Chargers vs. Raiders Injury Report: Harris & Njoku Limited Thursday Ahead of Week 14",
+        "id": "nfl-tm10",
+        "title": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more",
+        "summary": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
+        "teams": [
+          "CHI",
+          "DET",
+          "MIN"
+        ],
+        "outlet": "ESPN",
+        "detail": "Do you smell that in the air? Is that ... chestnuts roasting on an open fire? No, it's Jaxon Smith-Njigba burning at the heels of Calvin Johnson for the single-season receiving yardage record. Christmas time is clinchin' time on the NFL schedule . Races for divisional titles, top seeds and historical production are all realized over the last few weeks of the season. I'm picking 10 of them that are going to be super fun to watch. There are so many interesting races that several I wanted to highlight didn't even make the cut -- the sack leader is well up for grabs, the AFC North is far from decided and Wil Lutz is still building the longest streak of consecutive extra points without a miss (124) since the league moved the extra point back. These are the 10 most interesting races to watch over the final month of the 2026 season, including what I believe is actually going to happen in each one. Jump to: Gibbs' record chase | JSN's record chase Best offensive season this century NFC North | NFC's No. 1 seed AFC West and AFC No. 1 seed DPOY | OROY | No. 1 draft pick NFC North It's rare that a division still has all four teams vying for the title well into December. Of course, it would t…"
+      },
+      {
+        "id": "nfl-tm11",
+        "title": "Raiders Week 14: The Chargers that present the biggest matchup problems",
+        "summary": "Ladd McConkey, Omarion Hampton are productive weapons; Los Angeles defensive front can wreck Las Vegas offensive plans",
+        "teams": [
+          "LV",
+          "LAC"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nfl-tm12",
+        "title": "Chargers vs. Raiders Injury Report: Henley Out, Harris & Burke Questionable for Week 14",
         "teams": [
           "LV",
           "LAC"
@@ -459,38 +408,79 @@
         "outlet": "Los Angeles Chargers"
       },
       {
-        "id": "nfl-tm20",
-        "title": "Quicker starts, scoring early a must-do for Raiders in Week 14 and beyond",
-        "summary": "The Las Vegas Raiders top brass did well to hire Klint Kubiak as the new head coach heading into the 2026 season — especially considering the 2025 team was dead last in points scored and yards gained. Living up to his hype as an offensive play caller, the rookie head honcho has turned around the […]",
+        "id": "nfl-tm13",
+        "title": "Raiders rookie cornerback ready to return after knee injury scare",
+        "summary": "After the Raiders held out Jermod McCoy against the Cleveland Browns in a game-time decision out of an abundance of caution, the rookie cornerback is ready to play.",
         "teams": [
           "LV"
         ],
-        "outlet": "Silver And Black Pride"
-      }
-    ],
-    "results": [
+        "outlet": "Las Vegas Review-Journal"
+      },
       {
-        "id": "nfl-r1",
-        "game": "Vikings (10-3) 10 at Patriots (7-6) 9",
-        "status": "Final",
-        "note": "Week 14",
-        "date": "2026-12-11T01:15Z",
-        "notable": true,
-        "flags": [
-          "close finish (1-point margin)"
+        "id": "nfl-tm14",
+        "title": "Graney: Now is the time for the Raiders to make a playoff push",
+        "summary": "Home for the entire month of December, the Las Vegas Raiders have enough winnable games remaining to a make a run at a wild-card spot.",
+        "teams": [
+          "LV"
         ],
-        "keyPlayers": [
-          "Kirk Cousins (MIN): 24/38, 266 yds, 0 TD, 2 INT",
-          "Jordan Mason (MIN): 12 car, 38 yds, 1 TD",
-          "Justin Jefferson (MIN): 7 rec, 83 yds",
-          "Blake Cashman (MIN): 1 sack, 8 tkl",
-          "Tommy DeVito (NE): 16/33, 163 yds, 0 TD, 2 INT",
-          "Rhamondre Stevenson (NE): 13 car, 34 yds",
-          "Romeo Doubs (NE): 4 rec, 54 yds",
-          "Christian Gonzalez (NE): 1 INT, 6 tkl"
-        ]
+        "outlet": "Las Vegas Review-Journal"
+      },
+      {
+        "id": "nfl-tm15",
+        "title": "Raiders list Brock Bowers as questionable, expect him to play",
+        "summary": "Raiders head coach Klint Kubiak said earlier this week that he expects tight end Brock Bowers to play against the Chargers on Sunday and nothing has changed on that front on Friday.",
+        "teams": [
+          "LV"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nfl-tm16",
+        "title": "Chargers QB Justin Herbert voices support for new offensive coordinator",
+        "summary": "The Los Angeles Chargers hope a change at offensive coordinator will provide a spark entering Sunday’s game against the Las Vegas Raiders at Allegiant Stadium.",
+        "teams": [
+          "LAC"
+        ],
+        "outlet": "Las Vegas Review-Journal"
+      },
+      {
+        "id": "nfl-tm17",
+        "title": "Los Angeles Chargers @ Las Vegas Raiders Anytime TD Scorer Picks (12/13)",
+        "teams": [
+          "LV",
+          "LAC"
+        ],
+        "outlet": "OddsShopper"
+      },
+      {
+        "id": "nfl-tm18",
+        "title": "Analyzing Raiders final Week 14 injury report vs Chargers",
+        "teams": [
+          "LV",
+          "LAC"
+        ],
+        "outlet": "Central Oregon Daily"
+      },
+      {
+        "id": "nfl-tm19",
+        "title": "Chargers Injury Report: Daiyan Henley OUT vs. Raiders",
+        "summary": "Daiyan Henley will miss his fourth consecutive game for the Chargers with a knee injury and is OUT vs. the Raiders.",
+        "teams": [
+          "LV",
+          "LAC"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nfl-tm20",
+        "title": "Raiders' rookie secondary looks like a great young core to build around",
+        "teams": [
+          "LV"
+        ],
+        "outlet": "Just Blog Baby"
       }
     ],
+    "results": [],
     "standoutCandidates": [],
     "recapGuide": "Recap every game.",
     "standings": [
@@ -555,101 +545,101 @@
     "majorInjuries": [
       {
         "id": "nfl-i1",
-        "player": "Michael Penix Jr.",
+        "player": "Billy Bowman Jr.",
         "team": "ATL",
         "status": "Out",
-        "injury": "Left shoulder - ac joint (sprain)"
+        "injury": "Hamstring"
       },
       {
         "id": "nfl-i2",
-        "player": "David Montgomery",
-        "team": "HOU",
-        "status": "Out",
-        "injury": "Foot"
-      },
-      {
-        "id": "nfl-i3",
-        "player": "Drake Maye",
-        "team": "NE",
-        "status": "Out",
-        "injury": "Right lower leg (fracture)"
-      },
-      {
-        "id": "nfl-i4",
-        "player": "Eric Gregory",
-        "team": "NE",
-        "status": "Out",
-        "injury": "Coach's decision"
-      },
-      {
-        "id": "nfl-i5",
-        "player": "Donte Kent",
-        "team": "PIT",
-        "status": "Out",
-        "injury": "Knee - acl (surgery)"
-      },
-      {
-        "id": "nfl-i6",
-        "player": "Rashod Bateman",
-        "team": "BAL",
-        "status": "Questionable",
-        "injury": "Illness"
-      },
-      {
-        "id": "nfl-i7",
         "player": "Trey Hendrickson",
         "team": "BAL",
-        "status": "Questionable",
+        "status": "Out",
         "injury": "Elbow"
       },
       {
-        "id": "nfl-i8",
+        "id": "nfl-i3",
         "player": "Greg Rousseau",
         "team": "BUF",
-        "status": "Questionable",
+        "status": "Out",
         "injury": "Knee"
+      },
+      {
+        "id": "nfl-i4",
+        "player": "Josh Blackwell",
+        "team": "CHI",
+        "status": "Out",
+        "injury": "Left ankle"
+      },
+      {
+        "id": "nfl-i5",
+        "player": "Quinshon Judkins",
+        "team": "CLE",
+        "status": "Out",
+        "injury": "Concussion"
+      },
+      {
+        "id": "nfl-i6",
+        "player": "Eyioma Uwazurike",
+        "team": "DEN",
+        "status": "Out",
+        "injury": "Shoulder"
+      },
+      {
+        "id": "nfl-i7",
+        "player": "Isiah Pacheco",
+        "team": "DET",
+        "status": "Out",
+        "injury": "Back"
+      },
+      {
+        "id": "nfl-i8",
+        "player": "Penei Sewell",
+        "team": "DET",
+        "status": "Out",
+        "injury": "Right knee - mcl (sprain)"
       }
     ],
     "transactions": [
       {
         "id": "nfl-t1",
         "type": "Signing",
-        "text": "Atlanta Falcons: Signed DE Charles Snowden to the practice squad."
+        "text": "Atlanta Falcons: Signed K Jake Moody to a two-year contract extension."
       },
       {
         "id": "nfl-t2",
-        "type": "Release",
-        "text": "Denver Broncos: Waived WR Lil'Jordan Humphrey."
+        "type": "Injured reserve",
+        "text": "Chicago Bears: Placed DB Josh Blackwell on injured reserve."
       },
       {
         "id": "nfl-t3",
-        "type": "Signing",
-        "text": "Indianapolis Colts: Signed WR Nick Westbrook-Ikhine to the practice squad. Released G Joshua Gray from the practice squad."
+        "type": "Release",
+        "text": "Denver Broncos: Released DT Jordan Miller from the practice squad."
       },
       {
         "id": "nfl-t4",
-        "type": "Release",
-        "text": "Miami Dolphins: Released DL Chris Smith from the practice squad. Signed DT Junior Tafuna to the practice squad. Signed DB Tyrique Stevenson to the active roster."
+        "type": "Signing",
+        "text": "Detroit Lions: Signed TE Sam LaPorta to a four-year contract extension. Signed LB Bobby Wagner to the active roster. Signed DB Nick Whiteside to the practice squad."
       },
       {
         "id": "nfl-t5",
         "type": "Signing",
-        "text": "Philadelphia Eagles: Signed LB Mason Reiger to the active roster. Signed DT Gabe Hall to the practice squad."
+        "text": "Tennessee Titans: Signed DL Chris Smith to the practice squad. Released DL Cam Horsley from the practice squad."
       },
       {
         "id": "nfl-t6",
-        "type": "Signing",
-        "text": "Pittsburgh Steelers: Signed DB Sebastian Castro to the active roster. Signed LB K.J. Henry to the practice squad. Designated CB Donte Kent to return from the PUP list."
+        "type": "Release",
+        "text": "Indianapolis Colts: Waived/injured DB Cameron Mitchell."
       },
       {
         "id": "nfl-t7",
         "type": "Signing",
-        "text": "Seattle Seahawks: Signed P Matt Haack to the practice squad. Released LB Josh Ross from the practice squad."
+        "text": "New Orleans Saints: Signed K Tanner Brown to the practice squad. Signed WR Decrick Tillman to the active roster. Placed RB CJ Donaldson on injured reserve."
       },
       {
         "id": "nfl-t8",
-        "type": "Signing",
-        "text": "Tampa Bay Buccaneers: Signed CB Josh Hayes to the practice squad. Released CB Brandon Johnson from the practice squad."
+        "type": "Move",
+        "text": "New York Giants: Placed WR Charlie Jones on the practice squad injured list."
       }
     ],
     "statLeaders": [
@@ -694,7 +684,7 @@
         "leaders": "Joe Burrow (CIN) 30; Dak Prescott (DAL) 28; Brock Purdy (SF) 27; Kirk Cousins (MIN) 25; C.J. Stroud (HOU) 25"
       }
     ],
-    "targetWords": 660
+    "targetWords": 580
   },
   "nba": {
     "stories": [
@@ -706,412 +696,259 @@
       },
       {
         "id": "nba-h2",
-        "title": "Day'Ron Sharpe: Grabs 13 boards in win",
-        "summary": "Sharpe closed Thursday's 121-116 overtime win over the Pelicans with two points (1-5 FG, 0-1 3Pt), 13 rebounds, three assists, one block and three steals across 34 minutes. Visit RotoWire.com for more analysis on this update.",
+        "title": "Jayson Tatum: Secures MVP honors",
+        "summary": "Tatum ended Friday's 94-84 victory over the Spurs with 14 points (5-21 FG, 0-7 3Pt, 4-5 FT), 18 rebounds and seven assists across 41 minutes. Visit RotoWire.com for more analysis on this update.",
         "outlet": "RotoWire"
       },
       {
         "id": "nba-h3",
-        "title": "Mikel Brown: Career-high 29 points",
-        "summary": "Brown amassed 29 points (10-17 FG, 5-9 3Pt, 4-5 FT), one rebound and five assists in 34 minutes during Thursday's 121-116 overtime win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+        "title": "Dylan Harper: Clunky performance Friday",
+        "summary": "Harper supplied 11 points (5-14 FG, 0-3 3Pt, 1-1 FT), four rebounds, seven assists and one steal across 32 minutes during Friday's 94-84 loss to the Celtics. Visit RotoWire.com for more analysis on this update.",
         "outlet": "RotoWire"
       },
       {
         "id": "nba-h4",
-        "title": "Jeremiah Fears: Benched in loss Thursday",
-        "summary": "Fears ended with four points (1-8 FG, 0-2 3Pt, 2-2 FT), two rebounds and two assists in 24 minutes during Thursday's 121-116 overtime loss to Brooklyn. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
+        "title": "Rockets play the Bulls, look for 8th straight win",
+        "summary": "Houston Rockets (19-5, second in the Western Conference) vs. Chicago Bulls (9-14, 10th in the Eastern Conference)",
+        "teams": [
+          "CHI",
+          "HOU"
+        ],
+        "outlet": "ESPN",
+        "detail": "Houston Rockets (19-5, second in the Western Conference) vs. Chicago Bulls (9-14, 10th in the Eastern Conference) Chicago; Sunday, 6 p.m. EST BOTTOM LINE: Houston is looking to build upon its seven-game win streak with a victory over Chicago. The Bulls have gone 4-8 in home games. Chicago gives up 120.2 points and has been outscored by 6.0 points per game. The Rockets have gone 6-4 away from home. Houston is third in the league with 29.0 assists per game led by Alperen Sengun averaging 7.4. The Bulls average 14.2 made 3-pointers per game this season, 2.2 more made shots on average than the 12.0 per game the Rockets allow. The Rockets average 12.9 made 3-pointers per game this season, 0.1 more makes per game than the Bulls give up. TOP PERFORMERS: Josh Giddey is averaging 10.7 points, 6.4 rebounds and 8.9 assists for the Bulls. Matas Buzelis is averaging 17.6 points over the past 10 games. Sengun is averaging 22.6 points, 9.1 rebounds and 7.4 assists for the Rockets. Reed Sheppard is averaging 2.4 made 3-pointers over the last 10 games. LAST 10 GAMES: Bulls: 6-4, averaging 113.7 points, 40.8 rebounds, 28.7 assists, 7.2 steals and 5.1 blocks per game while shooting 46.0% from the fi…"
       },
       {
         "id": "nba-h5",
-        "title": "Anthony Black: Downward trend continues Thursday",
-        "summary": "Black accumulated five points (2-4 FG, 1-2 3Pt), four rebounds, six assists and one steal over 25 minutes during Thursday's 106-101 loss to the Bulls. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
+        "title": "Oklahoma City faces Toronto, looks to break home skid",
+        "summary": "Toronto Raptors (10-13, eighth in the Eastern Conference) vs. Oklahoma City Thunder (12-12, 10th in the Western Conference)",
+        "teams": [
+          "OKC",
+          "TOR"
+        ],
+        "outlet": "ESPN",
+        "detail": "Toronto Raptors (10-13, eighth in the Eastern Conference) vs. Oklahoma City Thunder (12-12, 10th in the Western Conference) Oklahoma City; Sunday, 3:30 p.m. EST BOTTOM LINE: Oklahoma City plays Toronto looking to end its three-game home skid. The Thunder are 6-4 on their home court. Oklahoma City is 0-1 in one-possession games. The Raptors are 5-6 on the road. Toronto ranks third in the Eastern Conference scoring 49.9 points per game in the paint led by Scottie Barnes averaging 14.0. The Thunder are shooting 46.3% from the field this season, 1.5 percentage points lower than the 47.8% the Raptors allow to opponents. The Raptors are shooting 46.8% from the field, 3.1% higher than the 43.7% the Thunder's opponents have shot this season. TOP PERFORMERS: Isaiah Hartenstein is shooting 52.6% and averaging 7.8 points for the Thunder. Shai Gilgeous-Alexander is averaging 28.7 points over the last 10 games. Barnes is scoring 29.0 points per game and averaging 6.6 rebounds for the Raptors. Immanuel Quickley is averaging 2.5 made 3-pointers over the last 10 games. LAST 10 GAMES: Thunder: 3-7, averaging 114.4 points, 44.8 rebounds, 23.8 assists, 7.2 steals and 4.5 blocks per game while shooti…"
       },
       {
         "id": "nba-h6",
-        "title": "Norman Powell: Drops 14 points in return",
-        "summary": "Powell contributed 14 points (6-13 FG, 1-4 3Pt, 1-1 FT), one rebound and two assists over 26 minutes during Thursday's 106-101 win over the Magic. Visit RotoWire.com for more analysis on this update.",
-        "outlet": "RotoWire"
+        "title": "New Orleans takes on Sacramento, seeks to stop 3-game slide",
+        "summary": "New Orleans Pelicans (7-18, 12th in the Western Conference) vs. Sacramento Kings (3-20, 15th in the Western Conference)",
+        "teams": [
+          "SAC",
+          "NO"
+        ],
+        "outlet": "ESPN",
+        "detail": "New Orleans Pelicans (7-18, 12th in the Western Conference) vs. Sacramento Kings (3-20, 15th in the Western Conference) Sacramento, California; Sunday, 9 p.m. EST BOTTOM LINE: New Orleans comes into the matchup with Sacramento as losers of three in a row. The Kings are 2-18 against Western Conference opponents. Sacramento is 1-4 when it has fewer turnovers than its opponents and averages 15.5 turnovers per game. The Pelicans are 6-14 in conference matchups. New Orleans is 2-4 in one-possession games. The Kings average 11.7 made 3-pointers per game this season, 2.1 fewer makes per game than the Pelicans give up (13.8). The Pelicans average 10.5 made 3-pointers per game this season, 3.1 fewer made shots on average than the 13.6 per game the Kings allow. The teams square off for the third time this season. The Pelicans won the last meeting 113-105 on Dec. 1. Zion Williamson scored 34 points to help lead the Pelicans to the win. TOP PERFORMERS: Domantas Sabonis is shooting 60.4% and averaging 14.2 points for the Kings. Darius Acuff Jr . is averaging 24.6 points over the last 10 games. Michael Porter Jr . is shooting 47.2% and averaging 20.3 points for the Pelicans. Saddiq Bey is avera…"
       },
       {
         "id": "nba-h7",
-        "title": "Lakers' late-game woes resurface in last-minute collapse against lowly Jazz",
-        "summary": "Undone by costly turnovers and missed free throws, the Lakers blew an 18-point second-half lead and a six-point cushion in the final minute against the Jazz.",
+        "title": "Thompson, Pistons to visit Siakam, Pacers",
+        "summary": "Detroit Pistons (15-8, fourth in the Eastern Conference) vs. Indiana Pacers (9-15, 12th in the Eastern Conference)",
         "teams": [
-          "LAL",
-          "UTAH"
+          "IND",
+          "DET"
         ],
         "outlet": "ESPN",
-        "detail": "LOS ANGELES -- The Lakers squandered an 18-point second-half lead, including a six-point advantage in the final minute, in Thursday night's 120-119 loss to the Utah Jazz , the latest late-game collapse in an otherwise stellar start to the season for Los Angeles. \"It feels like ... you do enough to win and you just squander it in the last 10, 15 seconds,\" Lakers coach JJ Redick said. \"You can't turn the ball over, and [you] can't miss free throws.\" The Lakers had 16 turnovers compared with 25 for the Jazz but were responsible for the costliest miscue of the night. With 6.8 seconds remaining and L.A. clinging to a 118-115 lead, Lakers forward Matisse Thybulle 's inbounds pass from the sideline opposite the team's bench was stolen by Utah's Jusuf Nurkic . \"Felt like to me that I still had my hand on the ball when it was hit out of my hands,\" said Thybulle, who has four turnovers as the inbounder in the final minute of the fourth quarter this season, most in the NBA, according to ESPN Research. \"But also I think I telegraphed the pass a little bit too much to where he was able to jump it. ... Regardless, if he hit my hand or the ball left my hand, he probably would have deflected it a…"
+        "detail": "Detroit Pistons (15-8, fourth in the Eastern Conference) vs. Indiana Pacers (9-15, 12th in the Eastern Conference) Indianapolis; Sunday, 5 p.m. EST BOTTOM LINE: The Detroit Pistons take on Pascal Siakam and the Indiana Pacers in Eastern Conference action Sunday. The Pacers are 6-11 in Eastern Conference games. Indiana is sixth in the Eastern Conference scoring 113.0 points while shooting 47.1% from the field. The Pistons have gone 11-7 against Eastern Conference opponents. Detroit is fourth in the NBA scoring 18.2 fast break points per game. Duncan Robinson leads the Pistons averaging 3.9. The Pacers' 12.0 made 3-pointers per game this season are just 0.7 more made shots on average than the 11.3 per game the Pistons give up. The Pistons average 13.2 made 3-pointers per game this season, 0.9 fewer makes per game than the Pacers allow. TOP PERFORMERS: Siakam is averaging 22.6 points, 5.7 rebounds and 3.6 assists for the Pacers. Kelly Oubre Jr . is averaging 15.7 points over the past 10 games. Ausar Thompson is scoring 11.2 points per game and averaging 8.3 rebounds for the Pistons. Isaiah Joe is averaging 3.6 made 3-pointers over the last 10 games. LAST 10 GAMES: Pacers: 4-6, averag…"
       },
       {
         "id": "nba-h8",
-        "title": "Rockets crunch Clippers 127-113",
-        "summary": "Seven Wins In A Row",
+        "title": "Jayson Tatum Named Tournament MVP As Celtics Win NBA Cup",
+        "summary": "The Boston Celtics defeated the San Antonio Spurs 94-84 to win the NBA Cup title on Friday night. Jayson Tatum, who finished with 14 points and 18 rebounds, was named the tournament MVP. Tatum said afterwards that he didn't think the Celtics should raise the NBA Cup title banner in the rafters of T…",
         "teams": [
-          "HOU",
-          "LAC"
+          "BOS"
         ],
-        "outlet": "Yahoo Sports",
-        "detail": "Who’s washed, now? | Getty Images It’s somewhat difficult to find interesting narratives to convey to you in these recaps lately. That’s because most of the Rockets seven wins in a row (six straight in Houston, and now one in Los Angeles) seem similar to one another. Similar in that the big take away I’ve seen is this: The Rockets are simply a better team than most of their opponents in this win streak. The only two games where I thought the Rockets genuinely might lose were the games against the Lakers, and the Raptors. This is a stunning reversal in the confidence I have in this team to take care of business versus last season. The Rockets did beat the Lakers and 76ers, but had some advantages in both cases. They’ve also beaten the Suns and Clippers twice apiece in the streak. That said, they’re closing in on winning around 10% of an NBA season in a row, which is great no matter how you look at it. For some reason their schedule isn’t that of a West Coast trip, but rather they’ll play in Chicago on the 13th. It’s late, so let’s just take a quick look at this game to see what’s interesting about it. First, the Rockets have played, since December 1st, three games. This is the firs…"
-      },
-      {
-        "id": "nba-h9",
-        "title": "Brandin Podziemski was perfect and Charles Bassey matched Nikola Jokic in Warriors win",
-        "summary": "Brandin Podziemski was perfect and Steph Curry led a 4th quarter rout of the disheartened Denver Nuggets",
-        "teams": [
-          "GS"
-        ],
-        "outlet": "Yahoo Sports",
-        "detail": "SAN FRANCISCO, CALIFORNIA - DECEMBER 10: Brandin Podziemski #2 of the Golden State Warriors reacts after making a basket and getting fouled by the Denver Nuggets during the second quarter at Chase Center on December 10, 2026 in San Francisco, California. NOTE TO USER: User expressly acknowledges and agrees that, by downloading and/or using this photograph, user is consenting to the terms and conditions of the Getty Images License Agreement. (Photo by Ezra Shaw/Getty Images) | Getty Images Mary Poppins was practically perfect in every way. That also describes Brandin Podziemski in the Golden State Warriors’ 142-117 win over the Denver Nuggets Thursday. The fourth-year Warriors guard continued his excellent season by shooting 9-for-9 from the field, 3-for-3 from three-point range, and collecting seven rebounds in a game where the Warriors were 38 points better than the Nuggets when he was on the floor. Sure, he missed two free throws, but Mary Poppins also didn’t anticipate that encouraging her charges to give money to a weird bird lady would cause a run on the Bank of England, either. Podz hit shots from all over the court, hitting threes all around the top of the arc, scoring on t…"
-      },
-      {
-        "id": "nba-h10",
-        "title": "Lakers ‘do enough to win’ in all-too-familiar collapse",
-        "summary": "JJ Redick was reminded of Josh Giddey’s halfcourt heave in total collapse against Jazz.",
-        "teams": [
-          "LAL"
-        ],
-        "outlet": "Yahoo Sports",
-        "detail": "LOS ANGELES, CA - DECEMBER 10: Head Coach JJ Redick of the Los Angeles Lakers speaks with Austin Reaves #15 during the game against the Utah Jazz on December 10, 2026 at Crypto.Com Arena in Los Angeles, California. Mandatory Copyright Notice: Copyright 2026 NBAE (Photo by Adam Pantozzi/NBAE via Getty Images) | NBAE via Getty Images LOS ANGELES — At what point is doing enough to win just not enough? The Los Angeles Lakers, behind a season-high 19 steals, were well on their way to a quality win on Thursday without Luka Dončić before squandering an 18-point lead and literally throwing the game away on a Matisse Thybulle inbounds pass with 6.8 seconds left, leading to a Keyonte George three that was the final blow in a 120-119 collapse to the Utah Jazz . Echoes of Josh Giddey’s game-winning halfcourt heave in March of head coach JJ Redick’s first season at the helm haunted the locker room on Thursday night. Los Angeles, without its MVP candidate, displayed great process and resolve before George’s dagger. “Did some really important things to execute,” Redick said postgame, as befuddled as every fan leaving Crypto.com Arena. “I’m thinking [of] at Atlanta my first year here, certainly a…"
-      },
-      {
-        "id": "nba-h11",
-        "title": "Jimmy Butler, Moses Moody Enter Later Stages Of Rehab",
-        "summary": "Jimmy Butler and Moses Moody are entering the later stages of the rehab process, according to the Golden State Warriors. With both players out with knee injuries, Moody is projected to return a couple weeks ahead of Butler. Moody, who ruptured his left patellar tendon last March, has been cleared f…",
         "outlet": "RealGM"
       },
       {
-        "id": "nba-h12",
-        "title": "Kings rally in 4th quarter to beat Timberwolves, Darius Acuff Jr. drops 29",
-        "summary": "The Sacramento Kings earn their third win of the season as Darius Acuff Jr. drops 29 against the Minnesota Timberwolves.",
+        "id": "nba-h9",
+        "title": "Joshua Jefferson flashes offensive potential with 28 in Long Island loss",
+        "summary": "Another loss for Long Island, but big game for Nets pick.",
+        "outlet": "Yahoo Sports",
+        "detail": "UNIONDALE, NY - NOVEMBER 13: Joshua Jefferson #9 of the Long Island Nets handles the ball during the game against the College Park Skyhawks on November 13, 2026 at The Nassau Veterans Memorial Coliseum in Uniondale, New York. NOTE TO USER: User expressly acknowledges and agrees that, by downloading and or using this Photograph, User is consenting to the terms and conditions of the Getty Images License Agreement. Mandatory Copyright Notice: Copyright 2026 NBAE (Photo by Phebe Grosser/NBAE via Getty Images) | NBAE via Getty Images For Brooklyn Nets rookie Joshua Jefferson, finding consistency at the professional level remains an important part of his development. The No. 28 pick in the 2026 NBA Draft has shown flashes of his potential during his time with the Long Island Nets, particularly with his ability to contribute in several different areas. On Friday night against Raptors 905, however, it was his scoring ability that took center stage. The 23-year-old forward finished with a team-high 25 points, eight rebounds, three assists, and two steals across 31 minutes of action. Jefferson connected on 8-of-17 attempts from the field, including 5-of-12 from beyond the arc. Additionally,…"
+      },
+      {
+        "id": "nba-h10",
+        "title": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
+        "summary": "Jayson Tatum said the rafters at TD Garden are \"reserved for retired numbers and championships\" and is opposed to raising a banner to commemorate the Celtics' NBA Cup title.",
         "teams": [
-          "MIN",
-          "SAC"
+          "BOS"
+        ],
+        "outlet": "ESPN",
+        "detail": "INDIANAPOLIS -- If Jayson Tatum had his druthers, the Boston Celtics wouldn't raise a banner at TD Garden to commemorate their NBA Cup title. \"The rafters at TD Garden are reserved for retired numbers and [NBA] championships,\" Tatum said after leading the Celtics to a 94-84 victory over the San Antonio Spurs in Friday's NBA Cup final. Tatum finished with 14 points, 18 rebounds and seven assists to lead Boston to its first NBA Cup title and earn tournament MVP honors. Tatum, a six-time All-Star forward who helped the Celtics win their NBA-record 18th championship in 2024, suggested that the storied franchise could instead recognize the Cup victory at the Auerbach Center. \"I don't want to speak on other places, but if you come to TD Garden, way before I was born, the only thing we hang up is [NBA] championship banners,\" he said. \"This [Cup] is nice. This is real nice. I don't know where we're going to put it. I don't think it's my decision. Maybe we'll put it in the practice facility or something.\" Since the NBA Cup launched in 2023, several teams have wrestled with whether to commemorate their tournament victories with banners. Eventually, the Los Angeles Lakers (2023), Milwaukee B…"
+      },
+      {
+        "id": "nba-h11",
+        "title": "Should the Celtics hang an NBA Cup banner? Jayson Tatum says, 'Maybe we put it in the practice facility'",
+        "summary": "The Celtics' NBA Cup title comes with a trophy, player bonuses and a debate about banners.",
+        "teams": [
+          "BOS"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-h12",
+        "title": "Game Preview: Knicks at Heat, December 12, 2026",
+        "summary": "Knicks face one of the NBA’s hottest teams in nationally televised matchup with Miami.",
+        "teams": [
+          "MIA",
+          "NY"
         ],
         "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-h13",
-        "title": "Keyonte George stuns Lakers with game-winning 3-pointer in thrilling Jazz comeback",
-        "summary": "The Jazz overcome an 18-point deficit behind Keyonte George’s game-winner to secure their fourth win in five games.",
-        "teams": [
-          "LAL",
-          "UTAH"
-        ],
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nba-h14",
-        "title": "Pelicans Entertaining Offers For Herb Jones, Bennedict Mathurin",
-        "summary": "The New Orleans Pelicans will continue to entertain offers for Herb Jones and Bennedict Mathurin, sources told Shams Charania of ESPN. The news comes on the heels of the Pelicans trading for Michael Porter Jr. on Thursday night. The team also traded Dejounte Murray last week. Jones is averaging 6.1…",
-        "teams": [
-          "NO"
-        ],
-        "outlet": "RealGM"
-      },
-      {
-        "id": "nba-h15",
-        "title": "Orlando takes road win streak into matchup with Philadelphia",
-        "summary": "Orlando Magic (11-11, seventh in the Eastern Conference) vs. Philadelphia 76ers (18-7, first in the Eastern Conference)",
-        "teams": [
-          "PHI",
-          "ORL"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nba-h16",
-        "title": "Miami takes home win streak into matchup with New York",
-        "summary": "New York Knicks (13-11, sixth in the Eastern Conference) vs. Miami Heat (15-8, third in the Eastern Conference)",
-        "teams": [
-          "MIA",
-          "NY"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nba-h17",
-        "title": "Charlotte takes on Washington on 3-game slide",
-        "summary": "Charlotte Hornets (5-17, 14th in the Eastern Conference) vs. Washington Wizards (9-15, 11th in the Eastern Conference)",
-        "teams": [
-          "WSH",
-          "CHA"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nba-h18",
-        "title": "Cleveland hosts Golden State on home losing streak",
-        "summary": "Golden State Warriors (13-10, eighth in the Western Conference) vs. Cleveland Cavaliers (10-14, ninth in the Eastern Conference)",
-        "teams": [
-          "CLE",
-          "GS"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nba-h19",
-        "title": "Memphis hosts Milwaukee in non-conference matchup",
-        "summary": "Milwaukee Bucks (5-20, 15th in the Eastern Conference) vs. Memphis Grizzlies (16-9, fifth in the Western Conference)",
-        "teams": [
-          "MEM",
-          "MIL"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nba-h20",
-        "title": "Denver visits Utah, aims to end road slide",
-        "summary": "Denver Nuggets (12-10, ninth in the Western Conference) vs. Utah Jazz (6-18, 13th in the Western Conference)",
-        "teams": [
-          "UTAH",
-          "DEN"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nba-h21",
-        "title": "Avdija and the Trail Blazers take on Johnson and the Hawks",
-        "summary": "Atlanta Hawks (14-9, fifth in the Eastern Conference) vs. Portland Trail Blazers (15-9, sixth in the Western Conference)",
-        "teams": [
-          "POR",
-          "ATL"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nba-h22",
-        "title": "McDaniels, Timberwolves to visit Booker, Suns",
-        "summary": "Minnesota Timberwolves (18-7, fourth in the Western Conference) vs. Phoenix Suns (10-13, 11th in the Western Conference)",
-        "teams": [
-          "PHX",
-          "MIN"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nba-h23",
-        "title": "Nets acquiring Trey Murphy, Jordan Poole from Pelicans for Michael Porter, Terance Mann, two 1st-rounders, sources say",
-        "summary": "The Nets are trading Michael Porter Jr., Terance Mann, two first-rounders and two second-rounders to the Pelicans for Trey Murphy III and Jordan Poole, sources said.",
-        "teams": [
-          "BKN",
-          "NO"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nba-h24",
-        "title": "Keyonte George hits 3 with 0.2 seconds remaining as Jazz rally to stun Lakers 120-119",
-        "summary": "— Keyonte George hit a 3-pointer with 0.2 seconds remaining, and the Utah Jazz rallied for a 120-119 win over the Los Angeles Lakers on Thursday night.",
-        "teams": [
-          "LAL",
-          "UTAH"
-        ],
-        "outlet": "ESPN"
-      },
-      {
-        "id": "nba-h25",
-        "title": "Lakers blow 18-point lead, lose to Utah on Keyonte George's buzzer-beating three",
-        "summary": "The Utah Jazz surge in the fourth quarter before Keyonte George hits a game-clinching three-pointer in the final seconds of a 120-119 win over the Lakers.",
+        "title": "The Lakers keep beating themselves. It's becoming a problem",
+        "summary": "The Lakers forced 25 turnovers against Utah but still lost. Their latest defeat highlights a recurring problem.",
         "teams": [
           "LAL"
         ],
         "outlet": "Yahoo Sports"
       },
       {
-        "id": "nba-h26",
-        "title": "Durant, Sengun carry Rockets past Clippers for 7th consecutive win",
-        "summary": "— Kevin Durant scored 18 of his season-high 33 points in the first quarter, Alperen Sengun had a triple-double and the Houston Rockets extended their winning streak to seven games with a 127-113 victory over the Los Angeles Clippers on Thursday.",
+        "id": "nba-h14",
+        "title": "Luka Doncic gives Lakers teammates Christmas gifts that generate buzz",
+        "summary": "The holidays are here, and Luka Doncic knows his teammates will need to find every way possible to stay energized and did so by keeping them caffeinated. After the Lakers...",
         "teams": [
-          "LAC",
-          "HOU"
+          "LAL"
         ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-h15",
+        "title": "Paul George: Leads Celtics to NBA Cup title",
+        "summary": "George put up 22 points (8-17 FG, 4-9 3Pt, 2-2 FT), six rebounds, five assists and a steal in 36 minutes during Friday's 94-84 NBA Cup win over the Spurs. Visit RotoWire.com for more analysis on this update.",
+        "teams": [
+          "BOS"
+        ],
+        "outlet": "RotoWire"
+      },
+      {
+        "id": "nba-h16",
+        "title": "Victor Wembanyama: Scores 30 points with 14 boards",
+        "summary": "Wembanyama put up 30 points (12-22 FG, 2-9 3Pt, 4-6 FT), 14 rebounds and one assist across 39 minutes in Friday's 94-84 NBA Cup loss to the Celtics. Visit RotoWire.com for more analysis on this update.",
+        "outlet": "RotoWire"
+      },
+      {
+        "id": "nba-h17",
+        "title": "Wizards look for 3rd straight win Saturday vs. Hornets",
+        "summary": "The Washington Wizards play the Charlotte Hornets on Saturday evening. Let’s get to the preview. Game info When: Saturday, Dec. 11 2026, 7 p.m. ET Where: Capital One Arena How to watch: Monumental Sports Network How to listen: The Team 980 AM, 106.7-2 FM Injury Report For the Wizards, Jamir Watkins…",
+        "teams": [
+          "CHA",
+          "WSH"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-h18",
+        "title": "Jeanie Buss takes hilarious jab at late father for Shaq trade",
+        "summary": "While Jeanie Buss has often praised her late father, Jerry, for turning the Lakers into one of the premier sports teams, it appears she isn’t so forgiving over one move...",
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-h19",
+        "title": "NBA Europe Still On Track To Begin Competition Next Season",
+        "summary": "NBA commissioner Adam Silver said on Friday that there is \"no scenario\" in which the league abandons its plans for NBA Europe. The league still plans to start competition next season despite not currently having traction with the EuroLeague on a merger. Silver said the format has not been decided a…",
+        "outlet": "RealGM"
+      },
+      {
+        "id": "nba-h20",
+        "title": "NBA Open To Full Conference Realignment With Expansion In 2029",
+        "summary": "Some NBA teams have already volunteered to switch conferences if the league expands, commissioner Adam Silver said on Friday. Silver added that expansion could lead the NBA to rethink its entire competition structure. The league is targeting the 2029-30 season for teams in Las Vegas and Seattle, wh…",
+        "outlet": "RealGM"
+      },
+      {
+        "id": "nba-h21",
+        "title": "NBA Cup at Hinkle Fieldhouse was a slam dunk. Now, why not make it a tradition?",
+        "summary": "The NBA Cup struck gold at Hinkle Fieldhouse, proving iconic venues can deliver something Las Vegas can't buy: basketball history, magic and nostalgia.",
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-h22",
+        "title": "NBA Expansion Vote Not Expected At Next Week's Board Of Governors Meeting",
+        "summary": "The NBA is targeting the 2029-30 season for expansion teams in Las Vegas and Seattle to begin play, commissioner Adam Silver said on Friday. Silver spoke before the NBA Cup final between the Boston Celtics and San Antonio Spurs at Hinkle Fieldhouse in Indianapolis. Expansion is on the agenda for ne…",
+        "outlet": "RealGM"
+      },
+      {
+        "id": "nba-h23",
+        "title": "De'Aaron Fox: Headed to locker room",
+        "summary": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports. Visit RotoWire.com for more analysis on this update.",
+        "outlet": "RotoWire"
+      },
+      {
+        "id": "nba-h24",
+        "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+        "summary": "NBA commissioner Adam Silver said Friday that the league's board of governors will meet next week to discuss the latest developments on the possible expansion to Las Vegas and Seattle in advance of a vote to approve a new franchise or franchises.",
         "outlet": "ESPN"
+      },
+      {
+        "id": "nba-h25",
+        "title": "The Keyonte George game winner:All the angles and video",
+        "summary": "All the social media and replays of Keyonte George’s game winner",
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-h26",
+        "title": "Knicks face Miles McBride trade challenge amid tough center search",
+        "summary": "Knicks’ trade plans starting to look murkier as season progresses",
+        "teams": [
+          "NY"
+        ],
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-h27",
-        "title": "Lendeborg scores 25, Curry has 23 as Warriors beat Nuggets 142-117 in highest scoring game of season",
-        "summary": "— Yaxel Lendeborg had 25 points, nine rebounds and eight assists, Stephen Curry added 23 points and six assists, and the Golden State Warriors beat the Denver Nuggets 142-117 on Thursday night.",
-        "teams": [
-          "GS",
-          "DEN"
-        ],
-        "outlet": "ESPN"
+        "title": "Adam Silver says 'tremendous progress' made toward NBA teams in Seattle, Las Vegas",
+        "summary": "NBA commissioner Adam Silver detailed expansion efforts in Las Vegas and Seattle ahead of the NBA Cup championship game.",
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-h28",
-        "title": "2026-27 NBA trade grades: Michael Porter Jr., Jalen Green and more deals",
-        "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Jalen Green to New Orleans and Dejounte Murray to Phoenix.",
+        "title": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
+        "summary": "The NBA admits it missed a crucial call at the end of Thursday night's game between the Lakers and Jazz, a game Utah won with a 3-pointer before the final buzzer.",
         "teams": [
-          "OKC",
-          "SAC",
-          "NO"
+          "LAL",
+          "UTAH"
         ],
         "outlet": "ESPN"
       },
       {
         "id": "nba-h29",
-        "title": "Warriors' Jimmy Butler, Moses Moody reaching later stages of rehab",
-        "summary": "Both of the Warriors' injured wings, Jimmy Butler and Moses Moody, are advancing to the later stages of their rehab process.",
+        "title": "Game Preview #26: Wolves at Suns Game Thread",
+        "summary": "Following Thursday night’s loss in Sacramento, can the Timberwolves bounce back?",
         "teams": [
-          "GS"
+          "PHX"
         ],
-        "outlet": "ESPN"
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-h30",
-        "title": "Warriors build momentum with second straight win since Steph Curry's return",
-        "summary": "Two games, two wins. The Warriors are seeing immediate results from Steph Curry's return and look to build consistency after an injury-filled stretch",
-        "teams": [
-          "GS"
-        ],
-        "outlet": "Yahoo Sports"
+        "title": "Inside the decision to move the NBA Cup final from Las Vegas to historic Hinkle Fieldhouse",
+        "summary": "After three years in Las Vegas, the historic 9,100-seat venue in Indianapolis emerged as the perfect fit",
+        "outlet": "CBS Sports"
       }
     ],
     "teamStories": [
       {
         "id": "nba-tm1",
-        "title": "San Antonio Spurs vs Boston Celtics | December 12, 2026 | NBA Matchup",
+        "title": "If history is any indication, Celtics’ NBA Cup win over Spurs bodes well",
         "teams": [
           "BOS",
           "SAS"
         ],
-        "outlet": "theScore"
+        "outlet": "MassLive"
       },
       {
         "id": "nba-tm2",
-        "title": "Spurs won't risk Wemby to win NBA Cup - Johnson",
+        "title": "Celtics beat Spurs 94-84 to win first NBA Cup; Tatum named MVP",
         "teams": [
+          "BOS",
           "SAS"
         ],
-        "outlet": "SportyTV"
+        "outlet": "懂球帝"
       },
       {
         "id": "nba-tm3",
-        "title": "NBA: Spurs lose forward Keldon Johnson to hamstring strain",
-        "teams": [
-          "SAS"
-        ],
-        "outlet": "Inquirer.net"
-      },
-      {
-        "id": "nba-tm4",
-        "title": "Wembanyama questionable as Spurs face Celtics in NBA Cup Finals at Hinkle Fieldhouse",
-        "teams": [
-          "BOS",
-          "SAS"
-        ],
-        "outlet": "懂球帝"
-      },
-      {
-        "id": "nba-tm5",
-        "title": "Game Preview: San Antonio Spurs vs. Boston Celtics",
-        "summary": "San Antonio looks to win its first NBA Cup in franchise history.",
-        "teams": [
-          "BOS",
-          "SAS"
-        ],
-        "outlet": "Yahoo Sports",
-        "detail": "SAN ANTONIO, TX - NOVEMBER 29: Victor Wembanyama #1 of the San Antonio Spurs blocks shot from Payton Pritchard #11 of the Boston Celtics in the second half at Frost Bank Center on November 29, 2026 in San Antonio, Texas. NOTE TO USER: User expressly acknowledges and agrees that, by downloading and or using this photograph, User is consenting to terms and conditions of the Getty Images License Agreement. (Photo by Ronald Cortes/Getty Images) | Getty Images Two of the NBA’s best teams are going back to school… well, kind of. The San Antonio Spurs and Boston Celtics will square off at Hinkle Fieldhouse in the NBA Cup Finals. It’s the second straight NBA Cup Final for the Spurs, and a chance at redemption after losing the Cup last year to the New York Knicks. The Spurs will be shorthanded, with a long list of players on the injury report. Both Victor Wembanyama and Dylan Harper are questionable after getting banged up in the Western Conference NBA Cup Semifinals. Their status will be determined closer to game time and will have major implications for San Antonio’s chances. San Antonio beat Boston by 21 points in their first matchup this season. Since then, the Celtics have four straig…"
-      },
-      {
-        "id": "nba-tm6",
-        "title": "Wembanyama, Spurs ready for winner-take-all NBA Cup final",
-        "teams": [
-          "SAS"
-        ],
-        "outlet": "KSAT"
-      },
-      {
-        "id": "nba-tm7",
-        "title": "Will Wembanyama play in NBA Cup final? San Antonio Spurs provides update on French star",
-        "teams": [
-          "SAS"
-        ],
-        "outlet": "Sportstar"
-      },
-      {
-        "id": "nba-tm8",
-        "title": "Wembanyama Dismisses Revenge Talk as Spurs Face Celtics in NBA Cup Final",
-        "teams": [
-          "BOS",
-          "SAS"
-        ],
-        "outlet": "懂球帝"
-      },
-      {
-        "id": "nba-tm9",
-        "title": "Victor Wembanyama shrugs off revenge talk as Spurs eye NBA Cup title a year after losing to Knicks",
-        "teams": [
-          "NY",
-          "SAS"
-        ],
-        "outlet": "Fox News"
-      },
-      {
-        "id": "nba-tm10",
-        "title": "Victor Wembanyama injury update: San Antonio Spurs get latest news on star center ahead of Celtics clash",
-        "teams": [
-          "BOS",
-          "SAS"
-        ],
-        "outlet": "The Times of India"
-      },
-      {
-        "id": "nba-tm11",
-        "title": "Spurs vs Celtics Injury Report Reveals Victor Wembanyama’s Status for NBA Cup Final",
-        "teams": [
-          "BOS",
-          "SAS"
-        ],
-        "outlet": "BasketballNews.com"
-      },
-      {
-        "id": "nba-tm12",
-        "title": "Looking Into Spurs’ Roster Depth After Keldon Johnson Joins Injury List",
-        "teams": [
-          "SAS"
-        ],
-        "outlet": "BasketballNews.com"
-      },
-      {
-        "id": "nba-tm13",
-        "title": "Spurs HC Announces Concerning Victor Wembanyama, Dylan Harper Injury News",
-        "teams": [
-          "SAS"
-        ],
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nba-tm14",
-        "title": "Spurs vs Celtics WONT be close!",
-        "teams": [
-          "BOS",
-          "SAS"
-        ],
-        "outlet": "5newsonline.com"
-      },
-      {
-        "id": "nba-tm15",
-        "title": "Spurs’ Victor Wembanyama Could Surpass Kareem Abdul-Jabbar in Historic Feat",
-        "teams": [
-          "SAS"
-        ],
-        "outlet": "Yahoo Sports"
-      },
-      {
-        "id": "nba-tm16",
-        "title": "Spurs' De'Aaron Fox eager to collect big money that comes with NBA Cup title",
-        "teams": [
-          "SAS"
-        ],
-        "outlet": "San Antonio Express-News"
-      },
-      {
-        "id": "nba-tm17",
-        "title": "Emirates NBA Cup finalists Celtics, Spurs look to add another trophy",
+        "title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary",
         "teams": [
           "BOS",
           "SAS"
@@ -1119,255 +956,206 @@
         "outlet": "NBA.com"
       },
       {
-        "id": "nba-tm18",
-        "title": "Will Dylan Harper Suit Up for NBA Cup Final? Latest on Spurs' 20-Year-Old Point Guard",
+        "id": "nba-tm4",
+        "title": "3 takeaways as Spurs fall to Celtics in NBA Cup final",
+        "teams": [
+          "BOS",
+          "SAS"
+        ],
+        "outlet": "San Antonio Express-News"
+      },
+      {
+        "id": "nba-tm5",
+        "title": "San Antonio plays Los Angeles, aims for 6th straight home win",
+        "summary": "Los Angeles Clippers (5-18, 14th in the Western Conference) vs. San Antonio Spurs (20-5, first in the Western Conference)",
+        "teams": [
+          "SAS",
+          "LAC"
+        ],
+        "outlet": "ESPN",
+        "detail": "Los Angeles Clippers (5-18, 14th in the Western Conference) vs. San Antonio Spurs (20-5, first in the Western Conference) San Antonio; Sunday, 7 p.m. EST BOTTOM LINE: San Antonio will try to keep its five-game home win streak intact when the Spurs play Los Angeles. The Spurs are 17-3 against conference opponents. San Antonio leads the NBA with 17.4 fast break points per game led by Dylan Harper averaging five. The Clippers have gone 4-16 against Western Conference opponents. Los Angeles is 1-5 in games decided by less than 4 points. The Spurs' 12.9 made 3-pointers per game this season are only 0.2 fewer made shots on average than the 13.1 per game the Clippers allow. The Clippers average 13.5 made 3-pointers per game this season, 0.8 more makes per game than the Spurs give up. The teams meet for the second time this season. The Spurs won 124-112 in the last matchup on Nov. 20. TOP PERFORMERS: Stephon Castle is averaging 17.6 points, 5.5 rebounds and 6.4 assists for the Spurs. Victor Wembanyama is averaging 30 points over the last 10 games. Rui Hachimura is scoring 14.4 points per game and averaging 6.2 rebounds for the Clippers. Darius Garland is averaging 18 points and 1.6 reboun…"
+      },
+      {
+        "id": "nba-tm6",
+        "title": "Celtics top Spurs for Boston’s first NBA Cup title in homecoming for Brad Stevens - The Athletic",
+        "teams": [
+          "BOS",
+          "SAS"
+        ],
+        "outlet": "The New York Times"
+      },
+      {
+        "id": "nba-tm7",
+        "title": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
+        "summary": "With the 2026 NBA Cup in the books, Ben Golliver breaks down the best and worst from Year 4.",
+        "teams": [
+          "SAS",
+          "BOS",
+          "MEM"
+        ],
+        "outlet": "ESPN",
+        "detail": "The NBA Cup crowned its fourth champion in four years when the Boston Celtics defeated the San Antonio Spurs inside Butler University's Hinkle Fieldhouse on Friday. Boston's 94-84 win capped the sprawling in-season tournament that began on Oct 30. This year's event featured a new-look Celtics team that put the pieces together, a Spurs team that was out for revenge after its second-place finish in the 2025 Cup and impressive showings from a pair of upstarts in the Atlanta Hawks and Memphis Grizzlies . Now that Jayson Tatum has hoisted the Cup trophy and won tournament MVP honors, let's look back at the tournament's winners and losers and name the five-man all-Cup team. Winner: Hinkle Fieldhouse The NBA deserves major credit for dumping Las Vegas as the NBA Cup host site after three years of mostly mediocre crowds. For an in-season tournament to thrive, in-arena ambiance must be a top priority. The NBA Cup doesn't work unless it looks and feels like an event . Rather than relocate to a large-market arena such as New York's Madison Square Garden or Los Angeles' Intuit Dome, the NBA stuck to the neutral-site concept and lined up the iconic Hinkle Fieldhouse for Friday's championship g…"
+      },
+      {
+        "id": "nba-tm8",
+        "title": "NBA Cup: Celtics' stress test of Victor Wembanyama raises questions about Spurs",
+        "summary": "Boston solved San Antonio on Friday night as it became obvious that Wemby needs more help.",
+        "teams": [
+          "BOS",
+          "SAS"
+        ],
+        "outlet": "Yahoo Sports",
+        "detail": "INDIANAPOLIS — All Mitch Johnson wanted to do was get Victor Wembanyama a breather. The Spurs head coach had been here before, searching for a spark anywhere but the Frenchman and struggling to find it, but Friday with seven minutes left before the half he found himself straddling the line between pushing through and playing it safe. Seventy-five seconds later in the NBA Cup final, his worst fears were realized. An eight-point deficit ballooned to 13 in the blink of an eye; Johnson’s shoulders slumped as Wembanyama was called back into action, San Antonio utterly helpless without the 22-year-old patrolling the lanes. “The Celtics did a hell of a job setting the tone,” Johnson said following the Spurs’ 94-84 loss . “And then consistently throughout the night, just with physicality and giving resistance and crowds everywhere. I thought Boston did a heck of a job setting the tone, and we were a little late to the party and we were playing catch-up in that regard.” Taken as a snapshot in conjunction with the entirety of the NBA season, the Spurs probably won’t react too adversely to this. Sure, winning the cup would have been a fitting redemption story after falling at the 1-yard line…"
+      },
+      {
+        "id": "nba-tm9",
+        "title": "De'Aaron Fox Leaves Spurs' Loss In NBA Cup With Hamstring Injury",
+        "summary": "De'Aaron Fox left the San Antonio Spurs' 94-84 loss in the NBA Cup final to the Boston Celtics in the third quarter with a hamstring injury. Fox appeared to suffer the injury after missing a layup attempt with 9:07 left in the third quarter. \"I don't know anything yet,\" coach Mitch Johnson said abo…",
         "teams": [
           "SAS"
         ],
-        "outlet": "Sports Illustrated"
+        "outlet": "RealGM"
+      },
+      {
+        "id": "nba-tm10",
+        "title": "Celtics smother Spurs to win first NBA Cup championship",
+        "teams": [
+          "BOS",
+          "SAS"
+        ],
+        "outlet": "Boston Herald"
+      },
+      {
+        "id": "nba-tm11",
+        "title": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury",
+        "summary": "Spurs guard De'Aaron Fox was ruled out of the NBA Cup championship game after injuring his right hamstring in the third quarter Friday night.",
+        "teams": [
+          "SAS"
+        ],
+        "outlet": "ESPN"
+      },
+      {
+        "id": "nba-tm12",
+        "title": "Victor Wembanyama believes Spurs are still built for the moment despite another NBA Cup loss",
+        "teams": [
+          "SAS"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-tm13",
+        "title": "San Antonio Spurs injuries continue to mount as they lose another NBA Cup final",
+        "teams": [
+          "SAS"
+        ],
+        "outlet": "TSN"
+      },
+      {
+        "id": "nba-tm14",
+        "title": "Celtics take NBA Cup Championship, with Paul George outdueling Spurs, Wembanyama down stretch",
+        "summary": "Jayson Tatum was named NBA Cup MVP as the Celtics handed the Spurs a loss in the Cup Finals for the second straight year.",
+        "teams": [
+          "BOS",
+          "SAS"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-tm15",
+        "title": "Lackluster Spurs fail to match Celtics’ intensity in NBA Cup finals loss",
+        "summary": "Despite Wembanyama’s best efforts, the Spurs couldn’t defeat a better prepared and more energetic Celtics’ squad.",
+        "teams": [
+          "BOS",
+          "SAS"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-tm16",
+        "title": "Spurs injuries continue to mount as they lose another NBA Cup final",
+        "teams": [
+          "SAS"
+        ],
+        "outlet": "The Killeen Daily Herald"
+      },
+      {
+        "id": "nba-tm17",
+        "title": "Celtics-Spurs NBA Cup reaction, MPJ-Murphy trade & Silver’s realignment plans with Es Baraheni",
+        "summary": "Kevin O’Connor & Es Baraheni react to the NBA Cup Final between the Boston Celtics & San Antonio Spurs.",
+        "teams": [
+          "BOS",
+          "SAS"
+        ],
+        "outlet": "Yahoo Sports"
+      },
+      {
+        "id": "nba-tm18",
+        "title": "Boston Celtics outlast San Antonio Spurs 94-84 to win first NBA Cup title",
+        "teams": [
+          "BOS",
+          "SAS"
+        ],
+        "outlet": "Yahoo Sports"
       },
       {
         "id": "nba-tm19",
-        "title": "Wembanyama Says Spurs’ NBA Cup Final Isn’t a Revenge Tour",
+        "title": "Boston Celtics - San Antonio Spurs Stats: Basketball Scores & Results",
         "teams": [
+          "BOS",
           "SAS"
         ],
-        "outlet": "BVM Sports"
+        "outlet": "TNT Sports"
       },
       {
         "id": "nba-tm20",
-        "title": "Why Spurs Want All 83 Games This Year",
+        "title": "Keys to the Game: Celtics 94, Spurs 84",
         "teams": [
+          "BOS",
           "SAS"
         ],
-        "outlet": "Sports Illustrated"
+        "outlet": "NBA.com"
       }
     ],
     "results": [
       {
         "id": "nba-r1",
-        "game": "Jazz (7-18) 120 at Lakers (18-6) 119",
+        "game": "Spurs 84 at Celtics 94",
         "status": "Final",
-        "date": "2026-12-11T03:00Z",
+        "date": "2026-12-12T01:00Z",
         "notable": true,
         "flags": [
-          "close finish (1-point margin)",
-          "upset: UTAH (6-18) beat LAL (18-5)"
+          "Jack’s team",
+          "big game: Jayson Tatum 14 pts, 18 reb, 7 ast"
         ],
         "keyPlayers": [
-          "Keyonte George (UTAH): 26 pts, 4 reb, 13 ast",
-          "Lauri Markkanen (UTAH): 24 pts, 5 reb, 0 ast",
-          "Jaxson Hayes (UTAH): 19 pts, 2 reb, 4 ast",
-          "Austin Reaves (LAL): 34 pts, 3 reb, 7 ast, 4 stl",
-          "Quentin Grimes (LAL): 24 pts, 2 reb, 3 ast",
-          "Collin Sexton (LAL): 16 pts, 3 reb, 2 ast"
-        ]
-      },
-      {
-        "id": "nba-r2",
-        "game": "Timberwolves (18-7) 106 at Kings (3-20) 109",
-        "status": "Final",
-        "date": "2026-12-11T03:00Z",
-        "notable": true,
-        "flags": [
-          "close finish (3-point margin)",
-          "upset: SAC (2-20) beat MIN (18-6)"
-        ],
-        "keyPlayers": [
-          "Ayo Dosunmu (MIN): 21 pts, 5 reb, 2 ast",
-          "Bones Hyland (MIN): 21 pts, 3 reb, 1 ast, 6 3PM",
-          "Terrence Shannon Jr. (MIN): 13 pts, 0 reb, 2 ast",
-          "Darius Acuff Jr. (SAC): 29 pts, 8 reb, 7 ast",
-          "De'Andre Hunter (SAC): 25 pts, 4 reb, 1 ast",
-          "Keegan Murray (SAC): 15 pts, 9 reb, 2 ast"
-        ]
-      },
-      {
-        "id": "nba-r3",
-        "game": "Pelicans (7-18) 116 at Nets (8-15) 121",
-        "status": "Final/OT",
-        "date": "2026-12-11T00:30Z",
-        "notable": true,
-        "flags": [
-          "overtime",
-          "close finish (5-point margin)"
-        ],
-        "keyPlayers": [
-          "Zion Williamson (NO): 31 pts, 5 reb, 6 ast, 4 stl",
-          "Trey Murphy III (NO): 22 pts, 5 reb, 2 ast, 5 3PM",
-          "Derik Queen (NO): 14 pts, 5 reb, 1 ast",
-          "Julius Randle (BKN): 32 pts, 6 reb, 4 ast, 3 stl",
-          "Mikel Brown Jr. (BKN): 29 pts, 1 reb, 5 ast, 5 3PM",
-          "Danny Wolf (BKN): 21 pts, 12 reb, 5 ast, 6 3PM"
-        ]
-      },
-      {
-        "id": "nba-r4",
-        "game": "Bulls (9-14) 106 at Magic (11-11) 101",
-        "status": "Final",
-        "date": "2026-12-11T00:00Z",
-        "notable": true,
-        "flags": [
-          "close finish (5-point margin)"
-        ],
-        "keyPlayers": [
-          "Josh Giddey (CHI): 18 pts, 8 reb, 4 ast",
-          "Tre Jones (CHI): 17 pts, 3 reb, 1 ast",
-          "Jalen Smith (CHI): 14 pts, 9 reb, 1 ast",
-          "Kevin Porter Jr. (ORL): 24 pts, 5 reb, 3 ast",
-          "Franz Wagner (ORL): 21 pts, 5 reb, 7 ast",
-          "Desmond Bane (ORL): 19 pts, 2 reb, 2 ast, 5 3PM"
-        ]
-      },
-      {
-        "id": "nba-r5",
-        "game": "Pacers (9-15) 105 at Wizards (9-15) 106",
-        "status": "Final",
-        "date": "2026-12-11T00:00Z",
-        "notable": true,
-        "flags": [
-          "close finish (1-point margin)",
-          "big game: Kyshawn George 17 pts, 8 reb, 2 ast, 6 blk, 3 stl"
-        ],
-        "keyPlayers": [
-          "Pascal Siakam (IND): 20 pts, 6 reb, 3 ast",
-          "Ivica Zubac (IND): 14 pts, 13 reb, 1 ast",
-          "Tyrese Haliburton (IND): 14 pts, 2 reb, 8 ast",
-          "Trae Young (WSH): 26 pts, 5 reb, 12 ast, 5 3PM",
-          "Kyshawn George (WSH): 17 pts, 8 reb, 2 ast, 6 blk, 3 stl",
-          "AJ Dybantsa (WSH): 16 pts, 10 reb, 2 ast"
-        ]
-      },
-      {
-        "id": "nba-r6",
-        "game": "Rockets (19-5) 127 at Clippers (5-18) 113",
-        "status": "Final",
-        "date": "2026-12-11T03:30Z",
-        "flags": [
-          "big game: Alperen Sengun 21 pts, 10 reb, 11 ast"
-        ],
-        "keyPlayers": [
-          "Kevin Durant (HOU): 33 pts, 3 reb, 8 ast, 5 3PM",
-          "Alperen Sengun (HOU): 21 pts, 10 reb, 11 ast"
-        ]
-      },
-      {
-        "id": "nba-r7",
-        "game": "Nuggets (12-10) 117 at Warriors (13-10) 142",
-        "status": "Final",
-        "date": "2026-12-11T03:00Z",
-        "keyPlayers": [
-          "Nikola Jokic (DEN): 18 pts, 4 reb, 7 ast",
-          "Jamal Murray (DEN): 17 pts, 2 reb, 7 ast"
-        ]
-      },
-      {
-        "id": "nba-r8",
-        "game": "Thunder (12-12) 123 at Suns (10-13) 104",
-        "status": "Final",
-        "date": "2026-12-11T02:00Z",
-        "keyPlayers": [
-          "Shai Gilgeous-Alexander (OKC): 25 pts, 9 reb, 2 ast",
-          "Ajay Mitchell (OKC): 25 pts, 3 reb, 4 ast"
-        ]
-      },
-      {
-        "id": "nba-r9",
-        "game": "Raptors (10-13) 130 at Bucks (5-20) 119",
-        "status": "Final",
-        "date": "2026-12-11T01:00Z",
-        "keyPlayers": [
-          "Scottie Barnes (TOR): 27 pts, 6 reb, 11 ast, 3 blk",
-          "Jamison Battle (TOR): 23 pts, 2 reb, 0 ast, 7 3PM"
-        ]
-      },
-      {
-        "id": "nba-r10",
-        "game": "Trail Blazers (15-9) 95 at Mavericks (13-10) 129",
-        "status": "Final",
-        "date": "2026-12-11T01:00Z",
-        "keyPlayers": [
-          "Deni Avdija (POR): 27 pts, 9 reb, 4 ast",
-          "Toumani Camara (POR): 17 pts, 4 reb, 3 ast, 3 blk"
-        ]
-      },
-      {
-        "id": "nba-r11",
-        "game": "Cavaliers (10-14) 89 at Heat (15-8) 139",
-        "status": "Final",
-        "date": "2026-12-11T00:30Z",
-        "keyPlayers": [
-          "James Harden (CLE): 20 pts, 5 reb, 4 ast",
-          "Donovan Mitchell (CLE): 20 pts, 5 reb, 3 ast"
-        ]
-      },
-      {
-        "id": "nba-r12",
-        "game": "Knicks (13-11) 114 at Hornets (5-17) 103",
-        "status": "Final",
-        "date": "2026-12-11T00:00Z",
-        "keyPlayers": [
-          "Karl-Anthony Towns (NY): 33 pts, 10 reb, 6 ast, 3 stl",
-          "Jalen Brunson (NY): 22 pts, 1 reb, 5 ast"
-        ]
-      },
-      {
-        "id": "nba-r13",
-        "game": "Pistons (15-8) 110 at 76ers (18-7) 93",
-        "status": "Final",
-        "date": "2026-12-11T00:00Z",
-        "flags": [
-          "two winning teams"
-        ],
-        "keyPlayers": [
-          "Daniss Jenkins (DET): 20 pts, 1 reb, 6 ast",
-          "John Collins (DET): 18 pts, 4 reb, 1 ast, 3 stl"
+          "Victor Wembanyama (SAS): 30 pts, 14 reb, 1 ast",
+          "Stephon Castle (SAS): 15 pts, 5 reb, 5 ast",
+          "Devin Vassell (SAS): 13 pts, 6 reb, 3 ast",
+          "Paul George (BOS): 22 pts, 6 reb, 5 ast",
+          "Derrick White (BOS): 19 pts, 4 reb, 2 ast",
+          "Jayson Tatum (BOS): 14 pts, 18 reb, 7 ast"
         ]
       }
     ],
     "standoutCandidates": [
       {
         "id": "nba-sp1",
-        "line": "Alperen Sengun (HOU): 21 pts, 10 reb, 11 ast, W 127–113 at Clippers"
+        "line": "Victor Wembanyama (SAS): 30 pts, 14 reb, 1 ast, L 94–84 at Celtics"
       },
       {
         "id": "nba-sp2",
-        "line": "Karl-Anthony Towns (NY): 33 pts, 10 reb, 6 ast, 3 stl, W 114–103 at Hornets"
+        "line": "Jayson Tatum (BOS): 14 pts, 18 reb, 7 ast, W 94–84 vs Spurs"
       },
       {
         "id": "nba-sp3",
-        "line": "Scottie Barnes (TOR): 27 pts, 6 reb, 11 ast, 3 blk, W 130–119 at Bucks"
+        "line": "Paul George (BOS): 22 pts, 6 reb, 5 ast, W 94–84 vs Spurs"
       },
       {
         "id": "nba-sp4",
-        "line": "Austin Reaves (LAL): 34 pts, 3 reb, 7 ast, 4 stl, L 120–119 vs Jazz"
-      },
-      {
-        "id": "nba-sp5",
-        "line": "Zion Williamson (NO): 31 pts, 5 reb, 6 ast, 4 stl, L 121–116 at Nets"
-      },
-      {
-        "id": "nba-sp6",
-        "line": "Cooper Flagg (DAL): 25 pts, 8 reb, 10 ast, 3 stl, W 129–95 vs Trail Blazers"
-      },
-      {
-        "id": "nba-sp7",
-        "line": "Keyonte George (UTAH): 26 pts, 4 reb, 13 ast, W 120–119 at Lakers"
-      },
-      {
-        "id": "nba-sp8",
-        "line": "Anthony Davis (WSH): 15 pts, 14 reb, 7 ast, 5 blk, W 106–105 vs Pacers"
-      },
-      {
-        "id": "nba-sp9",
-        "line": "Trae Young (WSH): 26 pts, 5 reb, 12 ast, 5 3PM, W 106–105 vs Pacers"
-      },
-      {
-        "id": "nba-sp10",
-        "line": "Kevin Durant (HOU): 33 pts, 3 reb, 8 ast, 5 3PM, W 127–113 at Clippers"
+        "line": "Baylor Scheierman (BOS): 14 pts, 10 reb, 2 ast, W 94–84 vs Spurs"
       }
     ],
-    "recapGuide": "Recap about 5 games: the notable ones (notable: true) first. Always recap Jack's team.",
+    "recapGuide": "Recap every game.",
     "standings": [
       {
         "group": "Western Conference",
@@ -1382,92 +1170,96 @@
       "hot": [
         "HOU W7 · 8-2 L10: 7 straight wins, now 19–5.",
         "BOS W4 · 5-5 L10: 4 straight wins, now 16–8.",
-        "Austin Reaves (LAL): 34 points against the Jazz.",
-        "Kevin Durant (HOU): 33 points against the Clippers.",
-        "Dillon Brooks (PHX): 33 points against the Thunder.",
-        "Karl-Anthony Towns (NY): 33 points against the Hornets."
+        "Jayson Tatum (BOS): 18 rebounds against the Spurs.",
+        "Victor Wembanyama (SAS): 30 points against the Celtics."
       ],
       "cold": []
     },
     "majorInjuries": [
       {
         "id": "nba-i1",
-        "player": "Kon Knueppel",
-        "team": "CHA",
-        "status": "Out",
-        "injury": "Left hamstring (strain)"
-      },
-      {
-        "id": "nba-i2",
-        "player": "Caleb Wilson",
-        "team": "CHI",
-        "status": "Out",
-        "injury": "Right hand"
-      },
-      {
-        "id": "nba-i3",
-        "player": "Cade Cunningham",
-        "team": "DET",
-        "status": "Out",
-        "injury": "Right knee"
-      },
-      {
-        "id": "nba-i4",
         "player": "Jalen Duren",
         "team": "DET",
         "status": "Out",
         "injury": "Left ankle (sprain)"
       },
       {
-        "id": "nba-i5",
+        "id": "nba-i2",
+        "player": "Cade Cunningham",
+        "team": "DET",
+        "status": "Out",
+        "injury": "Right knee"
+      },
+      {
+        "id": "nba-i3",
         "player": "Moses Moody",
         "team": "GS",
         "status": "Out",
         "injury": "Left knee (surgery)"
       },
       {
-        "id": "nba-i6",
-        "player": "Jimmy Butler III",
-        "team": "GS",
-        "status": "Out",
-        "injury": "Right knee (surgery)"
-      },
-      {
-        "id": "nba-i7",
+        "id": "nba-i4",
         "player": "Ty Jerome",
         "team": "MEM",
         "status": "Out",
         "injury": "Right hamstring (strain)"
       },
       {
-        "id": "nba-i8",
-        "player": "Cameron Boozer",
-        "team": "MEM",
+        "id": "nba-i5",
+        "player": "Kyle Kuzma",
+        "team": "MIL",
         "status": "Out",
-        "injury": "Right ankle (sprain)"
+        "injury": "Groin"
+      },
+      {
+        "id": "nba-i6",
+        "player": "LaMelo Ball",
+        "team": "MIN",
+        "status": "Out",
+        "injury": "Left ankle (sprain)"
+      },
+      {
+        "id": "nba-i7",
+        "player": "Anthony Edwards",
+        "team": "MIN",
+        "status": "Out",
+        "injury": "Right knee (surgery)"
+      },
+      {
+        "id": "nba-i8",
+        "player": "Bennedict Mathurin",
+        "team": "NO",
+        "status": "Out",
+        "injury": "Left foot"
       }
     ],
-    "transactions": [],
+    "transactions": [
+      {
+        "id": "nba-t1",
+        "type": "Trade",
+        "text": "New Orleans Pelicans: Acquired F Michael Porter Jr., G Terance Mann and draft consideration from Brooklyn in exchange for F Trey Murphy III and G Jordan Poole."
+      }
+    ],
     "statLeaders": [
       {
         "id": "nba-l1",
         "category": "Points Per Game",
-        "leaders": "Luka Doncic (LAL) 35.9; Shai Gilgeous-Alexander (OKC) 31.6; Victor Wembanyama (SAS) 31.6; Scottie Barnes (TOR) 29.1; Giannis Antetokounmpo (MIA) 28.5"
+        "leaders": "Luka Doncic (LAL) 35.9; Victor Wembanyama (SAS) 31.6; Shai Gilgeous-Alexander (OKC) 31.3; Scottie Barnes (TOR) 29.0; Giannis Antetokounmpo (MIA) 28.1"
       },
       {
         "id": "nba-l2",
         "category": "Assists Per Game",
-        "leaders": "Josh Giddey (CHI) 9.1; Trae Young (WSH) 9.0; Nikola Jokic (DEN) 9.0; Davion Mitchell (MIA) 8.9; Luka Doncic (LAL) 7.9"
+        "leaders": "Trae Young (WSH) 9.1; Josh Giddey (CHI) 8.9; Nikola Jokic (DEN) 8.9; Davion Mitchell (MIA) 8.7; Luka Doncic (LAL) 7.9"
       },
       {
         "id": "nba-l3",
         "category": "Field Goal Percentage",
-        "leaders": "Daniel Gafford (DAL) 67.2; Walker Kessler (LAL) 65.2; Jarrett Allen (CLE) 64.2; Neemias Queta (BOS) 62.1; Domantas Sabonis (SAC) 60.9"
+        "leaders": "Daniel Gafford (DAL) 68.4; Walker Kessler (LAL) 66.0; Charles Bassey (GS) 65.4; Jarrett Allen (CLE) 64.1; Neemias Queta (BOS) 62.1"
       },
       {
         "id": "nba-l4",
         "category": "Rebounds Per Game",
-        "leaders": "Karl-Anthony Towns (NY) 13.3; Domantas Sabonis (SAC) 13.1; Giannis Antetokounmpo (MIA) 12.9; Victor Wembanyama (SAS) 12.3; Nikola Jokic (DEN) 11.2"
+        "leaders": "Karl-Anthony Towns (NY) 13.1; Domantas Sabonis (SAC) 13.1; Giannis Antetokounmpo (MIA) 12.4; Victor Wembanyama (SAS) 12.3; Walker Kessler (LAL) 11.2"
       },
       {
         "id": "nba-l5",
@@ -1477,20 +1269,20 @@
       {
         "id": "nba-l6",
         "category": "Blocks Per Game",
-        "leaders": "Victor Wembanyama (SAS) 3.7; Myles Turner (MIL) 2.3; Donovan Clingan (POR) 2.2; Walker Kessler (LAL) 2.0; Aday Mara (OKC) 1.6"
+        "leaders": "Victor Wembanyama (SAS) 3.7; Myles Turner (MIL) 2.3; Donovan Clingan (POR) 2.2; Walker Kessler (LAL) 2.0; Daniel Gafford (DAL) 1.6"
       },
       {
         "id": "nba-l7",
         "category": "Free Throws Percentage",
-        "leaders": "Stephen Curry (GS) 97.7; Cam Spencer (MEM) 94.2; Jordan Poole (BKN) 92.6; Daniss Jenkins (DET) 92.2; Devin Booker (PHX) 91.2"
+        "leaders": "Stephen Curry (GS) 97.8; Cam Spencer (MEM) 94.2; Jordan Poole (BKN) 93.0; Daniss Jenkins (DET) 92.2; Devin Booker (PHX) 91.1"
       },
       {
         "id": "nba-l8",
         "category": "3 points field goal percentage",
-        "leaders": "Danny Wolf (BKN) 0.5; Stephen Curry (GS) 0.5; Cam Spencer (MEM) 0.5; Evan Mobley (CLE) 0.5; Alex Caruso (OKC) 0.5"
+        "leaders": "Danny Wolf (BKN) 0.5; Stephen Curry (GS) 0.5; Cam Spencer (MEM) 0.5; Landry Shamet (NY) 0.5; Jerami Grant (MEM) 0.5"
       }
     ],
-    "targetWords": 1220
+    "targetWords": 780
   },
   "myTeams": {
     "nfl": {
@@ -1513,42 +1305,42 @@
         {
           "id": "myteam-nfl-f3",
           "kind": "since last edition",
-          "text": "Pegues (elbow) did not practice Thursday."
+          "text": "Pegues (elbow) has been ruled out ahead of Sunday's game against the Chargers, Sam Warren of The Athletic reports."
         },
         {
           "id": "myteam-nfl-f4",
           "kind": "since last edition",
-          "text": "Crosby (back) was a limited participant at practice Thursday."
+          "text": "Luter (hamstring) has been ruled out for Sunday's game against the Chargers, Sam Warren of The Athletic reports."
         },
         {
           "id": "myteam-nfl-f5",
           "kind": "since last edition",
-          "text": "Bowers (ankle) remained a limited participant in Thursday's practice, Anthony Galaviz of The Fresno Bee reports."
+          "text": "Bowers (ankle) will be listed as questionable for Sunday's game against the Chargers, but Raiders coach Klint Kubiak expects the tight end to play, Sam Warren of The Athletic reports."
         },
         {
           "id": "myteam-nfl-f6",
           "kind": "since last edition",
-          "text": "Raiders cling to playoff hopes as 1-11 Chargers head to Las Vegas"
+          "text": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more"
         },
         {
           "id": "myteam-nfl-f7",
           "kind": "since last edition",
-          "text": "2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft"
+          "text": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14"
         },
         {
           "id": "myteam-nfl-f8",
-          "kind": "since last edition",
-          "text": "Brock Bowers set to make return vs. Chargers on Sunday"
+          "kind": "news headline",
+          "text": "Raiders cling to playoff hopes as 1-11 Chargers head to Las Vegas"
         },
         {
           "id": "myteam-nfl-f9",
           "kind": "news headline",
-          "text": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says"
+          "text": "2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft"
         },
         {
           "id": "myteam-nfl-f10",
           "kind": "news headline",
-          "text": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors"
+          "text": "Brock Bowers set to make return vs. Chargers on Sunday"
         },
         {
           "id": "myteam-nfl-f11",
@@ -1557,6 +1349,22 @@
         }
       ],
       "injuries": [
+        {
+          "player": "JJ Pegues",
+          "position": "DT",
+          "status": "Out",
+          "injury": "Elbow",
+          "note": "Pegues (elbow) has been ruled out ahead of Sunday's game against the Chargers, Sam Warren of The Athletic reports.",
+          "reportedTimeline": "Around Sun 20 Dec (estimate)"
+        },
+        {
+          "player": "Darrell Luter Jr.",
+          "position": "CB",
+          "status": "Out",
+          "injury": "Hamstring",
+          "note": "Luter (hamstring) has been ruled out for Sunday's game against the Chargers, Sam Warren of The Athletic reports.",
+          "reportedTimeline": "Around Sun 20 Dec (estimate)"
+        },
         {
           "player": "Jackson Powers-Johnson",
           "position": "G",
@@ -1574,34 +1382,11 @@
           "reportedTimeline": "Around Sun 3 Jan (estimate)"
         },
         {
-          "player": "JJ Pegues",
-          "position": "DT",
-          "status": "Questionable",
-          "injury": "Elbow",
-          "note": "Pegues (elbow) did not practice Thursday.",
-          "reportedTimeline": "Around Sun 13 Dec (estimate)"
-        },
-        {
-          "player": "Maxx Crosby",
-          "position": "DE",
-          "status": "Questionable",
-          "injury": "Back",
-          "note": "Crosby (back) was a limited participant at practice Thursday.",
-          "reportedTimeline": "Around Sun 13 Dec (estimate)"
-        },
-        {
           "player": "Brock Bowers",
           "position": "TE",
           "status": "Questionable",
           "injury": "Ankle",
-          "note": "Bowers (ankle) remained a limited participant in Thursday's practice, Anthony Galaviz of The Fresno Bee reports.",
-          "reportedTimeline": "Around Sun 13 Dec (estimate)"
-        },
-        {
-          "player": "Darrell Luter Jr.",
-          "position": "CB",
-          "status": "Questionable",
-          "injury": "Knee",
+          "note": "Bowers (ankle) will be listed as questionable for Sunday's game against the Chargers, but Raiders coach Klint Kubiak expects the tight end to play, Sam Warren of The Athletic reports.",
           "reportedTimeline": "Around Sun 13 Dec (estimate)"
         }
       ],
@@ -1646,65 +1431,50 @@
         {
           "id": "myteam-nba-f1",
           "kind": "last result",
-          "text": "W 109-91 at Grizzlies, 2026-12-09T02:30Z"
+          "text": "L 84-94 at Celtics, 2026-12-12T01:00Z"
         },
         {
           "id": "myteam-nba-f2",
           "kind": "next game",
-          "text": "at Celtics, 2026-12-12T01:00Z"
+          "text": "vs Clippers, 2026-12-14T00:00Z"
         },
         {
           "id": "myteam-nba-f3",
           "kind": "since last edition",
-          "text": "Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston."
+          "text": "Lost to the Celtics 94–84 on the road."
         },
         {
           "id": "myteam-nba-f4",
           "kind": "since last edition",
-          "text": "Harris (calf) has been ruled out for Friday's game against Boston."
+          "text": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports."
         },
         {
           "id": "myteam-nba-f5",
           "kind": "since last edition",
-          "text": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+          "text": "San Antonio plays Los Angeles, aims for 6th straight home win"
         },
         {
           "id": "myteam-nba-f6",
           "kind": "since last edition",
-          "text": "Harper (ankle) is listed as questionable for Friday's game against Boston."
+          "text": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts"
         },
         {
           "id": "myteam-nba-f7",
           "kind": "since last edition",
-          "text": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion."
+          "text": "2026 NBA Cup: Schedule, scores, takeaways and updates"
         },
         {
           "id": "myteam-nba-f8",
-          "kind": "since last edition",
-          "text": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates"
+          "kind": "news headline",
+          "text": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury"
         },
         {
           "id": "myteam-nba-f9",
           "kind": "news headline",
-          "text": "Wemby doesn't see Spurs making Friday's NBA Cup final vs. Celtics as start of revenge tour"
+          "text": "Celtics deny Victor Wembanyama in another trophy bid, top Spurs 94-84 for NBA Cup title"
         },
         {
           "id": "myteam-nba-f10",
-          "kind": "news headline",
-          "text": "Sources: Spurs' Keldon Johnson to be out a few weeks with hamstring strain"
-        },
-        {
-          "id": "myteam-nba-f11",
-          "kind": "news headline",
-          "text": "NBA 25 under 25: Ranking Wemby, Flagg, more young stars by future potential"
-        },
-        {
-          "id": "myteam-nba-f12",
-          "kind": "news headline",
-          "text": "Wemby headlines Big Perk's top players under 25"
-        },
-        {
-          "id": "myteam-nba-f13",
           "kind": "playoff race",
           "text": "1st in the West at 20–5."
         }
@@ -1743,20 +1513,12 @@
           "reportedTimeline": "Around Sun 13 Dec (estimate)"
         },
         {
-          "player": "Dylan Harper",
+          "player": "De'Aaron Fox",
           "position": "G",
           "status": "Day-to-day",
-          "injury": "Right ankle",
-          "note": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
-          "reportedTimeline": "Around Fri 11 Dec (estimate)"
-        },
-        {
-          "player": "Victor Wembanyama",
-          "position": "F",
-          "status": "Day-to-day",
-          "injury": "Left knee",
-          "note": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
-          "reportedTimeline": "Around Fri 11 Dec (estimate)"
+          "injury": "Right hamstring",
+          "note": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
+          "reportedTimeline": "Around Sun 13 Dec (estimate)"
         }
       ],
       "form": []

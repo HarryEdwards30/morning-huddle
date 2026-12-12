@@ -1,17 +1,42 @@
 {
-  "date": "2026-12-11",
-  "checked": 94,
-  "removed": 2,
+  "date": "2026-12-12",
+  "checked": 88,
+  "removed": 7,
   "sentences": [
     {
-      "where": "nfl recaps 1",
-      "sentence": "For New England, the loss deepens a frustrating run in which it has scored only one touchdown over the last two games.",
-      "reason": "The data does not say how many touchdowns New England scored over the last two games; it only says the team went six quarters without reaching the end zone."
+      "where": "nfl quickHits 1",
+      "sentence": "Falcons ruled out Billy Bowman Jr. (hamstring), linebacker Kendal Daniels and two other players ahead of the Browns game.",
+      "reason": "The data lists Bowman, Collins and London as OUT; it does not clearly say Kendal Daniels is ruled out."
     },
     {
-      "where": "nba recaps 2",
-      "sentence": "Minnesota had the lead through most of the game, but it could not hold on against a team that had been struggling all season.",
-      "reason": "The data does not say Minnesota led through most of the game or that Sacramento had been struggling all season; it gives only the final score and the Kings' 3-20 record."
+      "where": "nba recaps 1",
+      "sentence": "Boston took control with a run in the second quarter, turning an eight-point deficit into a 13-point lead before halftime.",
+      "reason": "The data says the Spurs' deficit grew from eight to 13 points. It does not say Boston overcame an eight-point deficit to lead by 13."
+    },
+    {
+      "where": "nba standouts 1",
+      "sentence": "Tatum was named tournament MVP after a rebound-heavy night on a poor shooting night, and he was the Celtics' voice all week.",
+      "reason": "Tatum being 'the Celtics' voice all week' is not in the data."
+    },
+    {
+      "where": "nba standouts 2",
+      "sentence": "Wembanyama's 30 points were his only real source of offence, but he couldn't carry San Antonio on his own.",
+      "reason": "Calling Wembanyama's 30 points his 'only real source of offence' goes beyond the data, which only gives his stat line."
+    },
+    {
+      "where": "nba standouts 3",
+      "sentence": "George shot 8-of-17 and hit four threes, and he was the difference in the closing stretch.",
+      "reason": "George being 'the difference in the closing stretch' is not in the data; only his shooting line is given."
+    },
+    {
+      "where": "nba standouts 4",
+      "sentence": "Scheierman's 10 rebounds from the bench gave Boston extra size and energy in the final.",
+      "reason": "The data does not say Scheierman's rebounds came off the bench."
+    },
+    {
+      "where": "nba quickHits 1",
+      "sentence": "The Rockets host the Bulls on Sunday.",
+      "reason": "The data lists the Rockets vs Bulls game as taking place in Chicago, so Houston is the away team, not the host."
     }
   ]
 }

@@ -641,10 +641,20 @@
       "costUsd": 0.02097,
       "ok": true,
       "words": 1755
+    },
+    {
+      "date": "2026-12-12",
+      "at": "2026-12-12T21:57:00+11:00",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 69289,
+      "outputTokens": 19928,
+      "costUsd": 0.01689,
+      "ok": true,
+      "words": 1380
     }
   ],
   "monthToDate": {
     "month": "2026-12",
-    "costUsd": 0.1997
+    "costUsd": 0.2166
   }
 }
